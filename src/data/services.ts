@@ -386,7 +386,7 @@ export const servicesData = [
     id: 'gaming-console-repair',
     icon: Gamepad2,
     title: 'Gaming Console Repair',
-    customTitle: 'Console Repair Newcastle | PS5, Xbox & Switch HDMI Fixes',
+    customTitle: 'PS5, Xbox & Nintendo Switch Repair Newcastle | HDMI Port Fix | Mayfield',
     shortDesc: 'HDMI port, overheating and no-power repairs for PS5, Xbox Series X and Nintendo Switch. Local Mayfield repair shop, free diagnosis quote.',
     heroTitle: 'Gaming Console Repair Newcastle | PS5, Xbox & Switch',
     heroDescription: 'Has your PS5 HDMI port broken or is your Nintendo Switch suffering from controller stick drift or charging issues? We provide expert repair services for PlayStation, Xbox, and Nintendo Switch consoles in Mayfield.',

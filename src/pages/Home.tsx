@@ -99,10 +99,10 @@ export default function Home() {
   return (
     <div className="relative">
       <Helmet>
-        <title>Phone Repair Mayfield & Newcastle | Mayfield Phone Repair</title>
-        <meta name="description" content="Cracked screen or flat battery? iPhone, Samsung and Pixel repairs at 276 Maitland Rd, Mayfield. Walk in for a free quote. 30-min fixes, 90-day warranty." />
+        <title>Phone Repair Newcastle | Mayfield Phone Repair – Screens, Batteries, Water Damage</title>
+        <meta name="description" content="Walk-in phone repairs in Mayfield, Newcastle. iPhone, Samsung & Pixel screens and batteries fixed in ~30 mins. 90-day warranty. 4.8★ from 477+ reviews." />
         <link rel="canonical" href="https://mayfieldphonerepair.com.au" />
-        <meta property="og:title" content="Phone Repair Mayfield & Newcastle | Mayfield Phone Repair" />
+        <meta property="og:title" content="Phone Repair Newcastle | Mayfield Phone Repair – Screens, Batteries, Water Damage" />
         <meta property="og:description" content="Cracked screen? Dead battery? Water damage? Mayfield's trusted repair experts fix iPhones, Samsung & Pixel devices in 30 minutes. 4.8★ rated with 477+ local reviews." />
         <script type="application/ld+json">
           {JSON.stringify({
@@ -125,7 +125,20 @@ export default function Home() {
                   "postalCode": "2304",
                   "addressCountry": "AU"
                 },
-                "areaServed": ["Mayfield", "Newcastle", "Hunter Region"],
+                "areaServed": ["Mayfield", "Newcastle", "Hamilton", "Wallsend", "Jesmond", "Lambton", "Kotara", "Charlestown", "Maitland", "Cardiff", "Hunter Region"],
+                "geo": {
+                  "@type": "GeoCoordinates",
+                  "latitude": -32.8988,
+                  "longitude": 151.7345
+                },
+                "hasMap": "https://maps.google.com/?q=276+Maitland+Rd+Mayfield+NSW+2304",
+                "aggregateRating": {
+                  "@type": "AggregateRating",
+                  "ratingValue": "4.8",
+                  "reviewCount": "477",
+                  "bestRating": "5",
+                  "worstRating": "1"
+                },
                 "openingHoursSpecification": [
                   {
                     "@type": "OpeningHoursSpecification",
@@ -190,7 +203,7 @@ export default function Home() {
           </h1>
           
           <p className="text-xl md:text-2xl text-slate-600 leading-relaxed max-w-xl font-medium border-l-4 border-blue-600/20 pl-6 italic">
-            Mayfield's highest-rated specialists for high-spec device restoration. Newcastle's premium choice for repairs that others turn away.
+            Walk-in phone repairs at 276 Maitland Rd, Mayfield. We fix <Link to="/service/screen-repair" className="text-blue-600 font-semibold hover:underline">cracked screens</Link>, dead batteries, and charging ports for iPhone, Samsung, and <Link to="/brand/google" className="text-blue-600 font-semibold hover:underline">Google Pixel</Link> across <Link to="/phone-repair/newcastle" className="text-blue-600 font-semibold hover:underline">Newcastle</Link> in ~30 minutes. We also stock certified <Link to="/second-hand-phones" className="text-blue-600 font-semibold hover:underline">second-hand phones</Link> backed by our 90-day warranty.
           </p>
           
           <div className="flex flex-col sm:flex-row items-center gap-4 pt-6">

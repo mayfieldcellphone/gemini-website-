@@ -6,6 +6,7 @@ import { blogPosts } from '../src/data/blogs';
 import { suburbs, seoServices } from '../src/data/suburbs';
 import { seoServiceDetails } from '../src/data/seoServiceContent';
 import { modelRepairData } from '../src/data/modelData';
+import { suburbHubList } from '../src/data/suburbHubData';
 
 const BASE_URL = 'https://mayfieldphonerepair.com.au';
 const TODAY = new Date().toISOString().split('T')[0];
@@ -40,6 +41,9 @@ const businessLocalSchema = {
         "longitude": 151.7345
       },
       "hasMap": "https://maps.google.com/?q=276+Maitland+Rd+Mayfield+NSW+2304",
+      "areaServed": [
+        "Mayfield", "Newcastle", "Hamilton", "Wallsend", "Jesmond", "Lambton", "Kotara", "Charlestown", "Maitland", "Cardiff", "Hunter Region"
+      ],
       "aggregateRating": {
         "@type": "AggregateRating",
         "ratingValue": "4.8",
@@ -300,11 +304,11 @@ async function runPrerender() {
   }
 
   // 1. Pre-render Home Page (Overwrites dist/index.html optimized)
-  const homeTitle = 'Phone Repair Mayfield & Newcastle | Mayfield Phone Repair';
-  const homeDesc = 'Cracked screen or flat battery? iPhone, Samsung and Pixel repairs at 276 Maitland Rd, Mayfield. Walk in for a free quote. 30-min fixes, 90-day warranty.';
+  const homeTitle = 'Phone Repair Newcastle | Mayfield Phone Repair – Screens, Batteries, Water Damage';
+  const homeDesc = 'Walk-in phone repairs in Mayfield, Newcastle. iPhone, Samsung & Pixel screens and batteries fixed in ~30 mins. 90-day warranty. 4.8★ from 477+ reviews.';
   let homeBody = `
     <header>
-      <h1>Mayfield Phone Repair | Newcastle's Trusted Mobile Diagnostic Lab</h1>
+      <h1>Phone Repair Newcastle | Mayfield Phone Repair – Fast Screen, Battery & Water Damage Fixes</h1>
       <p>Located at <strong>276 Maitland Rd, Mayfield NSW 2304</strong>. Walk-ins welcome daily.</p>
       <p>Call Us: <a href="tel:+61240491735"><strong>(02) 4049 1735</strong></a> | Text / SMS: <a href="sms:+61485002786"><strong>0485 002 786</strong></a></p>
       <p>Trading Hours: Mon–Fri 9:00 AM – 5:00 PM | Sat 10:00 AM – 4:00 PM | <strong>Sun 10:00 AM – 2:00 PM (Open Sundays)</strong></p>
@@ -1211,7 +1215,295 @@ async function runPrerender() {
         "url": `${BASE_URL}/after-hours`
       }
     },
+        {
+      route: 'google-pixel-screen-repair',
+      title: 'Google Pixel Screen Repair Newcastle – Prices | Mayfield',
+      desc: 'Cracked Google Pixel screen? Fast OLED screen replacement for Pixel 6, 6a, 7, 7a, 8 & 9 in Mayfield, Newcastle. 30-min fixes, fingerprint calibration & 90-day warranty.',
+      body: `
+        <article>
+          <header>
+            <p><strong>Google Pixel Specialists Newcastle</strong></p>
+            <h1>Google Pixel Screen Repair Newcastle – Prices</h1>
+            <p>Cracked screen, green line flickering, or unresponsive touch on your Google Pixel? At Mayfield Phone Repair (276 Maitland Rd, Mayfield), our senior technicians repair Pixel screens on-site in ~30 to 45 minutes with no need to mail your device away to Sydney or Melbourne. Enjoy easy walk-in access and free parking at the back via Havelock Street.</p>
+          </header>
+          <section>
+            <h2>Google Pixel Screen Replacement Cost in Newcastle (2026 Price Guide)</h2>
+            <p>Transparent flat-rate pricing for genuine-spec OLED display panels including labor and fingerprint sensor calibration:</p>
+            <ul>
+              <li><strong>Google Pixel 6 Screen Replacement:</strong> $189 (30–45 Mins, OLED 90Hz, 90-Day Warranty)</li>
+              <li><strong>Google Pixel 6a Screen Replacement:</strong> $189 (30–45 Mins, OLED 60Hz, 90-Day Warranty)</li>
+              <li><strong>Google Pixel 6 Pro Screen Replacement:</strong> $289 (40–50 Mins, Curved LTPO OLED 120Hz)</li>
+              <li><strong>Google Pixel 7 Screen Replacement:</strong> $219 (30–45 Mins, OLED 90Hz, 90-Day Warranty)</li>
+              <li><strong>Google Pixel 7a Screen Replacement:</strong> $199 (30–45 Mins, OLED 90Hz, 90-Day Warranty)</li>
+              <li><strong>Google Pixel 7 Pro Screen Replacement:</strong> $299 (40–50 Mins, Curved LTPO OLED 120Hz)</li>
+              <li><strong>Google Pixel 8 Screen Replacement:</strong> $249 (30–45 Mins, Actua OLED 120Hz, 90-Day Warranty)</li>
+              <li><strong>Google Pixel 8 Pro Screen Replacement:</strong> $329 (40–50 Mins, Super Actua OLED 120Hz)</li>
+              <li><strong>Google Pixel 9 / 9 Pro Screen Replacement:</strong> $240 – $340 (45 Mins, Actua OLED 120Hz)</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Why Newcastle Locals Choose Mayfield Phone Repair</h2>
+            <ul>
+              <li><strong>~30-Minute Turnaround:</strong> Walk-in screen repairs completed while you wait in our workshop.</li>
+              <li><strong>90-Day Comprehensive Warranty:</strong> Full coverage on touch responsiveness and OLED panel fidelity.</li>
+              <li><strong>4.8★ Rating from 477+ Google Reviews:</strong> Newcastle's top-rated independent mobile diagnostic lab.</li>
+              <li><strong>Optical Fingerprint Recalibration:</strong> We run Google diagnostic software so your under-display fingerprint sensor and tap-to-pay work immediately.</li>
+              <li><strong>Parking at the Back:</strong> Free customer parking behind the shop at 276 Maitland Rd via Havelock St.</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Our 3-Step Pixel Repair Process</h2>
+            <ol>
+              <li><strong>Walk In or Free Quote:</strong> Visit 276 Maitland Rd, Mayfield. We inspect your device on the spot for free and confirm the exact quote upfront.</li>
+              <li><strong>30-Minute Bench Fix:</strong> Our technician installs a genuine-spec OLED display and performs Google optical sensor calibration.</li>
+              <li><strong>90-Day Warranty:</strong> Test touch accuracy and biometric unlock before paying. Leave with total peace of mind.</li>
+            </ol>
+          </section>
+          <section>
+            <h2>Frequently Asked Questions: Pixel Screen Repair</h2>
+            <h3>How much does a Pixel 6a screen repair cost in Newcastle?</h3>
+            <p>A Google Pixel 6a screen replacement costs $189 at Mayfield Phone Repair, including genuine-spec OLED assembly, optical fingerprint calibration, and 90-day warranty.</p>
+            <h3>Will my fingerprint sensor work after replacement?</h3>
+            <p>Yes. We run Google's optical diagnostic calibration software post-installation to guarantee 100% biometric unlock accuracy.</p>
+            <h3>What is the difference between genuine-spec OLED and cheap aftermarket?</h3>
+            <p>Cheap aftermarket copies use thick LCD panels that disable fingerprint sensors and drain battery. We only install genuine-spec OLED displays with vibrant color and 90Hz/120Hz smooth scrolling.</p>
+          </section>
+          <footer>
+            <p><strong>Mayfield Phone Repair</strong> — 276 Maitland Rd, Mayfield NSW 2304</p>
+            <p>Call <a href="tel:0240491735">(02) 4049 1735</a> | <a href="/quote">Get a Free Quote Online</a></p>
+          </footer>
+        </article>
+      `,
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Google Pixel Screen Repair Newcastle",
+        "url": `${BASE_URL}/google-pixel-screen-repair`,
+        "provider": { "@id": `${BASE_URL}/#organization` },
+        "serviceType": "Mobile Phone Screen Replacement",
+        "areaServed": "Newcastle, NSW"
+      }
+    },
     {
+      route: 'iphone-repair-newcastle',
+      title: 'iPhone Repair Newcastle – Screens, Batteries & Ports | Mayfield',
+      desc: 'Smashed iPhone screen or draining battery? Same-day iPhone repair in Mayfield, Newcastle for iPhone 11–16 Pro Max. 30-min turnaround, True Tone transfer & 90-day warranty.',
+      body: `
+        <article>
+          <header>
+            <p><strong>Express Apple iPhone Service Newcastle</strong></p>
+            <h1>iPhone Repair Newcastle</h1>
+            <p>Smashed display, depleted battery, or damaged charging port on your iPhone? Mayfield Phone Repair at 276 Maitland Rd, Mayfield delivers fast, dealer-grade iPhone repairs in Newcastle with ~30-minute turnarounds and no appointment needed. Walk straight in, enjoy easy rear parking via Havelock St, or contact our technicians for an instant quote.</p>
+          </header>
+          <section>
+            <h2>iPhone Repair Pricing Newcastle (2026 Guide)</h2>
+            <ul>
+              <li><strong>iPhone 11 Series:</strong> Screen $89–$169 | Battery $89 | Back Glass $149 | Charging Port $89</li>
+              <li><strong>iPhone 12 Series:</strong> Screen $129–$199 | Battery $99 | Back Glass $149 | Charging Port $99</li>
+              <li><strong>iPhone 13 Series:</strong> Screen $139–$249 | Battery $99 | Back Glass $159 | Charging Port $99</li>
+              <li><strong>iPhone 14 Series:</strong> Screen $149–$289 | Battery $99 | Back Glass $169 | Charging Port $109</li>
+              <li><strong>iPhone 15 Series:</strong> Screen $189–$349 | Battery $119 | Back Glass $179 | Charging Port $119</li>
+              <li><strong>iPhone 16 Series:</strong> Screen $229–$389 | Battery $119 | Back Glass $199 | Charging Port $129</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Why Choose Mayfield Phone Repair for iPhone Service</h2>
+            <ul>
+              <li><strong>~30-Minute Turnaround:</strong> Walk-in screen and battery replacements while you wait in our workshop.</li>
+              <li><strong>True Tone & Face ID Preserved:</strong> We transfer display serial codes using specialized hardware programmers.</li>
+              <li><strong>Cold-Laser Back Glass Machine:</strong> Clean rear glass replacement with zero risk to wireless charging coils.</li>
+              <li><strong>90-Day Written Warranty:</strong> Full coverage on touch responsiveness, OLED display fidelity, and parts.</li>
+              <li><strong>4.8★ from 477+ Google Reviews:</strong> Trusted by thousands of iPhone owners across Newcastle.</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Original vs Aftermarket Screen Options</h2>
+            <p>We stock both Premium Refurbished OEM OLEDs (factory color and 1,200+ nits brightness) and High-Spec Aftermarket OLEDs (saving $40 to $80). We explain both options transparently so you make the best choice for your budget.</p>
+          </section>
+          <section>
+            <h2>Frequently Asked Questions: iPhone Repair</h2>
+            <h3>How much does iPhone screen repair cost in Newcastle?</h3>
+            <p>iPhone screen replacement starts from $89 for LCD models (iPhone 11) and $129 to $199 for standard OLED flagships (iPhone 12 to 15), with 90-day warranty included.</p>
+            <h3>Will Face ID and True Tone still work?</h3>
+            <p>Yes. Our senior technicians transfer original display serial numbers to ensure True Tone ambient color and Face ID biometrics function perfectly.</p>
+          </section>
+          <footer>
+            <p><strong>Mayfield Phone Repair</strong> — 276 Maitland Rd, Mayfield NSW 2304</p>
+            <p>Call <a href="tel:0240491735">(02) 4049 1735</a> | <a href="/quote">Get an Instant Quote Online</a></p>
+          </footer>
+        </article>
+      `,
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "iPhone Repair Newcastle",
+        "url": `${BASE_URL}/iphone-repair-newcastle`,
+        "provider": { "@id": `${BASE_URL}/#organization` },
+        "serviceType": "Apple iPhone Repair",
+        "areaServed": "Newcastle, NSW"
+      }
+    },
+    {
+      route: 'ps5-repair-newcastle',
+      title: 'PS5 Repair Newcastle – HDMI Port, Overheating & Controllers | Mayfield',
+      desc: 'PS5 no picture or loud fan? Fast PS5 HDMI port repair ($189), liquid metal thermal clean & DualSense stick drift fixes in Newcastle. Walk-in Mayfield, 90-day warranty.',
+      body: `
+        <article>
+          <header>
+            <p><strong>Gaming Console Diagnostic Workshop Newcastle</strong></p>
+            <h1>PS5 Repair Newcastle – HDMI Port, Overheating & Controller Repairs</h1>
+            <p>White light of death, loose HDMI cable, loud fan noise, or stick drift on your PlayStation 5? Mayfield Phone Repair at 276 Maitland Rd, Mayfield provides expert microscopic soldering and thermal restoration for PS5 consoles, Xbox Series X, and DualSense controllers in Newcastle. Skip the 3-week wait to ship your console to Sydney—bring it straight to our diagnostic bench.</p>
+          </header>
+          <section>
+            <h2>PS5 & Console Repair Prices Newcastle</h2>
+            <ul>
+              <li><strong>PS5 HDMI Port Replacement (OEM Spec):</strong> $189 (Same Day / 24h, 90-Day Warranty)</li>
+              <li><strong>PS5 Liquid Metal Thermal Service & Heatsink De-dust:</strong> $120 (Same Day, 90-Day Warranty)</li>
+              <li><strong>PS5 Disc Drive Laser Lens & Mechanical Alignment:</strong> $149 (Same Day / 24h)</li>
+              <li><strong>PS5 Power Supply Unit (PSU) / No Power Fix:</strong> $169–$220 (24–48 Hours)</li>
+              <li><strong>DualSense Controller Stick Drift (Hall-Effect Upgrade):</strong> $69 (Permanent magnetic joysticks)</li>
+              <li><strong>Xbox Series X / Series S HDMI Port Replacement:</strong> $189 (Same Day / 24h)</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Why Choose Mayfield Phone Repair for Gaming Consoles</h2>
+            <ul>
+              <li><strong>Fast Local Bench Turnaround:</strong> Same-day or 24-hour service. Avoid 2–4 week interstate shipping delays.</li>
+              <li><strong>SMD Micro-Soldering Precision:</strong> Stereoscopic microscope soldering with reinforced HDMI 2.1 connectors.</li>
+              <li><strong>Hall-Effect Magnetic Upgrades:</strong> Permanent stick drift elimination for DualSense controllers.</li>
+              <li><strong>90-Day Hardware Warranty:</strong> Full guarantee on all console repairs and parts.</li>
+              <li><strong>Free Parking at the Back:</strong> Dedicated rear parking off Havelock St makes dropping off heavy consoles easy.</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Frequently Asked Questions: Console Repair</h2>
+            <h3>How much does a PS5 HDMI port repair cost in Newcastle?</h3>
+            <p>PS5 HDMI port replacement costs $189 at Mayfield Phone Repair, including disassembly, precision micro-soldering, and 90-day warranty.</p>
+            <h3>Why does my PS5 shut down during games?</h3>
+            <p>Thermal overheating from dry oxidized liquid metal and dust-clogged heatsink fins. Our $120 thermal restoration service completely cleans the heatsink and repours fresh thermal compound.</p>
+          </section>
+          <footer>
+            <p><strong>Mayfield Phone Repair</strong> — 276 Maitland Rd, Mayfield NSW 2304</p>
+            <p>Call <a href="tel:0240491735">(02) 4049 1735</a> | <a href="/quote">Request a Console Quote</a></p>
+          </footer>
+        </article>
+      `,
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "PS5 Repair Newcastle",
+        "url": `${BASE_URL}/ps5-repair-newcastle`,
+        "provider": { "@id": `${BASE_URL}/#organization` },
+        "serviceType": "Gaming Console Repair",
+        "areaServed": "Newcastle, NSW"
+      }
+    },
+    {
+      route: 'battery-replacement-newcastle',
+      title: 'Phone Battery Replacement Newcastle – iPhone, Samsung, Pixel',
+      desc: 'Phone battery dying before lunchtime? Express battery replacement in Mayfield, Newcastle for iPhone, Samsung & Pixel. 30-min fixes, 0-cycle cells & 90-day warranty.',
+      body: `
+        <article>
+          <header>
+            <p><strong>0-Cycle Smartphone Battery Lab Newcastle</strong></p>
+            <h1>Phone Battery Replacement Newcastle</h1>
+            <p>Is your smartphone dying by lunchtime, shutting down unexpectedly at 20%, or feeling hot during charging? Mayfield Phone Repair replaces degraded batteries for iPhone, Samsung Galaxy, and Google Pixel in under 30 minutes at 276 Maitland Rd, Mayfield. We restore all-day battery life backed by our comprehensive 90-day warranty. Free parking at the rear via Havelock St.</p>
+          </header>
+          <section>
+            <h2>Swollen Phone Battery? Stop Using It Immediately</h2>
+            <p>If your screen is lifting, the back glass feels spongy, or you smell sweet chemicals, disconnect the charger right away. Swollen lithium-ion batteries pose severe thermal runaway fire risks. Do not press or puncture the battery, and do not toss it in household bins. Bring it directly to 276 Maitland Rd for safe hazardous disposal and immediate cell replacement.</p>
+          </section>
+          <section>
+            <h2>Phone Battery Replacement Prices Newcastle (2026)</h2>
+            <ul>
+              <li><strong>iPhone 8 / X / XR / 11 Series:</strong> $89 (20–25 Mins, Premium 0-Cycle Cell)</li>
+              <li><strong>iPhone 12 / 13 / 14 Series:</strong> $99 (25–30 Mins, Health Calibration Spec)</li>
+              <li><strong>iPhone 15 / 16 Series:</strong> $119 (30 Mins, High-Cycle Density Cell)</li>
+              <li><strong>Samsung Galaxy S-Series (S21 to S26):</strong> $99–$119 (30 Mins, Fresh Li-Polymer)</li>
+              <li><strong>Google Pixel (Pixel 6 to 9):</strong> $89–$109 (30 Mins, Quick Charge Certified)</li>
+              <li><strong>iPad & Android Tablets:</strong> From $129 (Same Day Service)</li>
+              <li><strong>Apple Watch Series 4 to 10:</strong> From $89 (Same Day Service)</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Why Choose Mayfield Phone Repair for Battery Swaps</h2>
+            <ul>
+              <li><strong>~30-Minute Turnaround:</strong> Walk in anytime; most battery swaps take 20 to 30 minutes while you wait.</li>
+              <li><strong>Removes CPU Performance Throttling:</strong> A fresh battery stops iOS and Android performance throttling and eliminates system lag.</li>
+              <li><strong>90-Day Hardware Warranty:</strong> Full guarantee covering battery health and power stability.</li>
+              <li><strong>4.8★ Rating from 477+ Google Reviews:</strong> Newcastle's most trusted independent repair lab.</li>
+            </ul>
+          </section>
+          <footer>
+            <p><strong>Mayfield Phone Repair</strong> — 276 Maitland Rd, Mayfield NSW 2304</p>
+            <p>Call <a href="tel:0240491735">(02) 4049 1735</a> | <a href="/quote">Get a Free Battery Quote</a></p>
+          </footer>
+        </article>
+      `,
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Phone Battery Replacement Newcastle",
+        "url": `${BASE_URL}/battery-replacement-newcastle`,
+        "provider": { "@id": `${BASE_URL}/#organization` },
+        "serviceType": "Battery Replacement Service",
+        "areaServed": "Newcastle, NSW"
+      }
+    },
+    {
+      route: 'water-damage-phone-repair-newcastle',
+      title: 'Water Damage Phone Repair Newcastle – No Fix, No Fee | Mayfield',
+      desc: 'Dropped phone in water or ocean? Urgent ultrasonic chemical cleaning & motherboard data recovery in Newcastle. No Fix, No Fee policy. Walk in at 276 Maitland Rd.',
+      body: `
+        <article>
+          <header>
+            <p><strong>Emergency Liquid Decontamination Lab Newcastle</strong></p>
+            <h1>Water Damage Phone Repair Newcastle – No Fix, No Fee</h1>
+            <p>Dropped your phone in the bath, pool, ocean, or washing machine? Mayfield Phone Repair provides urgent ultrasonic chemical cleaning and component micro-soldering at 276 Maitland Rd, Mayfield with our transparent "No Fix, No Fee" policy. Don't let mineral corrosion destroy your logic board or wipe out your family photos. Walk straight in today.</p>
+          </header>
+          <section>
+            <h2>Crucial First Hour Advice: What To Do</h2>
+            <ol>
+              <li><strong>Power Off Immediately:</strong> Do not test buttons or check if the screen lights up. Cut the electrical circuit right away.</li>
+              <li><strong>Do NOT Put in Rice:</strong> Rice does not absorb internal moisture and deposits starch dust into ports, forming sticky conductive paste.</li>
+              <li><strong>Do NOT Plug in Charger:</strong> Sending 5V to 20V of electricity across wet circuits causes instant fatal short circuits.</li>
+              <li><strong>Rush to 276 Maitland Rd:</strong> Bring the phone in immediately for urgent battery isolation and ultrasonic solvent bath.</li>
+            </ol>
+          </section>
+          <section>
+            <h2>Water Damage Recovery Pricing Newcastle</h2>
+            <ul>
+              <li><strong>Emergency Teardown & Ultrasonic Bath:</strong> $89 (Credited towards repair if approved)</li>
+              <li><strong>Power Rail & Component Solder Repair:</strong> $149 (No Fix, No Fee policy)</li>
+              <li><strong>Advanced Logic Board Data Rescue:</strong> $199–$299 (No Data, No Fee policy)</li>
+            </ul>
+          </section>
+          <section>
+            <h2>Why Choose Mayfield Phone Repair for Water Damage</h2>
+            <ul>
+              <li><strong>Immediate Bench Priority:</strong> Liquid damage jobs are disassembled immediately to cut corrosion pathways.</li>
+              <li><strong>Industrial Ultrasonic Decontamination:</strong> 40kHz solvent baths strip away salt and minerals from underneath BGA chips.</li>
+              <li><strong>Data Recovery Focus:</strong> We specialize in saving unbacked family photos, contacts, and business records.</li>
+              <li><strong>No Fix, No Fee Guarantee:</strong> You only pay if your device or critical data is successfully restored.</li>
+            </ul>
+          </section>
+          <footer>
+            <p><strong>Mayfield Phone Repair</strong> — 276 Maitland Rd, Mayfield NSW 2304</p>
+            <p>Call <a href="tel:0240491735">(02) 4049 1735</a> | <a href="/quote">Request Priority Liquid Assessment</a></p>
+          </footer>
+        </article>
+      `,
+      schema: {
+        "@context": "https://schema.org",
+        "@type": "Service",
+        "name": "Water Damage Phone Repair Newcastle",
+        "url": `${BASE_URL}/water-damage-phone-repair-newcastle`,
+        "provider": { "@id": `${BASE_URL}/#organization` },
+        "serviceType": "Water Damage Diagnostic & Recovery",
+        "areaServed": "Newcastle, NSW"
+      }
+    },
+{
       route: 'second-hand-phones',
       title: 'Second-Hand & Refurbished Phones Mayfield | iPhone, Samsung',
       desc: 'Browse tested second-hand phones in Mayfield. Pick up in store at 276 Maitland Rd. 90-day warranty, clean IMEI & free data transfer included.',
@@ -2068,8 +2360,8 @@ async function runPrerender() {
       let subDesc = rawSubDesc.length <= 155 ? rawSubDesc : rawSubDesc.slice(0, 154) + '…';
 
       if (srv.id === 'phone-repair' && suburb.id === 'mayfield') {
-        subTitle = 'Phone Repairs Mayfield NSW | Screens, Batteries, Charge Ports';
-        subDesc = 'Local phone repair shop in Mayfield. Screen, battery and charging-port repairs for iPhone, Samsung, Pixel and more. See prices and book a time.';
+        subTitle = 'Phone Repair Mayfield NSW | 30-Min Screens & Batteries';
+        subDesc = 'Walk-in phone repairs at 276 Maitland Rd, Mayfield. iPhone, Samsung & Pixel screens and batteries fixed in ~30 mins. 90-day warranty. Open 7 days.';
       }
 
       // Rich multi-entity schema with LocalBusiness + Service + FAQPage
