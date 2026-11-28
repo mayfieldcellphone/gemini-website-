@@ -88,7 +88,7 @@ export default function SecondHandPhones() {
               </a>
               <div className="flex items-center gap-4 px-8 py-6 bg-white/5 backdrop-blur-md rounded-2xl border border-white/10">
                 <ShieldCheck className="w-6 h-6 text-emerald-400" />
-                <span className="text-sm font-bold text-white uppercase tracking-widest">In-Store Warranty</span>
+                <span className="text-sm font-bold text-white uppercase tracking-widest">90-Day In-Store Warranty</span>
               </div>
             </div>
           </motion.div>
@@ -224,6 +224,98 @@ export default function SecondHandPhones() {
                 </div>
               </div>
             </a>
+          </div>
+        </div>
+      </section>
+
+      {/* Refurbished vs Brand New Section */}
+      <section className="px-6 md:px-12 py-20 bg-slate-50 border-t border-slate-200">
+        <div className="max-w-6xl mx-auto space-y-10">
+          <div className="text-center max-w-3xl mx-auto space-y-3">
+            <h2 className="text-xs font-black text-blue-600 uppercase tracking-widest">Smart Buying Guide</h2>
+            <h3 className="text-3xl md:text-5xl font-bold font-display text-slate-900">
+              Refurbished vs. Brand New: Why Pay More?
+            </h3>
+            <p className="text-slate-600 text-lg">
+              Save hundreds of dollars without sacrificing performance, battery longevity, or software support.
+            </p>
+          </div>
+
+          <div className="overflow-x-auto bg-white rounded-3xl border border-slate-200 shadow-sm p-6 sm:p-8">
+            <table className="w-full text-left border-collapse text-sm sm:text-base">
+              <thead>
+                <tr className="border-b border-slate-200 text-xs font-bold uppercase tracking-wider text-slate-500 bg-slate-50">
+                  <th className="py-4 px-4">Feature</th>
+                  <th className="py-4 px-4 text-blue-600 font-extrabold">Mayfield Refurbished Phone</th>
+                  <th className="py-4 px-4 text-slate-500">Brand New Retail Device</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                <tr>
+                  <td className="py-4 px-4 font-bold text-slate-900">Purchase Price</td>
+                  <td className="py-4 px-4 font-bold text-emerald-600">Save 40% to 60% ($400 – $900 savings)</td>
+                  <td className="py-4 px-4 text-slate-500">$1,400 to $2,400+ MSRP</td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-4 font-bold text-slate-900">Hardware & Screen</td>
+                  <td className="py-4 px-4 text-slate-700">100% genuine OEM display with True Tone & Face ID</td>
+                  <td className="py-4 px-4 text-slate-500">Factory original</td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-4 font-bold text-slate-900">Battery Health</td>
+                  <td className="py-4 px-4 text-slate-700">Tested 85%+ or fitted with brand new 0-cycle cell</td>
+                  <td className="py-4 px-4 text-slate-500">100% capacity</td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-4 font-bold text-slate-900">Network & IMEI Status</td>
+                  <td className="py-4 px-4 text-slate-700">Clean Australian IMEI, network unlocked (all carriers)</td>
+                  <td className="py-4 px-4 text-slate-500">Unlocked or locked to plan</td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-4 font-bold text-slate-900">Data Transfer</td>
+                  <td className="py-4 px-4 font-semibold text-blue-600">Free in-store setup & complete data transfer</td>
+                  <td className="py-4 px-4 text-slate-500">DIY or paid carrier fee</td>
+                </tr>
+                <tr>
+                  <td className="py-4 px-4 font-bold text-slate-900">Warranty Support</td>
+                  <td className="py-4 px-4 font-semibold text-slate-900">90-Day direct local workshop warranty</td>
+                  <td className="py-4 px-4 text-slate-500">Manufacturer warranty</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      {/* Frequently Asked Questions */}
+      <section className="px-6 md:px-12 py-20 bg-white border-t border-slate-200">
+        <div className="max-w-4xl mx-auto space-y-8">
+          <div className="text-center space-y-2">
+            <h2 className="text-3xl md:text-4xl font-bold font-display text-slate-900">
+              Frequently Asked Questions: Used Phones Newcastle
+            </h2>
+            <p className="text-slate-600">
+              Clear answers before you purchase a refurbished smartphone from our Mayfield store.
+            </p>
+          </div>
+
+          <div className="space-y-4">
+            <div className="p-6 bg-slate-50 rounded-2xl border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-lg">Are your second-hand phones network unlocked?</h3>
+              <p className="text-slate-600 text-sm leading-relaxed">Yes, 100%. Every refurbished phone sold at Mayfield Phone Repair is network unlocked and tested on Australian 4G and 5G networks including Telstra, Optus, and Vodafone.</p>
+            </div>
+            <div className="p-6 bg-slate-50 rounded-2xl border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-lg">What does your 90-day warranty cover?</h3>
+              <p className="text-slate-600 text-sm leading-relaxed">Our written 90-day warranty covers all hardware functionality: screen digitizer, battery holding charge, cameras, speakers, microphones, and charging ports. If an internal fault develops, we repair or replace it directly at our Mayfield workshop.</p>
+            </div>
+            <div className="p-6 bg-slate-50 rounded-2xl border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-lg">Do you help transfer my photos and contacts from my old phone?</h3>
+              <p className="text-slate-600 text-sm leading-relaxed">Yes! When you buy a refurbished phone from us, our technicians transfer all your contacts, photos, WhatsApp messages, and apps for free while you wait.</p>
+            </div>
+            <div className="p-6 bg-slate-50 rounded-2xl border border-slate-200 space-y-2">
+              <h3 className="font-bold text-slate-900 text-lg">Can I trade in my damaged or broken phone?</h3>
+              <p className="text-slate-600 text-sm leading-relaxed">Absolutely. Even if your old iPhone or Samsung has a shattered screen or flat battery, bring it to 276 Maitland Rd for a rapid 5-minute appraisal. We offer instant store credit towards your next device.</p>
+            </div>
           </div>
         </div>
       </section>

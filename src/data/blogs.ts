@@ -59,7 +59,7 @@ export const blogPosts: BlogPost[] = [
     tags: ['Australia', 'Repair Pricing', 'Iphone'],
     content: `
       <section class="space-y-8">
-        <p class="text-xl leading-relaxed text-slate-600">Get accurate pricing for iPhone screen repair across Australia including Sydney and nearby areas. Understand repair options, price ranges, and what you should expect to pay. This guide saves you time and money while helping you choose the best service.</p>
+        <p class="text-xl leading-relaxed text-slate-600">Get accurate pricing for iPhone screen repair across Newcastle, Mayfield, and the Hunter Region. Understand repair options, price ranges, and what you should expect to pay. This guide saves you time and money while helping you choose the best service.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">Market Rates in 2026</h2>
         <p class="text-lg text-slate-600 leading-relaxed">Whether you are in Mayfield or Newcastle, knowing the standard market rate helps you avoid overpriced services. Click to compare prices and book your repair today.</p>
       </section>
@@ -2556,7 +2556,12 @@ export const blogPosts: BlogPost[] = [
           </div>
         </div>
 
-        <div class="mt-8 bg-slate-900 text-white p-8 md:p-12 rounded-[2.5rem] shadow-2xl relative overflow-hidden text-center">
+        <div class="my-8 bg-amber-50 border-2 border-amber-300 p-6 rounded-2xl text-center">
+          <h3 class="text-xl font-bold font-display text-amber-950 mb-2">Port Still Not Charging? Bring It In</h3>
+          <p class="text-amber-900 mb-4 max-w-xl mx-auto">Port cleaning & repair in ~30 mins at 276 Maitland Rd, Mayfield. Free stereo microscope inspection and zero diagnostic fee.</p>
+          <a href="/quote" class="inline-block bg-amber-600 hover:bg-amber-500 text-white font-bold px-6 py-3 rounded-xl transition-all shadow-md">Get a Free Port Quote &rarr;</a>
+        </div>
+<div class="mt-8 bg-slate-900 text-white p-8 md:p-12 rounded-[2.5rem] shadow-2xl relative overflow-hidden text-center">
           <h2 class="text-2xl md:text-3xl font-bold font-display text-white mb-4">Ready to Fix Your iPhone Screen in Newcastle?</h2>
           <p class="text-slate-300 max-w-2xl mx-auto mb-6">Drop into our workshop at 276 Maitland Rd, Mayfield NSW 2304. No appointment necessary. Free diagnostic check and up-front pricing guaranteed.</p>
           <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -3194,11 +3199,11 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: '44-samsung-galaxy-ai-vs-google-pixel-ai-comparison',
-    title: 'Galaxy AI vs Pixel AI: Which Photo Editor Wins in 2026?',
+    title: 'Samsung Galaxy AI vs Google Pixel AI: Photo Editing Compared',
     slug: 'samsung-galaxy-ai-vs-google-pixel-ai-photo-editing-assistant-2026',
     author: 'Mobile Tech & AI Specialist',
     date: '2026-07-27',
-    excerpt: 'We tested Galaxy AI and Google Pixel AI photo editing side by side. See which one erases, fixes and enhances better before you buy.',
+    excerpt: 'Samsung Galaxy AI vs Google Pixel AI photo editing compared for 2026. See which phone edits photos better, and get expert phone help in Mayfield, Newcastle.',
     imageUrl: 'https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?auto=format&fit=crop&q=80&w=800',
     tags: ['Galaxy AI', 'Google Pixel AI', 'AI Assistant', 'Phone Comparison'],
     content: `
@@ -4934,9 +4939,9 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: '132-how-to-clean-phone-charging-port-safely',
-    title: 'How to Clean a Phone Charging Port Safely (And When to Stop)',
+    title: 'How to Clean a Phone Charging Port Safely (5 Steps) | Mayfield Phone Repair',
     slug: 'how-to-clean-phone-charging-port-safely',
-    excerpt: 'Is your phone not charging or the cable falling out? Here is how to safely clean lint from iPhone and Android ports without breaking sensitive pins.',
+    excerpt: 'Phone not charging? Clean the port safely in 2 minutes — no pins or needles. Still stuck? We clean & repair charging ports in Mayfield, Newcastle while you wait.',
     date: '2026-11-20',
     readTime: '4 min read',
     author: 'Khalil Ahmad',
