@@ -2,6 +2,11 @@ import { servicesData } from './services';
 import { brands } from './brands';
 import scheduledPublishedBlogs from './scheduledPublishedBlogs.json';
 
+export interface BlogFaqItem {
+  question: string;
+  answer: string;
+}
+
 export interface BlogPost {
   id: string;
   title: string;
@@ -12,6 +17,7 @@ export interface BlogPost {
   author: string;
   imageUrl: string;
   tags: string[];
+  faqs?: BlogFaqItem[];
 }
 
 export const blogPosts: BlogPost[] = [
@@ -307,7 +313,7 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">When your phone breaks, you don't just want it fixed—you want it fixed right. Searching for "phone repair near me" in Newcastle can be overwhelming, but <strong>Mayfield Phone Repair</strong> is here to make the process simple and stress-free.</p>
 
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">The Local Advantage</h2>
-        <p class="text-lg text-slate-600 leading-relaxed">Unlike big-box stores or mail-in depots that can take weeks, our Mayfield store offers "while-you-wait" service for most common issues. You talk directly to the technician who is repairing your device, ensuring clear communication and faster results.</p>
+        <p class="text-lg text-slate-600 leading-relaxed">Unlike big-box stores or mail-in depots that can take weeks, our Mayfield store offers "while-you-wait" service for most common issues. You talk directly to the technician who is repairing your device, ensuring clear communication and faster results. Need weekend help? We are open 7 days — see our <a href="/blog/open-sunday-phone-repair-newcastle" class="text-blue-600 font-bold hover:underline">open Sunday phone repair guide for Newcastle</a>.</p>
 
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">Repairs We Handle Every Day</h2>
         <div class="grid sm:grid-cols-2 gap-4">
@@ -667,7 +673,7 @@ export const blogPosts: BlogPost[] = [
         </div>
 
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">The "Safe" Cleaning Method</h2>
-        <p class="text-lg text-slate-600 leading-relaxed"><strong>Warning:</strong> Never use a metal needle or paperclip to clean your port. This can short-circuit the live power pins and kill the phone instantly. Instead, use a non-conductive wooden toothpick or specialized brush. If you're nervous, bring it to our Mayfield shop—we offer <strong>professional port cleaning</strong> in under 5 minutes.</p>
+        <p class="text-lg text-slate-600 leading-relaxed"><strong>Warning:</strong> Never use a metal needle or paperclip to clean your port. This can short-circuit the live power pins and kill the phone instantly. Instead, use a non-conductive wooden toothpick or specialized brush. If you're nervous, bring it to our Mayfield shop—we offer <strong>professional port cleaning</strong> in under 5 minutes. Not sure whether your phone only needs a clean or a full part swap? Read our <a href="/blog/charging-port-clean-vs-replacement-newcastle" class="text-blue-600 font-bold hover:underline">charging port clean vs replacement guide for Newcastle</a>.</p>
 
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">When a Repair is Mandatory</h2>
         <p class="text-lg text-slate-600 leading-relaxed">If the phone only charges at a certain angle, or if it charges extremely slowly despite using a fast-charging brick, the charging port assembly or the internal "dock ribbon" has likely failed. Our team at Mayfield Phone Repair can swap these parts in under 45 minutes for most models.</p>
@@ -1085,7 +1091,7 @@ export const blogPosts: BlogPost[] = [
 
         <div class="p-8 bg-slate-50 border border-slate-200 rounded-3xl">
           <h3 class="text-xl font-bold mb-4 font-display">Deep Cleaning vs Repair</h3>
-          <p class="text-slate-500 italic font-medium">Sometimes a professional ultrasonic clean is all that's needed to fix a "broken" port. We always diagnose the simplest fix first to save you money.</p>
+          <p class="text-slate-500 italic font-medium">Sometimes a professional ultrasonic clean is all that's needed to fix a "broken" port. We always diagnose the simplest fix first to save you money. See our detailed <a href="/blog/charging-port-clean-vs-replacement-newcastle" class="text-blue-600 font-bold hover:underline">charging port clean vs replacement guide in Newcastle</a> for signs of lint vs pin damage.</p>
         </div>
       </section>
     `
@@ -2037,7 +2043,7 @@ export const blogPosts: BlogPost[] = [
     tags: ['iPhone Charging', 'Mayfield Newcastle', 'Fix Guide'],
     content: `
       <section class="space-y-8">
-        <p class="text-xl leading-relaxed text-slate-600">If your iPhone isn't charging, it could be a dirty port or a hardware failure. Our <a href="/service/charging-port-repair" class="text-blue-600 hover:underline">charging port repair guide</a> for Mayfield residents helps you identify the issue fast.</p>
+        <p class="text-xl leading-relaxed text-slate-600">If your iPhone isn't charging, it could be a dirty port or a hardware failure. Our <a href="/service/charging-port-repair" class="text-blue-600 hover:underline">charging port repair guide</a> for Mayfield residents helps you identify the issue fast — or compare symptoms in our <a href="/blog/charging-port-clean-vs-replacement-newcastle" class="text-blue-600 font-bold hover:underline">charging port clean vs replacement Newcastle guide</a>.</p>
       </section>
     `
   },
@@ -4033,7 +4039,7 @@ export const blogPosts: BlogPost[] = [
           </div>
         </div>
 
-        <p class="text-xl leading-relaxed text-slate-600">Before assuming your phone needs an expensive charging port replacement, walk into <strong>Mayfield Phone Repair</strong> at 276 Maitland Rd. Our technicians perform a microscopic port inspection free of charge.</p>
+        <p class="text-xl leading-relaxed text-slate-600">Before assuming your phone needs an expensive charging port replacement, walk into <strong>Mayfield Phone Repair</strong> at 276 Maitland Rd. Our technicians perform a microscopic port inspection free of charge. For a full breakdown of what happens during a clean vs replacement (and how to test safely at home), read our <a href="/blog/charging-port-clean-vs-replacement-newcastle" class="text-blue-600 font-bold hover:underline">charging port clean vs replacement guide for Newcastle</a>.</p>
 
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">Symptoms: Lint vs Broken Hardware</h2>
         <div class="space-y-4">

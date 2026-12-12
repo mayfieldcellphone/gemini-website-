@@ -58,5 +58,97 @@
     "read_time": "7 min read",
     "published": true,
     "published_at": "2026-11-26"
+  },
+  {
+    "slug": "charging-port-clean-vs-replacement-newcastle",
+    "publish_date": "2026-12-15",
+    "title": "Charging Port Clean vs Replacement in Newcastle",
+    "meta_description": "Phone not charging in Mayfield or Newcastle? Learn when a microscopic charging port cleaning fixes it vs when port replacement is needed. Free check-up.",
+    "category": "Charging Port Diagnostics",
+    "read_time": "5 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "How long does a charging port clean take?",
+        "answer": "Usually while you wait, right after our technician inspects the port under magnification and removes compacted debris."
+      },
+      {
+        "question": "Will cleaning fix every charging problem?",
+        "answer": "No — if the internal pins or board are damaged, charging port replacement or board-level repair may be needed. We will show you the test result before quoting."
+      },
+      {
+        "question": "How much does charging port cleaning or replacement cost in Newcastle?",
+        "answer": "Repair cost depends on your phone model and whether the port only needs cleaning or a full hardware replacement. We offer a free check-up in Mayfield, or you can message your model and a photo of the port on WhatsApp 0431 618 100 for a fast quote."
+      }
+    ]
+  },
+  {
+    "slug": "open-sunday-phone-repair-newcastle",
+    "publish_date": "2026-12-18",
+    "title": "Open Sunday Phone Repair Newcastle (Open 7 Days)",
+    "meta_description": "Need phone repair open Sunday in Newcastle or Mayfield? Visit Mayfield Phone Repair at 276 Maitland Rd Sun 10am-2pm, walk-ins welcome, 7 days a week.",
+    "category": "Local Workshop Hours",
+    "read_time": "4 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "Do I need a booking for Sunday phone repair in Mayfield?",
+        "answer": "Walk-ins are welcome on Sundays from 10:00am to 2:00pm. Sending your phone model and a photo on WhatsApp 0431 618 100 first helps us confirm your part is in stock and estimate turnaround before you drive over."
+      },
+      {
+        "question": "Where is Mayfield Phone Repair located?",
+        "answer": "We are located at 276 Maitland Rd, Mayfield NSW 2304, just minutes from Newcastle CBD, Waratah, Tighes Hill, Hamilton, and Islington."
+      },
+      {
+        "question": "Can I get my phone repaired outside standard opening hours?",
+        "answer": "Yes, after-hours repairs are available strictly by appointment only. Leave your name, mobile, phone model, and issue in the website chat or on WhatsApp 0431 618 100 and we will call back to confirm. Please do not come to the shop after hours until your appointment is confirmed."
+      }
+    ]
+  },
+  {
+    "slug": "mobile-phone-repair-vs-repair-shop-newcastle",
+    "publish_date": "2026-12-22",
+    "title": "Mobile Phone Repair vs Repair Shop in Newcastle",
+    "meta_description": "Comparing mobile phone repair vans vs a local repair shop in Newcastle and Mayfield. Honest guide to turnaround, diagnostics, part quality, and warranty.",
+    "category": "Local Repair Comparison",
+    "read_time": "5 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "Is mobile come-to-you phone repair cheaper than a repair shop?",
+        "answer": "Headline prices can sometimes look lower, but screen and battery prices vary widely by model and part quality. Always compare part grade, warranty coverage, and what is included in the fixed quote before booking."
+      },
+      {
+        "question": "Can a repair shop fix faults that mobile repair vans cannot?",
+        "answer": "Often yes. Walk-in workshops carry full bench diagnostic equipment, stereo microscopes, ultrasonic baths, and micro-soldering stations needed for water damage, charging faults, Face ID issues, data recovery, and board-level repairs."
+      },
+      {
+        "question": "How do I get a quick quote from Mayfield Phone Repair before visiting?",
+        "answer": "Send your phone model and a photo of the damage on WhatsApp 0431 618 100 for a fast quote, or drop into 276 Maitland Rd, Mayfield for a free check-up. We are open 7 days including Sunday 10am to 2pm."
+      }
+    ]
+  },
+  {
+    "slug": "phone-repair-warranty-explained-newcastle",
+    "publish_date": "2026-12-29",
+    "title": "Phone Repair Warranty Newcastle: 90 Days vs 5 Years",
+    "meta_description": "Phone repair warranty Newcastle & screen replacement warranty Australia explained. Compare what 90-day shop warranties and 5-year claims actually cover.",
+    "category": "Warranty & Consumer Guide",
+    "read_time": "5 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "Does a phone repair warranty cover a screen I crack again?",
+        "answer": "No — new accidental damage such as drops, cracks, pressure damage, or liquid ingress is not a part defect and is excluded from standard repair warranties."
+      },
+      {
+        "question": "Should I always choose the repairer advertising the longest warranty?",
+        "answer": "Only if the coverage, exclusions, part quality, and local face-to-face support are equal. Most genuine part or workmanship faults show up quickly, so clear written coverage and an accessible local shop often matter more than a headline number."
+      },
+      {
+        "question": "How do warranty checks work at Mayfield Phone Repair?",
+        "answer": "Mayfield Phone Repair provides a 90-day warranty on repairs. If a repaired part develops a fault under warranty, simply bring your phone and receipt back to 276 Maitland Rd, Mayfield (open 7 days) and our technician will re-check it with you face to face."
+      }
+    ]
   }
 ]

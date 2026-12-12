@@ -24,7 +24,7 @@ export default function BlogPostPage() {
   const { openBooking } = useUI();
   const { hash } = useLocation();
   const [copied, setCopied] = useState(false);
-  const today = new Date().toISOString().split('T')[0];
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Sydney' }).format(new Date());
   const post = blogPosts.find(p => p.slug === slug && p.date <= today);
 
   const handleShare = async () => {
@@ -114,6 +114,64 @@ export default function BlogPostPage() {
               }
             ]
           })}
+        </script>
+        <script type="application/ld+json">
+          {JSON.stringify(
+            post.faqs?.length
+              ? {
+                  "@context": "https://schema.org",
+                  "@graph": [
+                    {
+                      "@type": "Article",
+                      "headline": post.title,
+                      "description": post.excerpt,
+                      "image": post.imageUrl,
+                      "datePublished": post.date,
+                      "dateModified": post.date,
+                      "mainEntityOfPage": `https://mayfieldphonerepair.com.au/blog/${post.slug}`,
+                      "author": {
+                        "@type": "Organization",
+                        "name": post.author || "Mayfield Phone Repair Senior Bench Team"
+                      },
+                      "publisher": {
+                        "@type": "Organization",
+                        "name": "Mayfield Phone Repair",
+                        "url": "https://mayfieldphonerepair.com.au"
+                      }
+                    },
+                    {
+                      "@type": "FAQPage",
+                      "mainEntity": post.faqs.map(faq => ({
+                        "@type": "Question",
+                        "name": faq.question,
+                        "acceptedAnswer": {
+                          "@type": "Answer",
+                          "text": faq.answer
+                        }
+                      }))
+                    }
+                  ]
+                }
+              : {
+                  "@context": "https://schema.org",
+                  "@type": "Article",
+                  "headline": post.title,
+                  "description": post.excerpt,
+                  "image": post.imageUrl,
+                  "datePublished": post.date,
+                  "dateModified": post.date,
+                  "mainEntityOfPage": `https://mayfieldphonerepair.com.au/blog/${post.slug}`,
+                  "author": {
+                    "@type": "Organization",
+                    "name": post.author || "Mayfield Phone Repair Senior Bench Team"
+                  },
+                  "publisher": {
+                    "@type": "Organization",
+                    "name": "Mayfield Phone Repair",
+                    "url": "https://mayfieldphonerepair.com.au"
+                  }
+                }
+          )}
         </script>
       </Helmet>
       

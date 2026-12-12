@@ -30,7 +30,7 @@ export default function BlogPage() {
     window.scrollTo(0, 0);
   }, []);
 
-  const today = new Date().toISOString().split('T')[0];
+  const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Sydney' }).format(new Date());
   const publishedPosts = blogPosts
     .filter(post => post.date <= today)
     .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime());

@@ -8,7 +8,7 @@ import { modelRepairData } from '../src/data/modelData';
 import { extraSuburbs } from '../src/data/extraSuburbs';
 
 const BASE_URL = 'https://mayfieldphonerepair.com.au';
-const TODAY = new Date().toISOString().split('T')[0];
+const TODAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Sydney' }).format(new Date());
 
 // High-value core static pages
 const staticPages = [

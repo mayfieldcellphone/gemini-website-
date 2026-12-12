@@ -8,7 +8,7 @@ import { seoServiceDetails } from '../src/data/seoServiceContent';
 import { modelRepairData } from '../src/data/modelData';
 
 const BASE_URL = 'https://mayfieldphonerepair.com.au';
-const TODAY = new Date().toISOString().split('T')[0];
+const TODAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Sydney' }).format(new Date());
 const DIST_DIR = path.join(process.cwd(), 'dist');
 
 // Define general business config for schemas
@@ -2023,13 +2023,14 @@ async function runPrerender() {
       postDesc = postDesc + '…';
     }
 
-    // Schema
-    const articleSchema = {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
+    // Schema (emit Article + FAQPage graph when post includes FAQs)
+    const articleNode = {
+      "@type": post.faqs?.length ? "Article" : "BlogPosting",
       "headline": post.title,
       "image": post.imageUrl,
       "datePublished": post.date,
+      "dateModified": post.date,
+      "mainEntityOfPage": `${BASE_URL}/blog/${post.slug}`,
       "author": {
         "@type": "Organization",
         "name": post.author || "Mayfield Phone Repair Team"
@@ -2037,6 +2038,29 @@ async function runPrerender() {
       "publisher": businessLocalSchema,
       "description": post.excerpt
     };
+
+    const articleSchema = post.faqs?.length
+      ? {
+          "@context": "https://schema.org",
+          "@graph": [
+            articleNode,
+            {
+              "@type": "FAQPage",
+              "mainEntity": post.faqs.map(faq => ({
+                "@type": "Question",
+                "name": faq.question,
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": faq.answer
+                }
+              }))
+            }
+          ]
+        }
+      : {
+          "@context": "https://schema.org",
+          ...articleNode
+        };
 
     // Body content strips the reactive components and leaves raw html (safely)
     let postBody = `

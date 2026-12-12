@@ -653,7 +653,7 @@ export default function Home() {
 
           <div className="grid md:grid-cols-3 gap-8">
             {blogPosts
-              .filter(post => post.date <= new Date().toISOString().split('T')[0])
+              .filter(post => post.date <= new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Sydney' }).format(new Date()))
               .sort((a, b) => new Date(b.date).getTime() - new Date(a.date).getTime())
               .slice(0, 3)
               .map((post) => (

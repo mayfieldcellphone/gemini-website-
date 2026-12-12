@@ -126,10 +126,12 @@ def sync_to_react_blogs(post, html_file: Path, pub_date_str: str):
             "author": "Mayfield Phone Repair Senior Bench Team",
             "date": pub_date_str,
             "excerpt": post["meta_description"],
-            "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=800",
-            "tags": [post.get("category", "Repair Guide"), "Newcastle", "Mayfield"],
+            "imageUrl": post.get("image_url") or "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=800",
+            "tags": post.get("tags") or [post.get("category", "Repair Guide"), "Newcastle", "Mayfield"],
             "content": content_html,
         }
+        if post.get("faqs"):
+            entry["faqs"] = post["faqs"]
 
         updated = [item for item in existing if item.get("slug") != post["slug"]]
         updated.append(entry)
