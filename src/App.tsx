@@ -29,6 +29,11 @@ const WarrantyGuidePage = lazy(() => import('./pages/WarrantyGuidePage'));
 const InsuranceClaimPage = lazy(() => import('./pages/InsuranceClaimPage'));
 const PaymentOptionsPage = lazy(() => import('./pages/PaymentOptionsPage'));
 const TradeInPage = lazy(() => import('./pages/TradeInPage'));
+const GooglePixelScreenRepairPage = lazy(() => import('./pages/GooglePixelScreenRepairPage'));
+const IphoneRepairNewcastlePage = lazy(() => import('./pages/IphoneRepairNewcastlePage'));
+const Ps5RepairNewcastlePage = lazy(() => import('./pages/Ps5RepairNewcastlePage'));
+const BatteryReplacementNewcastlePage = lazy(() => import('./pages/BatteryReplacementNewcastlePage'));
+const WaterDamageRepairNewcastlePage = lazy(() => import('./pages/WaterDamageRepairNewcastlePage'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
 export default function App() {
@@ -76,6 +81,14 @@ export default function App() {
           <Route path="accessories" element={<AccessoriesPage />} />
           <Route path="corporate-repairs" element={<CorporateRepairs />} />
           <Route path="sitemap" element={<SitemapPage />} />
+          
+          {/* High-Intent Service Landing Pages */}
+          <Route path="google-pixel-screen-repair" element={<GooglePixelScreenRepairPage />} />
+          <Route path="iphone-repair-newcastle" element={<IphoneRepairNewcastlePage />} />
+          <Route path="ps5-repair-newcastle" element={<Ps5RepairNewcastlePage />} />
+          <Route path="battery-replacement-newcastle" element={<BatteryReplacementNewcastlePage />} />
+          <Route path="water-damage-phone-repair-newcastle" element={<WaterDamageRepairNewcastlePage />} />
+
           <Route path=":serviceKeyword/:suburbId" element={<SuburbPage />} />
           <Route path="*" element={<NotFound />} />
         </Route>

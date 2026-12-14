@@ -120,7 +120,20 @@ export default function Layout({ children }: { children?: React.ReactNode }) {
                 "postalCode": "2304",
                 "addressCountry": "AU"
               },
-              "areaServed": ["Mayfield", "Newcastle", "Hunter Region"],
+              "areaServed": ["Mayfield", "Newcastle", "Hamilton", "Wallsend", "Jesmond", "Lambton", "Kotara", "Charlestown", "Maitland", "Cardiff", "Hunter Region"],
+              "geo": {
+                "@type": "GeoCoordinates",
+                "latitude": -32.8988,
+                "longitude": 151.7345
+              },
+              "hasMap": "https://maps.google.com/?q=276+Maitland+Rd+Mayfield+NSW+2304",
+              "aggregateRating": {
+                "@type": "AggregateRating",
+                "ratingValue": "4.8",
+                "reviewCount": "477",
+                "bestRating": "5",
+                "worstRating": "1"
+              },
               "openingHoursSpecification": [
                 {
                   "@type": "OpeningHoursSpecification",

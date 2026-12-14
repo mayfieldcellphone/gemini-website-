@@ -57,7 +57,7 @@ export const brands: Brand[] = [
     name: 'Google', 
     customTitle: 'Google Pixel Repair Newcastle | Screen & Battery Fix',
     customH1: 'Google Pixel Repairs in Mayfield, Newcastle',
-    customMetaDesc: 'Cracked Pixel screen, battery draining fast, or port issues? Expert Google Pixel repairs at 276 Maitland Rd Mayfield. 30-min turnaround, 90-day warranty.',
+    customMetaDesc: 'Google Pixel repairs in Mayfield, Newcastle. Pixel 6, 7 & 8 screen repair prices from $189, battery replacements & fast walk-in service with 90-day warranty.',
     description: 'Cracked Pixel screen, battery draining fast, or a charging port that won\'t hold a cable? We repair Google Pixel phones at our Mayfield shop, 276 Maitland Rd, with no need to post your phone away.', 
     longDescription: 'Cracked Pixel screen, battery draining fast, or a charging port that won\'t hold a cable? We repair Google Pixel phones at our Mayfield shop, 276 Maitland Rd, with no need to post your phone away. We fix Pixel 6, 6a, 6 Pro, 7, 7a, 8, 9 and 10 series screens, batteries, charging ports, and Tensor cooling assemblies in 30–45 minutes with a 90-day comprehensive warranty.',
     color: 'from-blue-500 to-green-600', 
