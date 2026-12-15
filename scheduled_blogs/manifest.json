@@ -66,7 +66,7 @@
     "meta_description": "Phone not charging in Mayfield or Newcastle? Learn when a microscopic charging port cleaning fixes it vs when port replacement is needed. Free check-up.",
     "category": "Charging Port Diagnostics",
     "read_time": "5 min read",
-    "published": false,
+    "published": true,
     "faqs": [
       {
         "question": "How long does a charging port clean take?",
@@ -80,7 +80,8 @@
         "question": "How much does charging port cleaning or replacement cost in Newcastle?",
         "answer": "Repair cost depends on your phone model and whether the port only needs cleaning or a full hardware replacement. We offer a free check-up in Mayfield, or you can message your model and a photo of the port on WhatsApp 0431 618 100 for a fast quote."
       }
-    ]
+    ],
+    "published_at": "2026-12-15"
   },
   {
     "slug": "open-sunday-phone-repair-newcastle",
