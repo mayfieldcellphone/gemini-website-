@@ -2199,7 +2199,7 @@ export const blogPosts: BlogPost[] = [
     tags: ['Charging Port', 'Mayfield Newcastle', 'Fast Fix'],
     content: `
       <section class="space-y-8">
-        <p class="text-xl leading-relaxed text-slate-600">Is your cable falling out or only charging at a certain angle? You likely need a <a href="/service/charging-port-repair" class="text-blue-600 hover:underline">charging port clean or replacement</a>. In Mayfield, we can often clear debris and fix the port in minutes, saving you from a full replacement.</p>
+        <p class="text-xl leading-relaxed text-slate-600">Is your cable falling out or only charging at a certain angle? You likely need a <a href="/service/charging-port-repair" class="text-blue-600 hover:underline">charging port clean or replacement</a>. In Mayfield, we can often clear debris and fix the port in minutes, saving you from a full replacement — see our <a href="/blog/charging-port-clean-vs-replacement-newcastle" class="text-blue-600 font-bold hover:underline">charging port clean vs replacement guide for Newcastle</a> for what to check first.</p>
       </section>
     `
   },

@@ -74,7 +74,7 @@
       },
       {
         "question": "Will cleaning fix every charging problem?",
-        "answer": "No — if the internal pins or board are damaged, charging port replacement or board-level repair may be needed. We will show you the test result before quoting."
+        "answer": "No — if the internal pins or the board are damaged, charging port replacement or board-level repair may be needed. We will show you the test result before quoting."
       },
       {
         "question": "How much does charging port cleaning or replacement cost in Newcastle?",
@@ -93,8 +93,8 @@
     "published": false,
     "faqs": [
       {
-        "question": "Do I need a booking for Sunday phone repair in Mayfield?",
-        "answer": "Walk-ins are welcome on Sundays from 10:00am to 2:00pm. Sending your phone model and a photo on WhatsApp 0431 618 100 first helps us confirm your part is in stock and estimate turnaround before you drive over."
+        "question": "Do I need a booking on Sunday?",
+        "answer": "Walk-ins are welcome on Sundays from 10:00am to 2:00pm. Sending your phone model and a photo on WhatsApp 0431 618 100 first helps us confirm your part is in stock before you drive over."
       },
       {
         "question": "Where is Mayfield Phone Repair located?",
@@ -116,11 +116,11 @@
     "published": false,
     "faqs": [
       {
-        "question": "Is mobile come-to-you phone repair cheaper than a repair shop?",
-        "answer": "Headline prices can sometimes look lower, but screen and battery prices vary widely by model and part quality. Always compare part grade, warranty coverage, and what is included in the fixed quote before booking."
+        "question": "Is mobile repair cheaper than visiting a repair shop?",
+        "answer": "Headline prices can look lower, but screen and battery prices vary by model and part quality. Always compare part grade, warranty coverage, and what is included in the quote before booking."
       },
       {
-        "question": "Can a repair shop fix faults that mobile repair vans cannot?",
+        "question": "Can a repair shop fix what mobile repair cannot?",
         "answer": "Often yes. Walk-in workshops carry full bench diagnostic equipment, stereo microscopes, ultrasonic baths, and micro-soldering stations needed for water damage, charging faults, Face ID issues, data recovery, and board-level repairs."
       },
       {
@@ -139,16 +139,16 @@
     "published": false,
     "faqs": [
       {
-        "question": "Does a phone repair warranty cover a screen I crack again?",
+        "question": "Does warranty cover a screen I crack again?",
         "answer": "No — new accidental damage such as drops, cracks, pressure damage, or liquid ingress is not a part defect and is excluded from standard repair warranties."
       },
       {
-        "question": "Should I always choose the repairer advertising the longest warranty?",
-        "answer": "Only if the coverage, exclusions, part quality, and local face-to-face support are equal. Most genuine part or workmanship faults show up quickly, so clear written coverage and an accessible local shop often matter more than a headline number."
+        "question": "Should I choose the longest advertised warranty?",
+        "answer": "Only if the written coverage, exclusions, part quality, and local face-to-face support are equal. Most genuine part or workmanship faults show up quickly, so clear coverage and an accessible local shop often matter more than a headline number."
       },
       {
         "question": "How do warranty checks work at Mayfield Phone Repair?",
-        "answer": "Mayfield Phone Repair provides a 90-day warranty on repairs. If a repaired part develops a fault under warranty, simply bring your phone and receipt back to 276 Maitland Rd, Mayfield (open 7 days) and our technician will re-check it with you face to face."
+        "answer": "Mayfield Phone Repair provides a 90-day warranty on repairs. If a repaired part develops a fault under warranty, bring your phone and receipt back to 276 Maitland Rd, Mayfield (open 7 days) and our technician will re-check it with you face to face."
       }
     ]
   }
