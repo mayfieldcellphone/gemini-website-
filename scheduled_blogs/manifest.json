@@ -90,7 +90,7 @@
     "meta_description": "Need phone repair open Sunday in Newcastle or Mayfield? Visit Mayfield Phone Repair at 276 Maitland Rd Sun 10am-2pm, walk-ins welcome, 7 days a week.",
     "category": "Local Workshop Hours",
     "read_time": "4 min read",
-    "published": false,
+    "published": true,
     "faqs": [
       {
         "question": "Do I need a booking on Sunday?",
@@ -104,7 +104,8 @@
         "question": "Can I get my phone repaired outside standard opening hours?",
         "answer": "Yes, after-hours repairs are available strictly by appointment only. Leave your name, mobile, phone model, and issue in the website chat or on WhatsApp 0431 618 100 and we will call back to confirm. Please do not come to the shop after hours until your appointment is confirmed."
       }
-    ]
+    ],
+    "published_at": "2026-12-18"
   },
   {
     "slug": "mobile-phone-repair-vs-repair-shop-newcastle",
