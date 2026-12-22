@@ -114,7 +114,7 @@
     "meta_description": "Comparing mobile phone repair vans vs a local repair shop in Newcastle and Mayfield. Honest guide to turnaround, diagnostics, part quality, and warranty.",
     "category": "Local Repair Comparison",
     "read_time": "5 min read",
-    "published": false,
+    "published": true,
     "faqs": [
       {
         "question": "Is mobile repair cheaper than visiting a repair shop?",
@@ -128,7 +128,8 @@
         "question": "How do I get a quick quote from Mayfield Phone Repair before visiting?",
         "answer": "Send your phone model and a photo of the damage on WhatsApp 0431 618 100 for a fast quote, or drop into 276 Maitland Rd, Mayfield for a free check-up. We are open 7 days including Sunday 10am to 2pm."
       }
-    ]
+    ],
+    "published_at": "2026-12-22"
   },
   {
     "slug": "phone-repair-warranty-explained-newcastle",
