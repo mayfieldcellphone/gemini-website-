@@ -5,9 +5,32 @@ export const servicesData = [
     id: 'screen-repair',
     icon: Smartphone,
     title: 'Screen Repair',
-    shortDesc: 'Cracked screen? We replace broken phone screens for iPhone 17, 16, and Samsung Galaxy in under 30 minutes in Mayfield Newcastle. 90-day warranty.',
-    heroTitle: 'Expert Screen Repair Mayfield | iPhone 17 & S26 Specialists',
-    heroDescription: 'Don\'t let a cracked screen ruin your day. Our fast phone repair service specializes in seamless display replacements for the newest flagships like iPhone 17 Pro Max and Samsung S26 Ultra. We provide same day phone repair to get you back online instantly.',
+    customTitle: 'Screen Repair Mayfield | iPhone & Samsung Fix in 30 Mins',
+    shortDesc: 'Cracked screen? Fast screen repair in Mayfield & Newcastle. iPhone, Samsung & more fixed in 30 mins while you wait. 90-day warranty. Walk-ins welcome.',
+    heroTitle: 'Screen Repair Mayfield – Fast iPhone & Samsung Screen Replacement',
+    heroDescription: 'Cracked or shattered screen? Bring your phone to Mayfield Phone Repair at 276 Maitland Rd and get it fixed in as little as 30 minutes while you wait.',
+    introParagraphs: [
+      'Cracked or shattered screen? Bring your phone to Mayfield Phone Repair at 276 Maitland Rd and get it fixed in as little as 30 minutes while you wait.',
+      'We specialise in high-quality screen replacements for the latest iPhone, Samsung Galaxy, Google Pixel and most other brands. All repairs come with a 90-day warranty, True Tone restoration (where supported), and genuine-quality parts.',
+      'Walk-ins are welcome every day, including Sundays.'
+    ],
+    topCta: {
+      heading: 'Need your screen fixed today?',
+      text: 'Call us now on (02) 4049 1735 or walk in to 276 Maitland Rd, Mayfield. Most screen repairs completed in 30 minutes.',
+      whatsappUrl: 'https://wa.me/61431618100',
+      whatsappLabel: 'WhatsApp 0431 618 100'
+    },
+    trustSection: {
+      heading: 'Why Choose Us for Screen Repair in Mayfield & Newcastle',
+      items: [
+        'Most screen replacements done in 30 minutes',
+        '90-day comprehensive warranty',
+        'True Tone & original colour calibration restored',
+        'Premium quality screens (OEM-spec options available)',
+        'Open 7 days, including Sundays',
+        '4.8-star rating from hundreds of local customers'
+      ]
+    },
     color: 'from-blue-600 to-indigo-600',
     content: [
       {

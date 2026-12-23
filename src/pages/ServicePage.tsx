@@ -1,7 +1,7 @@
 import { useParams, Link } from 'react-router-dom';
 import { servicesData } from '../data/services';
 import { Helmet } from 'react-helmet-async';
-import { ArrowLeft, CheckCircle2, Phone, MapPin, Calendar, ArrowRight, Wrench } from 'lucide-react';
+import { ArrowLeft, CheckCircle2, Phone, MapPin, Calendar, ArrowRight, Wrench, MessageCircle, ShieldCheck } from 'lucide-react';
 import { useEffect } from 'react';
 import { useUI } from '../contexts/UIContext';
 import NotFound from './NotFound';
@@ -20,6 +20,9 @@ export default function ServicePage() {
   }
 
   const Icon = service.icon;
+  const introParagraphs = (service as { introParagraphs?: string[] }).introParagraphs;
+  const topCta = (service as { topCta?: { heading: string; text: string; whatsappUrl?: string; whatsappLabel?: string } }).topCta;
+  const trustSection = (service as { trustSection?: { heading: string; items: string[] } }).trustSection;
 
   return (
     <div className="flex-1 bg-slate-50">
@@ -27,8 +30,8 @@ export default function ServicePage() {
         <title>{service.customTitle || `${service.title} Mayfield | Newcastle Device Repair`}</title>
         <meta name="description" content={service.shortDesc} />
         <link rel="canonical" href={`https://mayfieldphonerepair.com.au/service/${service.id}`} />
-        <meta property="og:title" content={`${service.title} - Mayfield Cell Phone Repairs`} />
-        <meta property="og:description" content={service.heroDescription} />
+        <meta property="og:title" content={service.customTitle || `${service.title} - Mayfield Cell Phone Repairs`} />
+        <meta property="og:description" content={service.shortDesc} />
         <script type="application/ld+json">
           {JSON.stringify({
             "@context": "https://schema.org",
@@ -74,7 +77,37 @@ export default function ServicePage() {
             </div>
             <div className="space-y-6">
               <h1 className="text-4xl md:text-7xl font-bold mb-4 tracking-tighter leading-none font-display">{service.heroTitle}</h1>
-              <p className="text-white/80 text-lg md:text-2xl max-w-3xl font-medium leading-relaxed italic">{service.heroDescription}</p>
+              <p className="text-white/90 text-lg md:text-2xl max-w-3xl font-medium leading-relaxed">{service.heroDescription}</p>
+              {topCta && (
+                <div className="flex flex-wrap items-center gap-3 pt-2">
+                  <a
+                    href="tel:0240491735"
+                    className="inline-flex items-center gap-2.5 bg-white text-slate-900 px-6 py-4 rounded-2xl font-black uppercase tracking-[0.15em] text-xs hover:bg-slate-100 transition-all shadow-xl font-display"
+                  >
+                    <Phone className="w-4 h-4 text-blue-600" />
+                    Call (02) 4049 1735
+                  </a>
+                  {topCta.whatsappUrl && (
+                    <a
+                      href={topCta.whatsappUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2.5 bg-emerald-500 text-white px-6 py-4 rounded-2xl font-black uppercase tracking-[0.15em] text-xs hover:bg-emerald-600 transition-all shadow-xl font-display"
+                    >
+                      <MessageCircle className="w-4 h-4" />
+                      {topCta.whatsappLabel || 'WhatsApp Quote'}
+                    </a>
+                  )}
+                  <button
+                    type="button"
+                    onClick={openBooking}
+                    className="inline-flex items-center gap-2.5 bg-white/15 text-white border border-white/30 backdrop-blur-md px-6 py-4 rounded-2xl font-black uppercase tracking-[0.15em] text-xs hover:bg-white/25 transition-all font-display"
+                  >
+                    <Calendar className="w-4 h-4" />
+                    Book A Repair
+                  </button>
+                </div>
+              )}
             </div>
           </div>
         </div>
@@ -85,6 +118,80 @@ export default function ServicePage() {
           
           {/* Detailed Service Content */}
           <div className="bg-white/80 backdrop-blur-xl rounded-[3.5rem] p-10 md:p-16 shadow-[0_40px_80px_-15px_rgba(0,0,0,0.05)] border border-white space-y-16">
+            {introParagraphs && introParagraphs.length > 0 && (
+              <div className="space-y-5">
+                {introParagraphs.map((paragraph, pIdx) => (
+                  <p key={pIdx} className="text-slate-700 leading-relaxed text-lg md:text-xl font-medium">
+                    {paragraph}
+                  </p>
+                ))}
+              </div>
+            )}
+
+            {topCta && (
+              <div className="bg-slate-900 text-white rounded-[2.5rem] p-8 md:p-10 shadow-2xl border border-slate-800 space-y-6">
+                <div className="space-y-3">
+                  <h2 className="text-2xl md:text-3xl font-bold text-white leading-tight font-display">
+                    {topCta.heading}
+                  </h2>
+                  <p className="text-slate-300 text-lg font-medium leading-relaxed">
+                    {topCta.text}
+                  </p>
+                </div>
+                <div className="flex flex-wrap items-center gap-3">
+                  <a
+                    href="tel:0240491735"
+                    className="inline-flex items-center gap-2.5 bg-blue-600 text-white px-7 py-4 rounded-2xl font-black uppercase tracking-[0.15em] text-xs hover:bg-blue-700 transition-all shadow-lg shadow-blue-600/30 font-display"
+                  >
+                    <Phone className="w-4 h-4" />
+                    Call (02) 4049 1735
+                  </a>
+                  {topCta.whatsappUrl && (
+                    <a
+                      href={topCta.whatsappUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-2.5 bg-emerald-600 text-white px-7 py-4 rounded-2xl font-black uppercase tracking-[0.15em] text-xs hover:bg-emerald-700 transition-all shadow-lg font-display"
+                    >
+                      <MessageCircle className="w-4 h-4" />
+                      {topCta.whatsappLabel || 'WhatsApp Fast Quote'}
+                    </a>
+                  )}
+                  <button
+                    type="button"
+                    onClick={openBooking}
+                    className="inline-flex items-center gap-2.5 bg-white text-slate-900 px-7 py-4 rounded-2xl font-black uppercase tracking-[0.15em] text-xs hover:bg-slate-100 transition-all font-display"
+                  >
+                    <Calendar className="w-4 h-4" />
+                    Book Walk-In / Repair
+                  </button>
+                </div>
+              </div>
+            )}
+
+            {trustSection && (
+              <div className="space-y-6">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-2xl bg-emerald-100 flex items-center justify-center shrink-0">
+                    <ShieldCheck className="w-5 h-5 text-emerald-700" />
+                  </div>
+                  <h2 className="text-2xl md:text-3xl font-bold text-slate-900 leading-tight font-display">
+                    {trustSection.heading}
+                  </h2>
+                </div>
+                <ul className="grid sm:grid-cols-2 gap-4">
+                  {trustSection.items.map((item, tIdx) => (
+                    <li key={tIdx} className="flex items-start gap-3.5 p-5 bg-emerald-50/70 rounded-3xl border border-emerald-100">
+                      <div className="w-7 h-7 rounded-xl bg-emerald-600 flex items-center justify-center shrink-0 mt-0.5">
+                        <CheckCircle2 className="w-4 h-4 text-white" />
+                      </div>
+                      <span className="text-base md:text-lg font-bold text-slate-800 leading-snug">{item}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
             {service.content.map((section, idx) => (
               <div key={idx} className="space-y-6">
                 <h2 className="text-3xl md:text-4xl font-bold text-slate-900 leading-tight font-display">{section.heading}</h2>

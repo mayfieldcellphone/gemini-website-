@@ -1976,10 +1976,35 @@ async function runPrerender() {
     };
 
     // Body content formatting
+    const rawH1 = s.heroTitle || s.title;
+    const h1Text = /mayfield/i.test(rawH1) ? rawH1 : `${rawH1} Newcastle & Mayfield Store Location`;
+    const introParagraphs = (s as any).introParagraphs as string[] | undefined;
+    const topCta = (s as any).topCta as { heading: string; text: string; whatsappUrl?: string; whatsappLabel?: string } | undefined;
+    const trustSection = (s as any).trustSection as { heading: string; items: string[] } | undefined;
+
     let serviceBody = `
       <article>
-        <h1>${s.heroTitle || s.title} Newcastle & Mayfield Store Location</h1>
-        <p>${s.heroDescription || s.shortDesc}</p>
+        <h1>${h1Text}</h1>
+        ${introParagraphs?.length
+          ? introParagraphs.map(p => `<p>${p}</p>`).join('\n        ')
+          : `<p>${s.heroDescription || s.shortDesc}</p>`}
+        ${topCta ? `
+        <section>
+          <h2>${topCta.heading}</h2>
+          <p>${topCta.text}</p>
+          <p>
+            <a href="tel:0240491735">Call (02) 4049 1735</a>
+            ${topCta.whatsappUrl ? ` | <a href="${topCta.whatsappUrl}" rel="noopener noreferrer">${topCta.whatsappLabel || 'WhatsApp 0431 618 100'}</a>` : ''}
+            | <a href="/quote">Get a Free Quote</a>
+          </p>
+        </section>` : ''}
+        ${trustSection ? `
+        <section>
+          <h2>${trustSection.heading}</h2>
+          <ul>
+            ${trustSection.items.map(item => `<li>${item}</li>`).join('\n            ')}
+          </ul>
+        </section>` : ''}
         <h2>Repair Capabilities</h2>
         <ul>
           ${s.features.map(f => `<li>${f}</li>`).join('')}
