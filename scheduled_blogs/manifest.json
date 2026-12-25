@@ -222,5 +222,166 @@
         "answer": "Yes. You deal directly with the local bench technician inspecting and repairing your device, and every repair is backed by our 90-day warranty open 7 days a week."
       }
     ]
+  },
+  {
+    "slug": "microsoft-surface-repair-newcastle",
+    "publish_date": "2027-01-26",
+    "title": "Microsoft Surface Repair in Newcastle | Mayfield",
+    "meta_description": "Cracked Surface Pro screen, swollen battery or Surface not charging? Local Surface repair in Mayfield, Newcastle. Data kept. WhatsApp 0431 618 100 for a quote.",
+    "category": "Laptop & Tablet Repair",
+    "read_time": "5 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "Will repairing my Surface delete my files?",
+        "answer": "No. Screen, battery and charging repairs are hardware repairs and your files stay on the device."
+      },
+      {
+        "question": "Can you fix a Surface that won't turn on?",
+        "answer": "Often, yes. We check the charger, battery and power circuit first, and do board-level micro-soldering repairs in-house when the fault is on the motherboard."
+      },
+      {
+        "question": "How do I get a quote for Surface repair in Newcastle?",
+        "answer": "Send your Surface model and a photo of the damage on WhatsApp 0431 618 100, or drop in to 276 Maitland Rd, Mayfield (open 7 days) for a free check-up."
+      }
+    ]
+  },
+  {
+    "slug": "samsung-galaxy-watch-smartwatch-repair-newcastle",
+    "publish_date": "2027-02-02",
+    "title": "Galaxy Watch & Smartwatch Repair in Newcastle | Mayfield",
+    "meta_description": "Cracked Galaxy Watch screen, battery not lasting or watch not charging? Smartwatch repair in Mayfield, Newcastle. WhatsApp 0431 618 100 for a fast quote.",
+    "category": "Smartwatch Repair",
+    "read_time": "4 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "Can you replace a Galaxy Watch screen?",
+        "answer": "Yes. We replace cracked and faulty Galaxy Watch screens and test touch and display before handing it back."
+      },
+      {
+        "question": "My smartwatch won't charge. Is it the battery?",
+        "answer": "Not always. Dirty contacts or a faulty charger are common causes. We test the charger, the contacts and the battery to find the real fault."
+      },
+      {
+        "question": "How do I get a quote for smartwatch repair in Newcastle?",
+        "answer": "Send your watch model and a photo on WhatsApp 0431 618 100, or drop in to 276 Maitland Rd, Mayfield (open 7 days)."
+      }
+    ]
+  },
+  {
+    "slug": "xiaomi-redmi-poco-phone-repair-newcastle",
+    "publish_date": "2027-02-09",
+    "title": "Xiaomi, Redmi & POCO Phone Repair in Newcastle | Mayfield",
+    "meta_description": "Xiaomi, Redmi or POCO with a cracked screen, weak battery or charging fault? Local repair in Mayfield, Newcastle. Data kept. WhatsApp 0431 618 100 for a quote.",
+    "category": "Brand Repair Guide",
+    "read_time": "4 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "Do you repair Redmi and POCO phones as well as Xiaomi?",
+        "answer": "Yes. Redmi and POCO are Xiaomi brands, and we repair all three."
+      },
+      {
+        "question": "Will my photos and messages be kept?",
+        "answer": "Yes. Screen, battery, port and camera repairs keep your data on the phone."
+      },
+      {
+        "question": "How do I get a quote for Xiaomi repair in Newcastle?",
+        "answer": "Send your phone model and a photo of the damage on WhatsApp 0431 618 100, or drop in to 276 Maitland Rd, Mayfield (open 7 days)."
+      }
+    ]
+  },
+  {
+    "slug": "oppo-phone-repair-newcastle",
+    "publish_date": "2027-02-16",
+    "title": "Oppo Phone Repair in Newcastle: Screens & Batteries | Mayfield",
+    "meta_description": "Oppo Reno, Find or A-series with a cracked screen, weak battery or charging fault? Local Oppo repair in Mayfield, Newcastle. WhatsApp 0431 618 100 for a quote.",
+    "category": "Brand Repair Guide",
+    "read_time": "4 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "Do you repair Oppo Find N foldables?",
+        "answer": "Yes. We repair foldable phones, including Oppo Find N models. Send a photo first so we can check parts for your model."
+      },
+      {
+        "question": "Will repairing my Oppo delete my data?",
+        "answer": "No. Hardware repairs like screens, batteries and ports keep your data on the phone."
+      },
+      {
+        "question": "How do I get a quote for Oppo repair in Newcastle?",
+        "answer": "Send your model and a photo on WhatsApp 0431 618 100, or drop in to 276 Maitland Rd, Mayfield (open 7 days)."
+      }
+    ]
+  },
+  {
+    "slug": "motorola-razr-moto-g-repair-newcastle",
+    "publish_date": "2027-02-23",
+    "title": "Motorola Razr & Moto G Repair in Newcastle | Mayfield",
+    "meta_description": "Motorola Razr fold screen or Moto G cracked, battery weak or not charging? Local Motorola repair in Mayfield, Newcastle. WhatsApp 0431 618 100 for a quote.",
+    "category": "Brand Repair Guide",
+    "read_time": "4 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "Can you fix the inner screen on a Motorola Razr?",
+        "answer": "Yes. We repair Razr foldable screens. Send a photo first so we can check parts for your model."
+      },
+      {
+        "question": "Will my data be kept?",
+        "answer": "Yes. Our hardware repairs keep your data on the phone."
+      },
+      {
+        "question": "How do I get a quote for Motorola repair in Newcastle?",
+        "answer": "Send your model and a photo on WhatsApp 0431 618 100, or drop in to 276 Maitland Rd, Mayfield (open 7 days)."
+      }
+    ]
+  },
+  {
+    "slug": "huawei-phone-repair-newcastle",
+    "publish_date": "2027-03-02",
+    "title": "Huawei Phone Repair in Newcastle: Mate, P & Nova | Mayfield",
+    "meta_description": "Huawei Mate, P-series or Nova with a cracked screen, worn battery or charging fault? Local Huawei repair in Mayfield, Newcastle. WhatsApp 0431 618 100.",
+    "category": "Brand Repair Guide",
+    "read_time": "4 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "Do you still repair Huawei phones?",
+        "answer": "Yes. We repair Huawei Mate, P-series and Nova phones. For less common models, send the model first so we can check parts."
+      },
+      {
+        "question": "Will my data be kept?",
+        "answer": "Yes. Screen, battery and port repairs keep your data on the phone."
+      },
+      {
+        "question": "How do I get a quote for Huawei repair in Newcastle?",
+        "answer": "Send your model and a photo on WhatsApp 0431 618 100, or drop in to 276 Maitland Rd, Mayfield (open 7 days)."
+      }
+    ]
+  },
+  {
+    "slug": "nokia-phone-repair-newcastle",
+    "publish_date": "2027-03-09",
+    "title": "Nokia Phone Repair in Newcastle: Screens & Batteries | Mayfield",
+    "meta_description": "Nokia phone with a cracked screen, weak battery or charging fault? Local Nokia repair in Mayfield, Newcastle. Data kept. WhatsApp 0431 618 100 for a quote.",
+    "category": "Brand Repair Guide",
+    "read_time": "4 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "Which Nokia phones do you repair?",
+        "answer": "We repair Nokia smartphones including G-series, C-series and X-series models. Send your model to check."
+      },
+      {
+        "question": "Will my data be kept?",
+        "answer": "Yes. Hardware repairs keep your data on the phone."
+      },
+      {
+        "question": "How do I get a quote for Nokia repair in Newcastle?",
+        "answer": "Send your model and a photo on WhatsApp 0431 618 100, or drop in to 276 Maitland Rd, Mayfield (open 7 days)."
+      }
+    ]
   }
 ]
