@@ -206,7 +206,7 @@ buildPage(
 );
 console.log('✅ Pre-rendered /insurance-claim-repairs.');
 
-// ---- 2b. /phone-repair-warranty-australia-guide, /payment-options, /trade-in ----
+// ---- 2b. /phone-repair-warranty-australia-guide, /payment-options, /sell-your-phone ----
 buildPage(
   'phone-repair-warranty-australia-guide',
   'Phone Repair Warranty Guide Australia | Mayfield Phone Repair',
@@ -258,30 +258,39 @@ buildPage(
 );
 
 buildPage(
-  'trade-in',
-  'Trade In Phone Newcastle Mayfield | Cash & Store Credit',
-  'Trade in your old, cracked, or unused iPhone, Samsung, or Pixel at Mayfield Phone Repair for instant cash or credit toward certified refurbished phones.',
+  'sell-your-phone',
+  'Sell My Phone Newcastle | Get an Offer | Mayfield Phone Repair',
+  "Sell your new or lightly used phone in Newcastle. Tell us the model and we'll contact you with an offer. Working, unlocked phones only. Mayfield NSW.",
   {
-    '@context': 'https://schema.org', '@type': 'WebPage', name: 'Trade In Phone Newcastle Mayfield',
-    url: `${BASE}/trade-in`, publisher: { '@id': `${BASE}/#organization` },
+    '@context': 'https://schema.org', '@type': 'WebPage', name: 'Sell Your Phone in Newcastle',
+    url: `${BASE}/sell-your-phone`, publisher: { '@id': `${BASE}/#organization` },
   },
   `<article>
           <header>
-            <h1>Trade In Your Old Phone — Cash or Credit in Mayfield, Newcastle</h1>
-            <p>Bring your old, broken, or unused iPhone, Samsung Galaxy, Google Pixel, or iPad to Mayfield Phone Repair at 276 Maitland Rd, Mayfield for an instant appraisal — cash payout or credit toward our <a href="/second-hand-phones">certified second-hand phones</a>.</p>
+            <h1>Sell Your Phone in Newcastle &mdash; Get an Offer</h1>
+            <p>Mayfield Phone Repair (276 Maitland Rd, Mayfield NSW 2304) buys new and lightly used phones. Tell us about your phone and we'll get back to you with an offer, or put its value toward one of our tested <a href="/second-hand-phones">second-hand phones</a>.</p>
           </header>
           <section>
-            <h2>How Local Phone Trade-In Works</h2>
+            <h2>Phones We Buy</h2>
+            <ul>
+              <li>New or lightly used, newer models</li>
+              <li>In full working order</li>
+              <li>Not locked to an Apple ID, Google account or phone carrier</li>
+            </ul>
+            <p>We can't buy cracked or broken phones, phones with water damage, very old models, or phones that are locked, blocked or reported stolen.</p>
+          </section>
+          <section>
+            <h2>How Selling Your Phone Works</h2>
             <ol>
-              <li>Walk in to 276 Maitland Rd, Mayfield NSW 2304 with your device and photo ID.</li>
-              <li>Our technicians run a quick 5-minute physical and IMEI check.</li>
-              <li>Accept an instant cash offer or apply credit directly toward a repair or replacement phone.</li>
+              <li>Tell us about your phone online or call <a href="tel:0240491735">${PHONE}</a>.</li>
+              <li>We contact you with an offer.</li>
+              <li>Bring the phone and photo ID to 276 Maitland Rd, Mayfield. We check it works and isn't blocked or reported stolen, then confirm the offer.</li>
             </ol>
-            <p>Questions? Call <a href="tel:0240491735">${PHONE}</a> or <a href="/quote">request a free quote</a>.</p>
+            <p>Open Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm.</p>
           </section>
         </article>`,
 );
-console.log('✅ Pre-rendered /phone-repair-warranty-australia-guide, /payment-options, and /trade-in.');
+console.log('✅ Pre-rendered /phone-repair-warranty-australia-guide, /payment-options, and /sell-your-phone.');
 
 // ---- 3. re-point or unlink dead internal links ----
 const have = new Set(walk(DIST).map(routeOf));
@@ -295,6 +304,7 @@ const REMAP: Record<string, string> = {
   '/service/iphone-screen-repair': '/service/screen-repair',
   '/newcastle': '/phone-repair/newcastle',
   '/warranty-guide': '/phone-repair-warranty-australia-guide',
+  '/trade-in': '/sell-your-phone',
 };
 function resolve(href: string): string | null {
   const [pathname, rest = ''] = href.split(/(?=[?#])/);

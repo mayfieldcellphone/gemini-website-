@@ -293,6 +293,7 @@ export default function Layout({ children }: { children?: React.ReactNode }) {
               <Link to="/#contact" onClick={closeMenu} className="text-slate-700 font-semibold hover:text-blue-600 text-base py-1">Location & Contact</Link>
               <div className="pt-4 border-t border-slate-100 flex flex-col space-y-3">
                 <Link to="/second-hand-phones" onClick={closeMenu} className="text-slate-600 hover:text-blue-600 text-sm font-medium">Shop Phones</Link>
+                <Link to="/sell-your-phone" onClick={closeMenu} className="text-slate-600 hover:text-blue-600 text-sm font-medium">Sell Your Phone</Link>
                 <Link to="/accessories" onClick={closeMenu} className="text-slate-600 hover:text-blue-600 text-sm font-medium">Accessories</Link>
                 <Link to="/corporate-repairs" onClick={closeMenu} className="text-slate-600 hover:text-blue-600 text-sm font-medium">Corporate Repairs</Link>
               </div>
@@ -405,6 +406,7 @@ export default function Layout({ children }: { children?: React.ReactNode }) {
                <h4 className="text-white text-xs font-black uppercase tracking-[0.3em] font-display">Specialist Pages</h4>
                <ul className="space-y-4 text-sm font-medium">
                  <li><Link to="/second-hand-phones" className="hover:text-blue-400 transition-colors">Buy Refurbished</Link></li>
+                 <li><Link to="/sell-your-phone" className="hover:text-blue-400 transition-colors">Sell Your Phone</Link></li>
                  <li><Link to="/accessories" className="hover:text-blue-400 transition-colors">Accessories</Link></li>
                  <li><Link to="/corporate-repairs" className="hover:text-blue-400 transition-colors">B2B Repairs</Link></li>
                  <li><Link to="/after-hours" className="hover:text-emerald-400 transition-colors font-bold">After Hours</Link></li>

@@ -213,6 +213,7 @@ async function runPrerender() {
             <li><a href="/about-us" style="color: #94a3b8; text-decoration: none;">About Our Lab</a></li>
             <li><a href="/after-hours" style="color: #94a3b8; text-decoration: none;">After-Hours Service</a></li>
             <li><a href="/second-hand-phones" style="color: #94a3b8; text-decoration: none;">Second-Hand Phones</a></li>
+            <li><a href="/sell-your-phone" style="color: #94a3b8; text-decoration: none;">Sell Your Phone</a></li>
             <li><a href="/accessories" style="color: #94a3b8; text-decoration: none;">Phone Accessories</a></li>
             <li><a href="/corporate-repairs" style="color: #94a3b8; text-decoration: none;">Corporate Repairs</a></li>
             <li><a href="/privacy-policy" style="color: #94a3b8; text-decoration: none;">Privacy Policy</a></li>
@@ -1225,8 +1226,8 @@ async function runPrerender() {
             <li><strong>Clean IMEI & Network Unlocked:</strong> Guaranteed clean Australian network status (no finance locks, blacklist blocks, or lost/stolen reports). Compatible with Telstra, Optus, and Vodafone.</li>
             <li><strong>Store Warranty Included:</strong> Every device includes our local workshop warranty for total peace of mind.</li>
           </ul>
-          <h2>Trade-In Your Broken or Old Handset</h2>
-          <p>Have an old iPhone or Samsung sitting in your drawer with a cracked screen or dead battery? Bring it into our Mayfield store for a rapid trade-in appraisal. We offer competitive credit towards any refurbished smartphone in stock, helping you upgrade affordably while keeping electronic waste out of Australian landfills.</p>
+          <h2>Trade In or Sell Your Phone</h2>
+          <p>Have a newer iPhone or Samsung that is in full working order and not locked to an account or carrier? Put its value toward any refurbished smartphone in stock, or <a href="/sell-your-phone">ask us for an offer to buy it</a>. We can't take cracked, broken or very old phones. Please bring photo ID when you come in.</p>
           <h2>Frequently Asked Questions: Refurbished Phones Newcastle</h2>
           <article>
             <h3>Do your refurbished phones come with a warranty?</h3>
