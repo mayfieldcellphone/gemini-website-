@@ -27,14 +27,18 @@ Add a fact only when Khalil confirms it, with the date.
 | 90-day warranty | already on the site; not yet confirmed in writing |
 | Micro-soldering / board-level repairs, including console HDMI ports | yes (25 Dec 2026) |
 | Hardware repairs keep the customer's data ("data preserved") | yes (25 Dec 2026) |
+| "No Data, No Fee" (no charge if the data can't be saved) | yes (25 Dec 2026) |
+| "30-minute fixes", "most recommended in Newcastle", "99.8% success" | Khalil confirmed they stay (25 Dec 2026) |
+| Repairs laptops, MacBook, Surface, smartwatches, foldables, cameras; Oppo, Motorola, Huawei, Nokia, Xiaomi | yes, all (25 Dec 2026) |
+| Trade-ins / buying phones: **only new, working phones**. Not broken, cracked or "lightly used" | yes (25 Dec 2026) |
 
 ## Waiting for Khalil's answer (don't add or spread these until confirmed)
 
-- "No Data, No Fee" (a fee promise, separate from keeping data, which is confirmed)
-- "30-minute fixes", "most recommended in Newcastle", "99.8% success"
-- Laptops, MacBook, Surface, smartwatches, foldables, cameras; Oppo, Motorola, Huawei, Nokia, Xiaomi
-- Trade-ins: earlier notes say new, working phones only; PR #2 says "new and lightly used"
-- Remaining typed "4.8 / 477 reviews" on suburb pages and blog posts (replace with live rating)
+- Remaining typed "4.8 / 477 reviews" on suburb pages and blog posts: replace with the live rating
+  (not a question, just not done yet).
+- **Conflicts with the trade-in fact above:** the live `/trade-in` page says "We Buy Broken Devices"
+  and offers a "Cracked Screen" condition; PR #2 and PR #3 say "new or lightly used". All need
+  changing to "only new, working phones" before merging. Ask Khalil before rewriting them.
 
 ## Open branches and pull requests
 
@@ -52,8 +56,8 @@ Add a fact only when Khalil confirms it, with the date.
   customer's data. Moved both to "Confirmed facts"; Antigravity's wording on those is fine and the
   12 Jan console post can publish as is.
 - State: pull request open for Khalil to merge.
-- Next: still waiting on trade-in rule (PR #2 says "new and lightly used"), "No Data, No Fee",
-  30-minute / most recommended / 99.8%, laptops and extra brands, remaining typed ratings.
+- Next: Khalil answered the rest the same day (all in Confirmed facts). Trade-in wording on the
+  live /trade-in page, PR #2 and PR #3 contradicts "only new, working": fix before merging.
 
 ### 2026-12-25 · Claude Code · branch `claude/agent-rules`
 - Did: added AGENTS.md, GEMINI.md, CLAUDE.md and this file. Earlier today: merged
