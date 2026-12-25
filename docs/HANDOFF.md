@@ -47,9 +47,20 @@ Add a fact only when Khalil confirms it, with the date.
 | `seo-fixes-content-prerender` | #1 | ? | Prerendering, meta fixes, service and suburb pages (28 Nov) | 13 commits behind main, likely replaced by later work: check before merging or close |
 | `fix/blog-policy-claims` | #2 | ? | Blog claims on trade-ins, water damage, glass-only screens, warranty (25 Dec) | Open, not reviewed; trade-in wording needs Khalil |
 | `feature/sell-your-phone-page` | #3 | ? | "Sell your phone" page with offer form (25 Dec) | Open, not reviewed |
-| `claude/agent-rules` | – | Claude Code | These rules and this file | Being merged |
+| `claude/confirmed-facts` | #4 | Claude Code | Khalil's answers recorded as confirmed facts | Open, build passes |
+| `claude/brand-device-blogs` | #5 | Claude Code | 7 scheduled posts: Surface, smartwatch, Xiaomi, Oppo, Motorola, Huawei, Nokia (26 Jan – 9 Mar) | Open, build passes |
 
 ## Entries
+
+### 2026-12-25 · Claude Code · branch `claude/brand-device-blogs` (PR #5)
+- Did: 7 scheduled posts for the confirmed devices/brands that had pages but no blog post:
+  Surface (26 Jan), Galaxy Watch/smartwatch (2 Feb), Xiaomi (9 Feb), Oppo (16 Feb), Motorola
+  (23 Feb), Huawei (2 Mar), Nokia (9 Mar). Laptops, MacBook, Apple Watch, foldables and cameras
+  already had pages and posts, so none were added for those.
+- State: PR open; publishes on the dates above once merged.
+- Tested: full build (590 pages, 0 SEO warnings), JSON-LD valid, publisher dry run.
+- Careful: older scheduled post `mobile-phone-repair-vs-repair-shop-newcastle` mentions "$89"
+  about other shops' ads (not our price), fine as is.
 
 ### 2026-12-25 · Claude Code · branch `claude/confirmed-facts`
 - Did: Khalil confirmed micro-soldering (incl. console HDMI ports) and that repairs keep the
