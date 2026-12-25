@@ -260,7 +260,7 @@ buildPage(
 buildPage(
   'sell-your-phone',
   'Sell My Phone Newcastle | Get an Offer | Mayfield Phone Repair',
-  "Sell your new or lightly used phone in Newcastle. Tell us the model and we'll contact you with an offer. Working, unlocked phones only. Mayfield NSW.",
+  "Sell your new or working phone in Newcastle. Tell us the model and we'll contact you with an offer. Working, unlocked phones only. Mayfield NSW.",
   {
     '@context': 'https://schema.org', '@type': 'WebPage', name: 'Sell Your Phone in Newcastle',
     url: `${BASE}/sell-your-phone`, publisher: { '@id': `${BASE}/#organization` },
@@ -268,12 +268,12 @@ buildPage(
   `<article>
           <header>
             <h1>Sell Your Phone in Newcastle &mdash; Get an Offer</h1>
-            <p>Mayfield Phone Repair (276 Maitland Rd, Mayfield NSW 2304) buys new and lightly used phones. Tell us about your phone and we'll get back to you with an offer, or put its value toward one of our tested <a href="/second-hand-phones">second-hand phones</a>.</p>
+            <p>Mayfield Phone Repair (276 Maitland Rd, Mayfield NSW 2304) buys new and working phones (newer models only). Tell us about your phone and we'll get back to you with an offer, or put its value toward one of our tested <a href="/second-hand-phones">second-hand phones</a>.</p>
           </header>
           <section>
             <h2>Phones We Buy</h2>
             <ul>
-              <li>New or lightly used, newer models</li>
+              <li>New or working phones, newer models</li>
               <li>In full working order</li>
               <li>Not locked to an Apple ID, Google account or phone carrier</li>
             </ul>

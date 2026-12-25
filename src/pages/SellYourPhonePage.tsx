@@ -41,7 +41,7 @@ const schema = {
   name: 'Sell Your Phone in Newcastle',
   url: CANONICAL_URL,
   description:
-    'Sell your new or lightly used phone to Mayfield Phone Repair in Newcastle. Tell us about your phone and we will contact you with an offer.',
+    'Sell your new or working phone (newer models) to Mayfield Phone Repair in Newcastle. Tell us about your phone and we will contact you with an offer.',
   publisher: { '@id': 'https://mayfieldphonerepair.com.au/#organization' },
 };
 
@@ -148,7 +148,7 @@ export default function SellYourPhonePage() {
         <title>Sell My Phone Newcastle | Get an Offer | Mayfield Phone Repair</title>
         <meta
           name="description"
-          content="Sell your new or lightly used phone in Newcastle. Tell us the model and we'll contact you with an offer. Working, unlocked phones only. Mayfield NSW."
+          content="Sell your new or working phone in Newcastle. Tell us the model and we'll contact you with an offer. Working, unlocked phones only. Mayfield NSW."
         />
         <link rel="canonical" href={CANONICAL_URL} />
         <script type="application/ld+json">{JSON.stringify(schema)}</script>
@@ -165,7 +165,7 @@ export default function SellYourPhonePage() {
             Sell Your Phone in Newcastle — Get an Offer
           </h1>
           <p className="text-xl text-slate-600 max-w-3xl mx-auto leading-relaxed">
-            Mayfield Phone Repair buys new and lightly used phones. Tell us about your phone and we&apos;ll get back to you
+            Mayfield Phone Repair buys new and working phones (newer models only). Tell us about your phone and we&apos;ll get back to you
             with an offer. You can also put it toward one of our tested second-hand phones.
           </p>
         </div>
@@ -176,7 +176,7 @@ export default function SellYourPhonePage() {
             <h2 className="font-bold text-slate-900 text-xl mb-4 font-display">Phones we buy</h2>
             <ul className="space-y-3 text-slate-600">
               {[
-                'New or lightly used phones',
+                'New or working phones',
                 'Newer models (not very old phones)',
                 'In full working order',
                 'Not locked to an Apple ID, Google account or phone carrier',
