@@ -2229,7 +2229,7 @@ export const blogPosts: BlogPost[] = [
     tags: ['Cheap Repair', 'Newcastle Business', 'ValueFix'],
     content: `
       <section class="space-y-8">
-        <p class="text-xl leading-relaxed text-slate-600">Budget is always a concern when tech breaks. If you're looking for the <strong>cheapest phone repair in Newcastle</strong> without sacrificing quality, Mayfield is the place to be. We offer competitive rates and a "No Fix No Fee" policy.</p>
+        <p class="text-xl leading-relaxed text-slate-600">Budget is always a concern when tech breaks. If you're looking for the <strong>cheapest phone repair in Newcastle</strong> without sacrificing quality, Mayfield is the place to be. We offer competitive rates, free quotes, and a "No Fix No Fee" policy: if we replace a part such as a screen and it does not fix the fault, you do not pay. Water damage is the one exception, with a $50 cleaning and assessment charge, because tracing liquid damage takes careful bench work.</p>
       </section>
     `
   },
@@ -2291,7 +2291,7 @@ export const blogPosts: BlogPost[] = [
     tags: ['Best Repair', 'Mayfield Newcastle', '2026 Guide'],
     content: `
       <section class="space-y-8">
-        <p class="text-xl leading-relaxed text-slate-600">Finding a trustworthy technician is the most important part of any repair. Our 2026 guide highlights the key things to look for: verified reviews, hardware warranties, and a transparent "No Fix No Fee" policy. Visit us in Mayfield to see why we leading the way.</p>
+        <p class="text-xl leading-relaxed text-slate-600">Finding a trustworthy technician is the most important part of any repair. Our 2026 guide highlights the key things to look for: verified reviews, hardware warranties, and a transparent "No Fix No Fee" policy. At Mayfield, that means free quotes, and if we replace a part such as a screen and it does not fix the fault, you do not pay. Water damage is the one exception, with a $50 cleaning and assessment charge. Visit us in Mayfield to see why we leading the way.</p>
       </section>
     `
   },
@@ -3359,7 +3359,7 @@ export const blogPosts: BlogPost[] = [
 
         <div class="mt-12 bg-slate-900 text-white p-12 rounded-[3.5rem] shadow-2xl relative overflow-hidden text-center">
           <h3 class="text-3xl font-bold mb-4 font-display text-white">Ready to Get Your Phone Fixed in Newcastle?</h3>
-          <p class="mb-8 font-medium text-slate-300">Fast 30-minute repairs for iPhone, Samsung, Google Pixel, and iPads with a 6-month warranty.</p>
+          <p class="mb-8 font-medium text-slate-300">Fast 30-minute repairs for iPhone, Samsung, Google Pixel, and iPads with a 90-day warranty.</p>
           <div class="flex flex-col sm:flex-row justify-center gap-4">
             <a href="tel:0240491735" class="bg-blue-600 text-white px-10 py-5 rounded-2xl font-black uppercase tracking-widest text-[10px] font-display">Call (02) 4049 1735</a>
             <a href="/quote" class="bg-white text-slate-900 px-10 py-5 rounded-2xl font-black uppercase tracking-widest text-[10px] font-display">Get Instant Repair Quote</a>
@@ -3593,7 +3593,7 @@ export const blogPosts: BlogPost[] = [
             <ul class="list-disc pl-5 space-y-2 text-sm text-slate-600">
               <li><strong>Express Same-Day Turnaround:</strong> 80% of screen and battery repairs take 30 to 45 minutes while you wait or shop nearby.</li>
               <li><strong>Surgical Component Repairs:</strong> We fix micro-charging port pins, camera glass lenses, and batteries without replacing entire logic boards.</li>
-              <li><strong>Local Newcastle Warranty:</strong> Direct 6-month hassle-free warranty backed by local technicians who care about repeat local business.</li>
+              <li><strong>Local Newcastle Warranty:</strong> Direct 90-day hassle-free warranty backed by local technicians who care about repeat local business.</li>
             </ul>
           </div>
         </div>
@@ -3753,8 +3753,8 @@ export const blogPosts: BlogPost[] = [
             <p class="text-sm text-slate-600">Flexible Super Retina OLED displays with 120Hz refresh rates cost more to manufacture than flat LCD screens on budget phones.</p>
           </div>
           <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200">
-            <h4 class="font-bold text-slate-900">2. Glass Only vs Full Touch Digitizer</h4>
-            <p class="text-sm text-slate-600">If your display still shows a perfect image without black lines or flicker, glass-only repair can reduce costs significantly.</p>
+            <h4 class="font-bold text-slate-900">2. Whole Screen Assembly, Not Just the Glass</h4>
+            <p class="text-sm text-slate-600">We replace the whole screen assembly, never just the outer glass, so touch response and display quality come back like new.</p>
           </div>
           <div class="p-4 bg-slate-50 rounded-2xl border border-slate-200">
             <h4 class="font-bold text-slate-900">3. Sensor Recalibration (Face ID / Fingerprint)</h4>
@@ -3768,7 +3768,7 @@ export const blogPosts: BlogPost[] = [
 
         <div class="mt-12 bg-blue-600 text-white p-12 rounded-[3.5rem] shadow-2xl relative overflow-hidden text-center">
           <h3 class="text-3xl font-bold mb-4 font-display text-white">Get Your Screen Fixed Today in Mayfield</h3>
-          <p class="mb-8 font-medium text-blue-100">Walk-in service at 276 Maitland Rd, Mayfield NSW 2304. Most screens replaced in 30 minutes with a 6-month warranty.</p>
+          <p class="mb-8 font-medium text-blue-100">Walk-in service at 276 Maitland Rd, Mayfield NSW 2304. Most screens replaced in 30 minutes with a 90-day warranty.</p>
           <div class="flex flex-col sm:flex-row justify-center gap-4">
             <a href="tel:0240491735" class="bg-slate-900 text-white px-10 py-5 rounded-2xl font-black uppercase tracking-widest text-[10px] font-display">Call 02 4049 1735</a>
             <a href="/quote" class="bg-white text-slate-900 px-10 py-5 rounded-2xl font-black uppercase tracking-widest text-[10px] font-display">Get Free Quote</a>
@@ -3885,7 +3885,7 @@ export const blogPosts: BlogPost[] = [
           <li><strong>Test True Tone & Face ID:</strong> Verify serial matching on display replacements.</li>
           <li><strong>Verify IMEI Status:</strong> Ensure the device isn't reported lost/stolen or network locked.</li>
         </ul>
-        <p class="text-slate-600">Explore our certified second-hand iPhones with 6-month warranties on our <a href="/second-hand-phones" class="text-blue-600 font-bold underline">Refurbished Phones Page</a>.</p>
+        <p class="text-slate-600">Explore our certified second-hand iPhones with 90-day warranties on our <a href="/second-hand-phones" class="text-blue-600 font-bold underline">Refurbished Phones Page</a>.</p>
       </section>
     `
   },
