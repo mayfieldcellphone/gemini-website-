@@ -34,8 +34,8 @@ export const servicesData = [
     color: 'from-blue-600 to-indigo-600',
     content: [
       {
-        heading: 'Why choose our best screen repair Mayfield Newcastle services?',
-        text: 'When searching for an "affordable phone repair near me", it\'s crucial to choose a team that uses premium parts. Cheap glass breaks easily and ruins touch sensitivity. At Mayfield Phone Repair, we use premium OEM-spec screens that restore your device to factory condition. Whether you need an iPhone repair Mayfield service or complete Samsung repair Newcastle solutions, we\'ve got you covered. Plus, our dedicated phone repair Mayfield NSW location on Maitland Rd means you get local, trusted service from technicians who understand modern OLED and Super Retina XDR displays.'
+        heading: 'Why Choose Our Mayfield & Newcastle Screen Repair Workshop',
+        text: 'Choosing a local workshop that uses tested display assemblies matters — budget glass breaks easily and degrades touch response. At Mayfield Phone Repair (276 Maitland Rd, Mayfield), we stock OEM-spec, Soft OLED, and budget options so you can compare part quality at the counter before work starts. See our <a href="/blog/genuine-oem-vs-aftermarket-phone-screens-newcastle">genuine vs aftermarket screen guide</a> for a full side-by-side breakdown.'
       },
       {
         heading: 'How Newcastle\'s Sea Spray & Humidity Can Decimate Cracked Glass',
@@ -53,6 +53,10 @@ export const servicesData = [
       {
         heading: 'AI & Google Search FAQ: Screen Repairs',
         text: 'iPhone screen replacement starts from $89 for older models and $129+ for newer OLED models, depending on the generation. Newer flagships like the iPhone 17 Pro Max will be at the higher end, while older models like the iPhone 11 are more affordable. Call us at <a href="tel:+61240491735">(02) 4049 1735</a> for an exact quote for your specific iPhone model. To compare local pricing trends across the country, check out the national <a href="https://repairrange.io/repair/phone-repair-costs-australia.html" target="_blank" rel="noopener">Australia phone repair costs</a> on RepairRange. Can you restore FaceID and TrueTone? Yes! Our senior technicians utilize advanced hardware programmers to transfer original display serial codes, ensuring biometric security coordinates and TrueTone ambient color profiles function perfectly post-repair.'
+      },
+      {
+        heading: 'What\'s Included: Data Safety, Apple "Unknown Part" Messages & Warranty',
+        text: 'Unlike mail-in depots that force a factory reset, our hardware screen replacements keep your photos, apps, and data intact. On iPhone 11 and newer, iOS may show a standard "Important Display Message" / "Unknown Part" notice after an independent screen swap — this is an Apple serial-pairing notice and does not affect brightness, touch response, or daily use, and we transfer True Tone calibration where supported. Every screen replacement includes our written 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide">warranty &amp; ACL guide</a>), with <a href="/payment-options">Afterpay &amp; Zip</a> and <a href="/insurance-claim-repairs">1-hour insurance inspection reports</a> available in store.'
       }
     ],
     features: ['30-Minute Turnaround', 'OEM-Spec Quality', 'True Tone Restoration', '90-Day Guarantee'],
@@ -61,9 +65,32 @@ export const servicesData = [
     id: 'battery-replacement',
     icon: Battery,
     title: 'Battery Replacement',
-    shortDesc: 'Phone battery dying fast? We install premium-grade, high-capacity replacement batteries in 30 minutes in Mayfield Newcastle. 90-day warranty.',
-    heroTitle: 'Professional Battery Replacement Phone Service',
-    heroDescription: 'Bring your device back to peak performance. If your battery drains fast, suddenly drops percentages, or causes random shutdowns, our affordable phone repair near me guarantees a maximum-capacity battery installed in minutes.',
+    customTitle: 'Battery Replacement Mayfield | Same-Day Phone Battery Fix',
+    shortDesc: 'Phone battery draining fast or swollen? Fast iPhone, Samsung & Pixel battery replacement in Mayfield, Newcastle while you wait. 90-day warranty.',
+    heroTitle: 'Battery Replacement Mayfield – Fast iPhone & Samsung Battery Swaps',
+    heroDescription: 'Battery dropping fast, shutting down early, or starting to swell? Visit Mayfield Phone Repair at 276 Maitland Rd for a same-day battery replacement in 30–45 minutes while you wait.',
+    introParagraphs: [
+      'If your phone no longer lasts a shift, switches off at 20%, or feels warm and swollen, a worn lithium-ion cell is usually the cause. At Mayfield Phone Repair (276 Maitland Rd, Mayfield), most iPhone, Samsung Galaxy, and Google Pixel battery swaps are completed in 30 to 45 minutes while you wait.',
+      'We fit tested, high-capacity OEM-spec cells with built-in thermal protection circuits, keep all of your photos and apps untouched with zero factory wipe, and safely recycle your old lithium battery.',
+      'Walk-ins are welcome 7 days a week, including Sundays 10am–2pm — or message your model on WhatsApp 0431 618 100 for a fast quote before driving over.'
+    ],
+    topCta: {
+      heading: 'Need a fresh battery fitted today?',
+      text: 'Call (02) 4049 1735, send your model on WhatsApp 0431 618 100 for a fast quote, or walk in to 276 Maitland Rd, Mayfield — open 7 days.',
+      whatsappUrl: 'https://wa.me/61431618100',
+      whatsappLabel: 'WhatsApp 0431 618 100'
+    },
+    trustSection: {
+      heading: 'Why Choose Us for Battery Replacement in Mayfield & Newcastle',
+      items: [
+        'Most phone battery swaps completed in 30–45 minutes',
+        '90-day comprehensive warranty on parts & labour',
+        'OEM-spec high-capacity cells with thermal safety ICs',
+        'Zero data loss — no factory reset required',
+        'Open 7 days, including Sunday 10am–2pm',
+        'Highly rated on Google by hundreds of local Newcastle customers'
+      ]
+    },
     color: 'from-emerald-500 to-teal-600',
     content: [
       {
@@ -71,8 +98,8 @@ export const servicesData = [
         text: 'Smartphone batteries rely on lithium-ion cobalt chemistry, which naturally degrades with every charge cycle. After 500 to 800 cycles, most phone batteries lose up to 20-30% of their original capacity, resulting in rapid power drops and performance throttling. During hot Newcastle summers, elevated temperatures can accelerate this internal chemical breakdown, causing the battery cells to gas and physically swell. A swollen battery is a serious hazard that can bend your display frame, crack your back glass, and create fire risks. Getting a prompt, professional battery replacement phone service is key.'
       },
       {
-        heading: 'Genuine OEM-Spec vs. Cheap Counterfeit Batteries',
-        text: 'When looking for "original phone battery replacement Newcastle" or an "affordable phone repair near me", beware of cheap counterfeit cells. Low-grade batteries often carry inflated capacity numbers but use recycled cells that degrade in weeks. They can also lack crucial thermal cutoff features, endangering your phone\'s motherboard. At Mayfield Phone Repair, we install only strict OEM-spec batteries equipped with smart protection ICs to guarantee seamless fast performance, zero data risk, and long-term diagnostic tracking.'
+        heading: 'OEM-Spec Cells vs Low-Grade Recycled Batteries',
+        text: 'Not all replacement batteries perform the same. Low-grade cells often advertise inflated mAh ratings while using recycled packs that degrade within months and lack reliable thermal cut-off protection. At Mayfield Phone Repair, we install strict OEM-spec cells with smart protection circuits and test charging current on the bench before handing your phone back. On newer iPhones, iOS may display a standard "Important Battery Message" after an independent battery swap — this is an Apple serial-pairing notice and does not limit runtime or charging safety, and every replacement is backed by our <a href="/phone-repair-warranty-australia-guide">90-day warranty &amp; Australian Consumer Law rights</a>.'
       },
       {
         heading: 'Signs You Need a New Battery',
@@ -94,9 +121,32 @@ export const servicesData = [
     id: 'water-damage',
     icon: Droplet,
     title: 'Water Damage',
-    shortDesc: 'Dropped your phone in water? Bring it to us immediately for comprehensive logic board liquid damage treatment.',
-    heroTitle: 'Liquid & Water Damage Repair',
-    heroDescription: 'Spills and drops happen. If your device has suffered liquid damage, turn it off immediately and bring it to our phone repair Newcastle experts. We perform component-level cleaning to save your device.',
+    customTitle: 'Water Damage Phone Repair Mayfield | Ultrasonic Board Lab',
+    shortDesc: 'Dropped your phone in saltwater or a pool? Emergency water damage repair & ultrasonic board cleaning in Mayfield, Newcastle. Open 7 days.',
+    heroTitle: 'Water Damage Phone Repair Mayfield – Urgent Ultrasonic Recovery Lab',
+    heroDescription: 'Dropped your phone in saltwater, a pool, or a sink? Power it off immediately, do not plug it in, and bring it straight to our Mayfield micro-soldering lab.',
+    introParagraphs: [
+      'Every hour matters after liquid exposure — especially saltwater from Merewether, Bar Beach, Stockton, or Lake Macquarie. Even if your phone still switches on, live battery power running across wet motherboard tracks causes rapid copper corrosion.',
+      'Unlike mobile repair vans or mall kiosks that cannot treat corroded logic boards, our Mayfield workshop at 276 Maitland Rd runs a dedicated 4-stage ultrasonic cleaning bath, thermal dehydration, and 40x stereo-microscope micro-soldering.',
+      'Walk straight in 7 days a week (including Sundays 10am–2pm) for an urgent check-up, or message your model on WhatsApp 0431 618 100. We also provide 1-hour insurance inspection reports if your phone is covered under home, contents, or travel insurance.'
+    ],
+    topCta: {
+      heading: 'Wet phone emergency? Act fast before corrosion spreads',
+      text: 'Switch it off immediately — never charge it or put it in rice. Call (02) 4049 1735, message WhatsApp 0431 618 100, or walk straight in to 276 Maitland Rd, Mayfield.',
+      whatsappUrl: 'https://wa.me/61431618100',
+      whatsappLabel: 'WhatsApp 0431 618 100'
+    },
+    trustSection: {
+      heading: 'Why Choose Our Mayfield Lab for Water Damage Recovery',
+      items: [
+        'Industrial ultrasonic bath & 40x microscope inspection',
+        'In-house board-level micro-soldering (not outsourced)',
+        'Urgent battery isolation to halt saltwater corrosion',
+        'No Data, No Fee option for dead-phone photo rescue',
+        '1-hour insurance inspection reports for AU insurers',
+        'Open 7 days a week, including Sunday 10am–2pm'
+      ]
+    },
     color: 'from-cyan-500 to-blue-600',
     content: [
       {
@@ -227,14 +277,36 @@ export const servicesData = [
     icon: Zap,
     title: 'Charging Port Repair',
     customTitle: 'Charging Port Repair & Cleaning Newcastle | Mayfield',
-    shortDesc: 'Phone not charging or cable falling out? Fast USB-C and Lightning port cleaning and repairs in Mayfield, Newcastle. 30-min fixes and free inspection.',
-    heroTitle: 'Reliable Charging Port Repair | USB-C Experts',
-    heroDescription: 'A phone that won\'t charge is a useless phone. Whether it\'s the new USB-C on the iPhone 17 or a Galaxy S26 port, rely on our affordable phone repair services in Mayfield to fix it fast.',
+    shortDesc: 'Phone not charging or cable loose? Free microscopic charging port check-up, cleaning & USB-C/Lightning repairs in Mayfield, Newcastle. Open 7 days.',
+    heroTitle: 'Charging Port Repair & Cleaning Mayfield – Free Port Check-Up',
+    heroDescription: 'Phone only charging at an angle or cable feeling loose? Walk in to 276 Maitland Rd, Mayfield for a free microscopic port check-up before paying for a replacement.',
+    introParagraphs: [
+      'When a phone stops charging reliably or the cable will not click in flush, the port is often packed with compacted pocket lint — not dead. We inspect every port under magnification first so you never pay for a full hardware replacement when a clean will fix it.',
+      'If pins are bent, corroded, or loose on the motherboard, our technicians replace USB-C and Lightning charging assemblies in-house and test live power draw in front of you at the counter. Read our <a href="/blog/charging-port-clean-vs-replacement-newcastle">charging port clean vs replacement guide</a> for how to test safely at home.',
+      'Walk-ins are welcome 7 days a week (including Sundays 10am–2pm), or send your phone model and a photo of the port on WhatsApp 0431 618 100 for a fast quote.'
+    ],
+    topCta: {
+      heading: 'Phone not charging properly? Get a free port check-up today',
+      text: 'Send your model + a photo of the port on WhatsApp 0431 618 100, call (02) 4049 1735, or walk in to 276 Maitland Rd, Mayfield.',
+      whatsappUrl: 'https://wa.me/61431618100',
+      whatsappLabel: 'WhatsApp 0431 618 100'
+    },
+    trustSection: {
+      heading: 'Why Choose Us for Charging Port Repair in Mayfield & Newcastle',
+      items: [
+        'Free magnified port check-up before any quote',
+        'While-you-wait precision lint & debris cleaning',
+        'Live cable & current-draw testing in front of you',
+        'USB-C, Lightning & board-level power IC micro-soldering',
+        '90-day comprehensive warranty on hardware repairs',
+        'Open 7 days, including Sunday 10am–2pm'
+      ]
+    },
     color: 'from-amber-500 to-orange-600',
     content: [
       {
         heading: 'Charging Port Repair Newcastle: Diagnostic Cleaning vs. Port Swaps',
-        text: 'Is your phone refusing to charge, or is the charging cable constantly slipping out of the port? Before you search for "expensive phone repair Mayfield NSW" or prepare to buy a new device, let our team diagnose it. Over months of use, charging ports act as miniature vacuums, accumulating high-density pocket lint, dirt, and industrial grit (especially common for trade workers around Mayfield and Port of Newcastle). In about 80% of situations, the port doesn\'t require replacement; a specialized extraction and chemical pin clean under magnification is all it needs to restore normal high-speed power.'
+        text: 'Is your phone refusing to charge, or is the charging cable constantly slipping out of the port? Before assuming you need an expensive hardware replacement, let our bench team inspect it under magnification. Over months of use, charging ports accumulate dense pocket lint, dust, and trade grit (especially common around Mayfield and the Port of Newcastle). In many cases, the port does not need replacement at all — precision debris extraction under a microscope restores normal fast charging while you wait.'
       },
       {
         heading: 'Fast Charging Protocols, Copper Pins, & Safety Risks',
@@ -293,9 +365,32 @@ export const servicesData = [
     id: 'data-recovery',
     icon: HardDrive,
     title: 'Phone Data Recovery',
-    shortDesc: 'Dropped phone in water or won\'t turn on? Local data recovery in Newcastle. We recover photos, contacts & messages with No Data, No Fee guarantee.',
-    heroTitle: 'Phone Data Recovery in Mayfield & Newcastle — Get Your Photos, Contacts & Messages Back',
-    heroDescription: 'Has your phone stopped turning on after water exposure or a severe drop? Don\'t panic. Our Newcastle data recovery specialists recover photos, contacts, WhatsApp messages, and documents from dead, locked, or water-damaged phones with a No Data, No Fee guarantee.',
+    customTitle: 'Phone Data Recovery Newcastle | No Data, No Fee Lab',
+    shortDesc: 'Dead, cracked or water-damaged phone? Local data recovery in Mayfield, Newcastle for photos, contacts & WhatsApp. No Data, No Fee guarantee.',
+    heroTitle: 'Phone Data Recovery Mayfield & Newcastle – No Data, No Fee',
+    heroDescription: 'Phone won\'t turn on after water damage or a hard drop? Our local Mayfield micro-soldering lab recovers photos, contacts, WhatsApp chats, and files — No Data, No Fee.',
+    introParagraphs: [
+      'Has a carrier or retail store told you your dead or water-damaged phone cannot be saved? Even when a handset will not boot or has a black, unresponsive screen, your photos, videos, contacts, and messages are usually still intact on the internal storage chip.',
+      'At Mayfield Phone Repair (276 Maitland Rd, Mayfield), we perform all board-level micro-soldering and temporary-boot data extraction strictly in-house — your private files never leave Newcastle on a courier truck.',
+      'Every job starts with a free bench assessment and a clear quote before work begins. If we cannot recover your data, you pay nothing.'
+    ],
+    topCta: {
+      heading: 'Need photos or business files rescued from a dead phone?',
+      text: 'Bring your phone to 276 Maitland Rd, Mayfield for a free assessment, call (02) 4049 1735, or message WhatsApp 0431 618 100 with your model and what happened.',
+      whatsappUrl: 'https://wa.me/61431618100',
+      whatsappLabel: 'WhatsApp 0431 618 100'
+    },
+    trustSection: {
+      heading: 'Why Choose Our Mayfield Lab for Phone Data Recovery',
+      items: [
+        'Strict No Data, No Fee policy on recovery jobs',
+        '100% local in-house lab — never posted interstate',
+        'Micro-soldering rescue for dead & saltwater boards',
+        'Verify your recovered files at the counter before paying',
+        'Supports iPhone, Samsung Galaxy, Google Pixel & iPad',
+        'Open 7 days a week, including Sunday 10am–2pm'
+      ]
+    },
     color: 'from-purple-600 to-indigo-700',
     content: [
       {
@@ -410,9 +505,31 @@ export const servicesData = [
     icon: Gamepad2,
     title: 'Gaming Console Repair',
     customTitle: 'Console Repair Newcastle | PS5, Xbox & Switch HDMI Fixes',
-    shortDesc: 'HDMI port, overheating and no-power repairs for PS5, Xbox Series X and Nintendo Switch. Local Mayfield repair shop, free diagnosis quote.',
-    heroTitle: 'Gaming Console Repair Newcastle | PS5, Xbox & Switch',
-    heroDescription: 'Has your PS5 HDMI port broken or is your Nintendo Switch suffering from controller stick drift or charging issues? We provide expert repair services for PlayStation, Xbox, and Nintendo Switch consoles in Mayfield.',
+    shortDesc: 'PS5 & Xbox HDMI port replacement, overheating fixes & Nintendo Switch repairs in Mayfield, Newcastle. In-house micro-soldering & 90-day warranty.',
+    heroTitle: 'Gaming Console Repair Mayfield & Newcastle – PS5, Xbox & Switch',
+    heroDescription: 'No signal from your PS5 or Xbox HDMI port, overheating fan, or Nintendo Switch not charging? Local board-level console repairs at 276 Maitland Rd, Mayfield.',
+    introParagraphs: [
+      'A snapped PS5 or Xbox Series X HDMI port, loud overheating fan, or dead Nintendo Switch USB-C socket requires proper micro-soldering equipment — not guesswork. We repair consoles in-house at our Mayfield bench rather than shipping them away for weeks.',
+      'Our technicians replace damaged HDMI ports under stereo magnification, service PS5 liquid-metal thermal compounds, and upgrade drifting Joy-Con sticks to long-life hall-effect sensors.',
+      'Walk in 7 days a week for a free diagnostic check-up, or send your console model and a photo of the port on WhatsApp 0431 618 100 for a fast quote.'
+    ],
+    topCta: {
+      heading: 'Console showing no HDMI signal or won\'t power on?',
+      text: 'Message your console model + issue on WhatsApp 0431 618 100, call (02) 4049 1735, or drop in to 276 Maitland Rd, Mayfield — open 7 days.',
+      whatsappUrl: 'https://wa.me/61431618100',
+      whatsappLabel: 'WhatsApp 0431 618 100'
+    },
+    trustSection: {
+      heading: 'Why Choose Us for Console Repair in Mayfield & Newcastle',
+      items: [
+        'In-house HDMI port micro-soldering for PS5 & Xbox',
+        'PS5 liquid-metal thermal service & deep fan cleaning',
+        'Nintendo Switch USB-C, screen & hall-effect stick fixes',
+        'Free initial diagnostic assessment & honest quote',
+        '90-day comprehensive warranty on parts & labour',
+        'Open 7 days, including Sunday 10am–2pm'
+      ]
+    },
     color: 'from-indigo-600 to-purple-800',
     content: [
       {
@@ -584,9 +701,32 @@ export const servicesData = [
     id: 'macbook-repair',
     icon: Laptop,
     title: 'MacBook Repair',
-    shortDesc: 'MacBook Screen & Battery Repair Mayfield & Newcastle. Logic board micro-soldering, battery swaps & flexgate repairs.',
-    heroTitle: 'MacBook Repair Mayfield & Newcastle | Screen, Battery & Logic Board',
-    heroDescription: 'Cracked MacBook screen, swollen battery, or liquid spill? Save up to 50% compared to official store swaps with our local component-level MacBook repair in Mayfield.',
+    customTitle: 'MacBook Repair Mayfield & Newcastle | Screen & Board Lab',
+    shortDesc: 'Cracked MacBook screen, swollen battery or liquid spill? Local component-level MacBook Air & Pro repairs in Mayfield, Newcastle. 90-day warranty.',
+    heroTitle: 'MacBook Repair Mayfield & Newcastle – Screen, Battery & Logic Board',
+    heroDescription: 'Cracked Retina display, swollen battery, or coffee spill on your MacBook Air or Pro? Local component-level repairs at 276 Maitland Rd, Mayfield — data kept intact.',
+    introParagraphs: [
+      'When official service centres quote a full logic-board replacement for a liquid spill or charging fault, our Mayfield micro-soldering lab repairs the exact failed power or backlight IC — saving you hundreds and preserving your onboard SSD files.',
+      'We service Apple Silicon MacBook Air and MacBook Pro (M1, M2, M3 & M4) alongside Intel models for cracked displays, swollen batteries, USB-C/MagSafe charging faults, and thermal fan servicing.',
+      'Drop in to 276 Maitland Rd, Mayfield 7 days a week for a free diagnostic check-up, or send your MacBook model number (A-number on the bottom case) on WhatsApp 0431 618 100 for a fast quote.'
+    ],
+    topCta: {
+      heading: 'Need your MacBook repaired without losing your files?',
+      text: 'Send your MacBook model number on WhatsApp 0431 618 100, call (02) 4049 1735, or walk in to 276 Maitland Rd, Mayfield — open 7 days.',
+      whatsappUrl: 'https://wa.me/61431618100',
+      whatsappLabel: 'WhatsApp 0431 618 100'
+    },
+    trustSection: {
+      heading: 'Why Choose Us for MacBook Repair in Mayfield & Newcastle',
+      items: [
+        'Component-level logic board & liquid-spill micro-soldering',
+        'Apple Silicon (M1, M2, M3, M4) & Intel MacBook specialists',
+        'Your files stay intact — no mandatory factory wipe',
+        'Retina display & swollen battery replacements in-house',
+        '90-day warranty plus 1-hour insurance claim reports',
+        'Open 7 days a week, including Sunday 10am–2pm'
+      ]
+    },
     color: 'from-slate-800 to-blue-900',
     content: [
       {

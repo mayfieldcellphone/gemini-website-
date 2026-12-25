@@ -120,8 +120,26 @@ const businessLocalSchema = {
   ]
 };
 
+/** Live Google rating from ChatBird at build time, so the pre-rendered pages never show an old number. */
+async function loadGoogleRating(): Promise<{ rating: number; total: number } | null> {
+  try {
+    const res = await fetch('https://chatdesk.31-97-66-240.sslip.io/api/widget/8rAYUo9Q7TXMVGdg/reviews', { signal: AbortSignal.timeout(8000) });
+    if (!res.ok) return null;
+    const d = (await res.json()) as { rating?: number | null; total?: number };
+    return d.rating && d.total ? { rating: d.rating, total: d.total } : null;
+  } catch {
+    return null;
+  }
+}
+
 async function runPrerender() {
   console.log('🏁 Initializing SEO Static Pre-rendering...');
+  const google = await loadGoogleRating();
+  console.log(google ? `⭐ Google rating from ChatBird: ${google.rating} from ${google.total} reviews` : '⭐ Google rating unavailable: pages say "rated on Google" without numbers');
+  const ratingLong = google ? `⭐ ${google.rating.toFixed(1)} / 5 from ${google.total} Google reviews` : '⭐ Rated by local customers on Google';
+  const ratingBar = google ? `⭐ <b class="text-white">${google.rating.toFixed(1)}/5</b> from <b class="text-white">${google.total}</b> Google reviews` : '⭐ Rated by local customers on Google';
+  const ratingPill = google ? `Rated ${google.rating.toFixed(1)} &middot; Based on ${google.total} Google reviews` : 'Real reviews on our Google profile';
+  const ratingShort = google ? `${google.rating.toFixed(1)}★ rated` : 'highly rated';
   
   const templatePath = path.join(DIST_DIR, 'index.html');
   if (!fs.existsSync(templatePath)) {
@@ -301,16 +319,16 @@ async function runPrerender() {
   const homeDesc = 'Cracked screen or flat battery? iPhone, Samsung and Pixel repairs at 276 Maitland Rd, Mayfield. Walk in for a free quote. 30-min fixes, 90-day warranty.';
   let homeBody = `
     <header>
-      <h1>Mayfield Phone Repair | Newcastle's Trusted Mobile Diagnostic Lab</h1>
+      <h1>Phone Repair in Mayfield, Newcastle</h1>
       <p>Located at <strong>276 Maitland Rd, Mayfield NSW 2304</strong>. Walk-ins welcome daily.</p>
-      <p>Call Us: <a href="tel:+61240491735"><strong>(02) 4049 1735</strong></a> | Text / SMS: <a href="sms:+61485002786"><strong>0485 002 786</strong></a></p>
+      <p>Call Us: <a href="tel:+61240491735"><strong>(02) 4049 1735</strong></a> | Text / SMS: <a href="sms:+61485002786"><strong>0485 002 786</strong></a> | WhatsApp quote: <a href="https://wa.me/61431618100"><strong>0431 618 100</strong></a></p>
       <p>Trading Hours: Mon–Fri 9:00 AM – 5:00 PM | Sat 10:00 AM – 4:00 PM | <strong>Sun 10:00 AM – 2:00 PM (Open Sundays)</strong></p>
     </header>
     <main>
       <section>
         <h2>Why Newcastle & Hunter Locals Choose Mayfield Phone Repair</h2>
         <ul>
-          <li><strong>⭐ 4.8 / 5 Rating from 477+ Google Reviews:</strong> The most recommended independent phone repair center in Newcastle.</li>
+          <li><strong>${ratingLong}:</strong> The most recommended independent phone repair center in Newcastle.</li>
           <li><strong>⚡ 30-Minute Turnaround:</strong> Most screen replacements and battery swaps completed on-site while you wait.</li>
           <li><strong>🛡️ 90-Day Comprehensive Warranty:</strong> Full hardware coverage on all installed screens, batteries, and charging ports.</li>
           <li><strong>🔬 Advanced Micro-Soldering:</strong> Motherboard liquid damage recovery, Face ID restoration, and True Tone display programming.</li>
@@ -445,7 +463,7 @@ async function runPrerender() {
         <div class="min-h-screen bg-[#f6f7fb] text-[#0d1b2a] font-sans antialiased">
           <div class="bg-[#0d1b2a] text-[#cdd6e8] text-xs py-2 px-4 font-semibold text-center overflow-x-auto whitespace-nowrap">
             <div class="max-w-7xl mx-auto flex gap-4 items-center justify-center">
-              <span>⭐ <b class="text-white">4.8/5</b> from <b class="text-white">477+</b> Google Reviews</span>
+              <span>${ratingBar}</span>
               <span>•</span>
               <span><b class="text-white">90-Day</b> Warranty on Repairs</span>
               <span>•</span>
@@ -474,7 +492,7 @@ async function runPrerender() {
                 </p>
                 <div class="flex flex-wrap items-center gap-4 text-slate-700 bg-white p-4 rounded-2xl border border-slate-100 shadow-sm max-w-lg">
                   <span class="text-amber-500 text-lg font-bold">★★★★★</span>
-                  <span class="text-sm font-semibold text-slate-800">Rated 4.8 &middot; Based on 477+ local Google Reviews</span>
+                  <span class="text-sm font-semibold text-slate-800">${ratingPill}</span>
                 </div>
                 <div class="grid grid-cols-2 gap-4 max-w-lg pt-2 text-sm font-semibold text-slate-700">
                   <div class="flex items-center gap-2">✔ Same-day Service</div>
@@ -610,7 +628,7 @@ async function runPrerender() {
         <div class="min-h-screen bg-[#f6f7fb] text-[#0d1b2a] font-sans antialiased">
           <div class="bg-[#0d1b2a] text-[#cdd6e8] text-xs py-2 px-4 font-semibold text-center overflow-x-auto whitespace-nowrap">
             <div class="max-w-7xl mx-auto flex gap-4 items-center justify-center">
-              <span>⭐ <b class="text-white">4.8/5</b> from <b class="text-white">477+</b> Google Reviews</span>
+              <span>${ratingBar}</span>
               <span>•</span>
               <span><b class="text-white">90-Day</b> Warranty on Repairs</span>
               <span>•</span>
@@ -639,7 +657,7 @@ async function runPrerender() {
                 </p>
                 <div class="flex flex-wrap items-center gap-4 text-slate-700 bg-white p-4 rounded-2xl border border-slate-100 shadow-sm max-w-lg">
                   <span class="text-amber-500 text-lg font-bold">★★★★★</span>
-                  <span class="text-sm font-semibold text-slate-800">Rated 4.8 &middot; Based on 477+ local Google Reviews</span>
+                  <span class="text-sm font-semibold text-slate-800">${ratingPill}</span>
                 </div>
                 <div class="grid grid-cols-2 gap-4 max-w-lg pt-2 text-sm font-semibold text-slate-700">
                   <div class="flex items-center gap-2">✔ Same-day Service</div>
@@ -775,7 +793,7 @@ async function runPrerender() {
         <div class="min-h-screen bg-[#f6f7fb] text-[#0d1b2a] font-sans antialiased">
           <div class="bg-[#0d1b2a] text-[#cdd6e8] text-xs py-2 px-4 font-semibold text-center overflow-x-auto whitespace-nowrap">
             <div class="max-w-7xl mx-auto flex gap-4 items-center justify-center">
-              <span>⭐ <b class="text-white">4.8/5</b> from <b class="text-white">477+</b> Google Reviews</span>
+              <span>${ratingBar}</span>
               <span>•</span>
               <span><b class="text-white">90-Day</b> Warranty on Repairs</span>
               <span>•</span>
@@ -804,7 +822,7 @@ async function runPrerender() {
                 </p>
                 <div class="flex flex-wrap items-center gap-4 text-slate-700 bg-white p-4 rounded-2xl border border-slate-100 shadow-sm max-w-lg">
                   <span class="text-amber-500 text-lg font-bold">★★★★★</span>
-                  <span class="text-sm font-semibold text-slate-800">Rated 4.8 &middot; Based on 477+ local Google Reviews</span>
+                  <span class="text-sm font-semibold text-slate-800">${ratingPill}</span>
                 </div>
                 <div class="grid grid-cols-2 gap-4 max-w-lg pt-2 text-sm font-semibold text-slate-700">
                   <div class="flex items-center gap-2">✔ Same-day Service</div>
@@ -940,7 +958,7 @@ async function runPrerender() {
         <div class="min-h-screen bg-[#f6f7fb] text-[#0d1b2a] font-sans antialiased">
           <div class="bg-[#0d1b2a] text-[#cdd6e8] text-xs py-2 px-4 font-semibold text-center overflow-x-auto whitespace-nowrap">
             <div class="max-w-7xl mx-auto flex gap-4 items-center justify-center">
-              <span>⭐ <b class="text-white">4.8/5</b> from <b class="text-white">477+</b> Google Reviews</span>
+              <span>${ratingBar}</span>
               <span>•</span>
               <span><b class="text-white">90-Day</b> Warranty on Repairs</span>
               <span>•</span>
@@ -969,7 +987,7 @@ async function runPrerender() {
                 </p>
                 <div class="flex flex-wrap items-center gap-4 text-slate-700 bg-white p-4 rounded-2xl border border-slate-100 shadow-sm max-w-lg">
                   <span class="text-amber-500 text-lg font-bold">★★★★★</span>
-                  <span class="text-sm font-semibold text-slate-800">Rated 4.8 &middot; Based on 477+ local Google Reviews</span>
+                  <span class="text-sm font-semibold text-slate-800">${ratingPill}</span>
                 </div>
                 <div class="grid grid-cols-2 gap-4 max-w-lg pt-2 text-sm font-semibold text-slate-700">
                   <div class="flex items-center gap-2">✔ Same-day Service</div>
@@ -1130,8 +1148,8 @@ async function runPrerender() {
       desc: 'Learn about our 5-star team, high-quality standards, same-day turnaround fixes, and why Newcastle locals trust us with their smartphones.',
       body: `
         <article>
-          <h1>About Mayfield Phone Repair — Newcastle's Trusted Mobile Diagnostic Lab</h1>
-          <p>Mayfield Phone Repair is Newcastle's premier independent mobile device repair workshop, conveniently situated at <strong>276 Maitland Rd, Mayfield NSW 2304</strong>. Established to provide local residents, tradespeople, university students, and businesses with transparent, high-standard device repairs, our workshop has grown to become the highest-rated repair destination in the Hunter region with over 477+ five-star Google reviews.</p>
+          <h1>About Mayfield Phone Repair, Newcastle</h1>
+          <p>Mayfield Phone Repair is Newcastle's premier independent mobile device repair workshop, conveniently situated at <strong>276 Maitland Rd, Mayfield NSW 2304</strong>. Established to provide local residents, tradespeople, university students, and businesses with transparent, high-standard device repairs, our workshop has grown to become the highest-rated repair destination in the Hunter region with ${google ? `${google.total} Google reviews averaging ${google.rating.toFixed(1)} stars` : 'strong reviews from local customers on Google'}.</p>
           <p>Unlike franchised shopping mall kiosks that rely on cheap aftermarket glass and quick superficial swaps, our technicians operate a specialized diagnostic laboratory equipped with stereoscopic microscopes, digital rework thermal induction stations, precision laser back glass removal systems, and display serialization micro-programmers. This allows us to perform component-level micro-soldering, motherboard liquid damage restoration, True Tone calibration, and Face ID flex repairs that other shops simply turn away.</p>
           <h2>Our Commitment to Quality & Transparency</h2>
           <p>We believe in upfront honesty with every customer who walks through our doors. We offer a strict <strong>No Fix, No Fee</strong> policy on diagnostics: if our technicians cannot repair your device or retrieve your critical files, you do not pay a single cent. Furthermore, every screen replacement, battery swap, and charging port repair is backed by our comprehensive <strong>90-Day Parts & Labor Warranty</strong>. If any installed component exhibits a manufacturing defect within 90 days, we replace it promptly free of charge.</p>
@@ -2110,7 +2128,7 @@ async function runPrerender() {
       const canonicalUrl = `${BASE_URL}/${srv.id}/${suburb.id}`;
       const srvDetail = seoServiceDetails[srv.id] || seoServiceDetails['phone-repair'];
       let subTitle = `${srv.name} ${suburb.name} | Mayfield Phone Repair`;
-      const rawSubDesc = `${srv.name} in ${suburb.name} NSW. Fast 30-min service at 276 Maitland Rd Mayfield (${suburb.travelTime}). 90-day warranty, 4.8★ rated. Call (02) 4049 1735.`;
+      const rawSubDesc = `${srv.name} in ${suburb.name} NSW. Fast 30-min service at 276 Maitland Rd Mayfield (${suburb.travelTime}). 90-day warranty, ${ratingShort}. Call (02) 4049 1735.`;
       let subDesc = rawSubDesc.length <= 155 ? rawSubDesc : rawSubDesc.slice(0, 154) + '…';
 
       if (srv.id === 'phone-repair' && suburb.id === 'mayfield') {
@@ -2197,7 +2215,7 @@ async function runPrerender() {
             <h2>Why ${suburb.name} Locals Choose Mayfield Phone Repair</h2>
             <ul>
               <li><strong>⚡ 30–45 Minute Express Turnaround:</strong> Most standard repairs completed on-site while you wait.</li>
-              <li><strong>⭐ 4.8 / 5 Rating from 477+ Google Reviews:</strong> Newcastle's most trusted independent tech repair team.</li>
+              <li><strong>${ratingLong}:</strong> Newcastle's most trusted independent tech repair team.</li>
               <li><strong>🛡️ 90-Day Comprehensive Warranty:</strong> Complete parts and labor coverage on all installations.</li>
               <li><strong>🔬 Advanced Diagnostic Lab:</strong> Micro-soldering, Face ID restoration, and True Tone serialization.</li>
             </ul>

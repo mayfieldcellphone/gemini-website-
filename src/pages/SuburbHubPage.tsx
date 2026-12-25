@@ -36,7 +36,7 @@ export default function SuburbHubPage() {
       faqs: [
         { question: `How far is Mayfield Phone Repair from ${formattedName}?`, answer: `We are located at 276 Maitland Rd Mayfield, just a short 5 to 15 minute drive from ${formattedName}.` },
         { question: `Do you offer same-day phone repairs for ${formattedName} residents?`, answer: `Yes! Over 90% of screen replacements and battery swaps are completed in 30 to 45 minutes.` },
-        { question: `Do I need an appointment?`, answer: `No appointment necessary! Walk-ins are welcome Monday through Saturday.` }
+        { question: `Do I need an appointment?`, answer: `No appointment necessary! Walk-ins are welcome 7 days a week, including Sunday 10am–2pm.` }
       ]
     };
   }

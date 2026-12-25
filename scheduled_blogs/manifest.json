@@ -153,5 +153,74 @@
         "answer": "Mayfield Phone Repair provides a 90-day warranty on repairs. If a repaired part develops a fault under warranty, bring your phone and receipt back to 276 Maitland Rd, Mayfield (open 7 days) and our technician will re-check it with you face to face."
       }
     ]
+  },
+  {
+    "slug": "apple-unknown-part-message-after-repair-australia",
+    "publish_date": "2027-01-05",
+    "title": "Apple Unknown Part Message After Repair Explained",
+    "meta_description": "Seeing an Apple Unknown Part or Important Display/Battery Message after iPhone repair? Newcastle technicians explain what it means, True Tone & warranty.",
+    "category": "Apple Repair Transparency",
+    "read_time": "5 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "Does an Apple Unknown Part message mean the replacement screen or battery is faulty?",
+        "answer": "No. On iPhone 11 and newer, iOS displays an Unknown Part or Important Display/Battery Message whenever a replacement part has not been cryptographically paired through Apple servers — even if the hardware is OEM-spec or pulled from another genuine iPhone."
+      },
+      {
+        "question": "Will True Tone and Face ID still work after an independent iPhone screen repair?",
+        "answer": "Yes, when performed properly. At Mayfield Phone Repair we preserve the original Face ID sensor flex and transfer display calibration data where supported so True Tone and Face ID continue working smoothly."
+      },
+      {
+        "question": "Does an Unknown Part notice stay on my lock screen forever?",
+        "answer": "No. The lock-screen notification clears after a few days and remains quietly tucked inside Settings > General > About > Parts and Service History without interrupting normal everyday use."
+      }
+    ]
+  },
+  {
+    "slug": "ps5-xbox-switch-hdmi-port-repair-newcastle",
+    "publish_date": "2027-01-12",
+    "title": "PS5, Xbox & Switch HDMI Port Repair in Newcastle",
+    "meta_description": "PS5 or Xbox no HDMI signal or Nintendo Switch not charging? In-house console micro-soldering in Mayfield, Newcastle. Free check-up & 90-day warranty.",
+    "category": "Console Micro-Soldering",
+    "read_time": "5 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "Why does my PS5 or Xbox power on with a white light but show No Signal on the TV?",
+        "answer": "A console that powers on normally without video output usually has a physically damaged HDMI port, lifted solder pins behind the socket, or a faulty HDMI retimer chip. Testing with a known-good HDMI cable and another TV port first helps confirm a hardware fault."
+      },
+      {
+        "question": "Will a PS5 or Switch port repair wipe my saved games?",
+        "answer": "No. Replacing a damaged HDMI port or Nintendo Switch USB-C charging port is a board-level hardware repair that does not erase your internal SSD or game saves."
+      },
+      {
+        "question": "How do I get a quote for console repair in Newcastle?",
+        "answer": "Send your console model and a clear photo of the HDMI or USB-C port on WhatsApp 0431 618 100 for a fast quote, or drop into 276 Maitland Rd, Mayfield (open 7 days) for a free check-up."
+      }
+    ]
+  },
+  {
+    "slug": "shopping-centre-kiosk-vs-independent-phone-repair-newcastle",
+    "publish_date": "2027-01-19",
+    "title": "Shopping Centre Kiosk vs Phone Repair Lab Newcastle",
+    "meta_description": "Comparing shopping centre phone kiosks vs an independent repair lab in Newcastle. Honest guide to diagnostics, micro-soldering, parking & local support.",
+    "category": "Local Repair Comparison",
+    "read_time": "5 min read",
+    "published": false,
+    "faqs": [
+      {
+        "question": "When does a shopping centre kiosk make sense vs an independent repair workshop?",
+        "answer": "A shopping centre kiosk is handy if you are already inside the mall and need a screen protector, phone case, or basic part swap. An independent workshop lab is better suited to multi-option part comparisons, unknown faults, water damage, dead-phone data recovery, and board-level micro-soldering."
+      },
+      {
+        "question": "Is parking easy at Mayfield Phone Repair compared to major shopping centres?",
+        "answer": "Yes. Mayfield Phone Repair at 276 Maitland Rd has direct street parking out front and rear access off Havelock Street — no multi-level car parks or queues to navigate."
+      },
+      {
+        "question": "Can I speak directly to the technician fixing my phone at Mayfield Phone Repair?",
+        "answer": "Yes. You deal directly with the local bench technician inspecting and repairing your device, and every repair is backed by our 90-day warranty open 7 days a week."
+      }
+    ]
   }
 ]
