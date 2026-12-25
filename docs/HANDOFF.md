@@ -43,13 +43,17 @@ Add a fact only when Khalil confirms it, with the date.
 
 | Branch | PR | Tool | What | State |
 |---|---|---|---|---|
-| `seo-fixes-content-prerender` | #1 | ? | Prerendering, meta fixes, service and suburb pages (28 Nov) | 13 commits behind main, likely replaced by later work: check before merging or close |
-| `fix/blog-policy-claims` | #2 | ? | Blog claims on trade-ins, water damage, glass-only screens, warranty (25 Dec) | Claude merged main in (kept both sides) and fixed trade-in wording; build passes; ready to merge |
-| `feature/sell-your-phone-page` | #3 | Claude ("Claude duet") | "Sell your phone" page with offer form; replaces /trade-in (25 Dec) | Claude merged main in and changed "lightly used" to "new or working"; build passes; ready to merge. Offers go to the site's booking database + notification |
-| `claude/confirmed-facts` | #4 | Claude Code | Khalil's answers recorded as confirmed facts | Open, build passes |
-| `claude/brand-device-blogs` | #5 | Claude Code | 7 scheduled posts: Surface, smartwatch, Xiaomi, Oppo, Motorola, Huawei, Nokia (26 Jan – 9 Mar) | Open, build passes |
+| `seo-fixes-content-prerender` | #1 | ? | Prerendering, meta fixes, service and suburb pages (28 Nov) | Stale: far behind main, likely replaced by later work. Suggest Khalil closes it |
 
 ## Entries
+
+### 2026-12-25 · Claude Code · merged PRs #2, #3, #4, #5
+- Did: merged at Khalil's "merge": #3 (Sell your phone page; /trade-in now redirects to it, so the
+  "We Buy Broken Devices" page is gone), #2 (blog claim fixes), #4 (confirmed facts), #5 (7 posts
+  scheduled 26 Jan – 9 Mar). Deploy of main `2e91a2d` succeeded.
+- State: live. Only PR #1 remains (stale).
+- Next: replace the remaining typed "4.8 / 477" on suburb pages and blog posts with the live rating;
+  ChatBird AI notes could list micro-soldering and the extra brands (Khalil to add in Settings).
 
 ### 2026-12-25 · Claude Code · PRs #2 and #3
 - Did: Khalil confirmed buying new or working phones, newer models only, with offers via the form.
