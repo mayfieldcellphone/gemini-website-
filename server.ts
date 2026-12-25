@@ -488,33 +488,40 @@ async function startServer() {
   // Legacy SEO Redirects (301 Permanent)
   const legacyRedirects: Record<string, string> = {
     '/book-repair': '/quote',
+    '/blog.html': '/blog',
     '/products': '/accessories',
-    '/tag/cost-of-screen-repairs/': '/blog',
+    '/tag/cost-of-screen-repairs': '/blog',
     '/contact': '/quote',
     '/contact-us': '/quote',
-    '/about': '/about',
-    '/apple-repair/macbook-repair': '/service/laptop-macbook-repair',
-    '/newcastle-phone-repair': '/newcastle',
-    '/phone-repair-adamstown-nsw': '/service/iphone-screen-repair/adamstown',
-    '/maitland-phone-repair': '/maitland',
-    '/hamilton-north-phone-repair': '/hamilton-north',
+    '/about': '/about-us',
+    '/warranty-guide': '/phone-repair-warranty-australia-guide',
+    '/apple-repair/macbook-repair': '/service/macbook-repair',
+    '/newcastle-phone-repair': '/phone-repair/newcastle',
+    '/phone-repair-adamstown-nsw': '/phone-repair/adamstown',
+    '/maitland-phone-repair': '/phone-repair/maitland',
+    '/hamilton-north-phone-repair': '/phone-repair/hamilton',
     '/shop-accessories': '/accessories',
-    '/services/charging-port-repair-mayfield': '/service/charging-port-repair/mayfield',
-    '/broadmeadow-phone-repair': '/broadmeadow',
+    '/services/charging-port-repair-mayfield': '/service/charging-port-repair',
+    '/broadmeadow-phone-repair': '/phone-repair/broadmeadow',
     '/camera-replacement': '/service/camera-replacement',
-    '/services/phone-battery-replacement-mayfield': '/service/battery-replacement/mayfield',
-    '/services': '/#services',
-    '/services/iphone-screen-repair-mayfield': '/service/iphone-screen-repair/mayfield',
-    '/laptop-macbook-repair': '/service/laptop-macbook-repair',
-    '/new-lambton-phone-repair': '/new-lambton',
-    '/services/water-damage-repair-mayfield': '/service/water-damage-repair/mayfield',
-    '/the-complete-guide-to-iphone-back-glass/': '/blog'
+    '/services/phone-battery-replacement-mayfield': '/service/battery-replacement',
+    '/services': '/',
+    '/services/iphone-screen-repair-mayfield': '/service/screen-repair',
+    '/laptop-macbook-repair': '/service/macbook-repair',
+    '/new-lambton-phone-repair': '/phone-repair/new-lambton',
+    '/services/water-damage-repair-mayfield': '/service/water-damage',
+    '/the-complete-guide-to-iphone-back-glass': '/blog'
   };
 
   Object.entries(legacyRedirects).forEach(([oldPath, newPath]) => {
     app.get(oldPath, (req, res) => {
       res.redirect(301, newPath);
     });
+  });
+
+  // 301 Redirect legacy static /blog/<slug>.html duplicates to clean canonical /blog/<slug>
+  app.get('/blog/:slug.html', (req, res) => {
+    res.redirect(301, `/blog/${req.params.slug}`);
   });
 
   // Vite middleware for development
@@ -526,7 +533,8 @@ async function startServer() {
     app.use(vite.middlewares);
   } else {
     const distPath = path.join(process.cwd(), 'dist');
-    app.use(express.static(distPath));
+    // Disable directory trailing-slash redirect and auto-index so trailing-slash 301 middleware never loops
+    app.use(express.static(distPath, { redirect: false, index: false }));
     app.get('*', (req, res) => {
       // Check if a pre-rendered static page exists for this route
       const cleanPath = req.path.replace(/^\/|\/$/g, '');
@@ -538,8 +546,21 @@ async function startServer() {
         return res.sendFile(candidate);
       }
 
-      // Return true HTTP 404 status for missing routes (eliminates GSC Soft 404 & duplicate canonical overrides)
-      return res.status(404).sendFile(path.join(distPath, 'index.html'));
+      // Return true HTTP 404 with noindex and without homepage canonical (eliminates GSC Soft 404 & duplicate canonicals)
+      res.setHeader('X-Robots-Tag', 'noindex, nofollow');
+      return res.status(404).type('html').send(`<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Page Not Found | Mayfield Phone Repair</title>
+  <meta name="robots" content="noindex, nofollow" />
+</head>
+<body style="font-family:Inter,system-ui,sans-serif;max-width:640px;margin:80px auto;padding:0 24px;color:#0f172a;text-align:center;">
+  <h1 style="font-size:3rem;margin:0 0 12px;">404 — Page Not Found</h1>
+  <p style="color:#475569;font-size:1.1rem;line-height:1.6;">The page you requested does not exist or has moved. Visit <a href="/" style="color:#1d4ed8;font-weight:600;">Mayfield Phone Repair</a> or <a href="/quote" style="color:#1d4ed8;font-weight:600;">request a free quote</a>.</p>
+</body>
+</html>`);
     });
   }
 

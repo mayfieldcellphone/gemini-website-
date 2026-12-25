@@ -59,7 +59,7 @@ def save_manifest(manifest):
 def format_card(post, pub_date):
     month_year = pub_date.strftime("%B %Y")
     return (
-        f'            <a href="blog/{post["slug"]}.html" class="post-card group">\n'
+        f'            <a href="/blog/{post["slug"]}" class="post-card group">\n'
         f'                <p class="eyebrow mb-3">{post["category"]} &bull; {post.get("read_time", "7 min read")} &bull; {month_year}</p>\n'
         f'                <h2 class="font-serif text-2xl md:text-3xl text-ink mb-3 leading-tight">{post["title"]}</h2>\n'
         f'                <p class="text-muted leading-relaxed mb-4">{post["meta_description"]}</p>\n'
@@ -161,18 +161,8 @@ def run_sitemap_gen(published_posts):
             today_str = get_today_date().isoformat()
             additions = ""
             for p in published_posts:
-                html_loc = f"{DOMAIN}/blog/{p['slug']}.html"
                 clean_loc = f"{DOMAIN}/blog/{p['slug']}"
                 pub_d = p.get("publish_date") or today_str
-                if f"<loc>{html_loc}</loc>" not in xml:
-                    additions += (
-                        f"  <url>\n"
-                        f"    <loc>{html_loc}</loc>\n"
-                        f"    <lastmod>{pub_d}</lastmod>\n"
-                        f"    <changefreq>monthly</changefreq>\n"
-                        f"    <priority>0.7</priority>\n"
-                        f"  </url>\n"
-                    )
                 if f"<loc>{clean_loc}</loc>" not in xml:
                     additions += (
                         f"  <url>\n"

@@ -80,14 +80,14 @@ function buildPage(route: string, title: string, desc: string, schema: unknown, 
   let h = template;
   h = h.replace(/<title[^>]*>[\s\S]*?<\/title>/, `<title data-rh="true">${esc(title)}</title>`);
   h = h.replace(/<meta data-rh="true" name="description"[^>]*\/?>/, `<meta data-rh="true" name="description" content="${esc(desc)}" />`);
-  h = h.replace(/<link rel="canonical"[^>]*\/?>/, `<link rel="canonical" href="${url}" />`);
-  h = h.replace(/(<meta property="og:title" content=")[^"]*(")/, `$1${esc(title)}$2`);
-  h = h.replace(/(<meta property="og:description" content=")[^"]*(")/, `$1${esc(desc)}$2`);
-  h = h.replace(/(<meta property="og:url" content=")[^"]*(")/, `$1${url}$2`);
-  h = h.replace(/(<meta name="twitter:url" content=")[^"]*(")/, `$1${url}$2`);
-  h = h.replace(/(<meta name="twitter:title" content=")[^"]*(")/, `$1${esc(title)}$2`);
-  h = h.replace(/(<meta name="twitter:description" content=")[^"]*(")/, `$1${esc(desc)}$2`);
-  h = h.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/, `<script type="application/ld+json">\n${JSON.stringify(schema, null, 2)}\n    </script>`);
+  h = h.replace(/<link[^>]+rel="canonical"[^>]*\/?>/, `<link data-rh="true" rel="canonical" href="${url}" />`);
+  h = h.replace(/(<meta[^>]+property="og:title" content=")[^"]*(")/, `$1${esc(title)}$2`);
+  h = h.replace(/(<meta[^>]+property="og:description" content=")[^"]*(")/, `$1${esc(desc)}$2`);
+  h = h.replace(/(<meta[^>]+property="og:url" content=")[^"]*(")/, `$1${url}$2`);
+  h = h.replace(/(<meta[^>]+name="twitter:url" content=")[^"]*(")/, `$1${url}$2`);
+  h = h.replace(/(<meta[^>]+name="twitter:title" content=")[^"]*(")/, `$1${esc(title)}$2`);
+  h = h.replace(/(<meta[^>]+name="twitter:description" content=")[^"]*(")/, `$1${esc(desc)}$2`);
+  h = h.replace(/<script[^>]+type="application\/ld\+json"[^>]*>[\s\S]*?<\/script>/, `<script data-rh="true" type="application/ld+json">\n${JSON.stringify(schema, null, 2)}\n    </script>`);
   h = replaceMain(h, article);
   const dir = path.join(DIST, route);
   fs.mkdirSync(dir, { recursive: true });
@@ -144,7 +144,7 @@ for (const s of extraSuburbs) {
       {
         '@type': 'Service', '@id': `${BASE}/${route}#service`, serviceType: 'Mobile Phone Repair',
         name: `Phone Repair for ${s.name} NSW`, url: `${BASE}/${route}`,
-        provider: { '@id': `${BASE}/#business` }, areaServed: { '@type': 'Place', name: `${s.name} NSW` },
+        provider: { '@id': `${BASE}/#organization` }, areaServed: { '@type': 'Place', name: `${s.name} NSW` },
       },
       {
         '@type': 'BreadcrumbList',
@@ -166,7 +166,7 @@ buildPage(
   'Phone repair covered by insurance? We issue inspection reports and itemised quotes for Australian insurers. 276 Maitland Rd Mayfield. Reports within 1 hour.',
   {
     '@context': 'https://schema.org', '@type': 'WebPage', name: 'Insurance Claim Phone Repairs in Newcastle',
-    url: `${BASE}/insurance-claim-repairs`, publisher: { '@id': `${BASE}/#business` },
+    url: `${BASE}/insurance-claim-repairs`, publisher: { '@id': `${BASE}/#organization` },
   },
   `<article>
           <header>
@@ -206,6 +206,83 @@ buildPage(
 );
 console.log('✅ Pre-rendered /insurance-claim-repairs.');
 
+// ---- 2b. /phone-repair-warranty-australia-guide, /payment-options, /trade-in ----
+buildPage(
+  'phone-repair-warranty-australia-guide',
+  'Phone Repair Warranty Guide Australia | Mayfield Phone Repair',
+  'Understand your 90-day repair warranty and Australian Consumer Law rights for phone screen and battery repairs in Mayfield & Newcastle.',
+  {
+    '@context': 'https://schema.org', '@type': 'WebPage', name: 'Phone Repair Warranty Guide Australia',
+    url: `${BASE}/phone-repair-warranty-australia-guide`, publisher: { '@id': `${BASE}/#organization` },
+  },
+  `<article>
+          <header>
+            <h1>Phone Repair Warranty Guide — 90-Day Guarantee &amp; Australian Consumer Law</h1>
+            <p>Every screen, battery, and charging port repair at Mayfield Phone Repair (276 Maitland Rd, Mayfield NSW 2304) includes our written 90-day warranty on parts and workmanship, alongside your statutory rights under Australian Consumer Law.</p>
+          </header>
+          <section>
+            <h2>What Our 90-Day Repair Warranty Covers</h2>
+            <ul>
+              <li>Manufacturing defects in fitted replacement screens, batteries, or charging ports</li>
+              <li>Touch digitizer malfunctions, dead pixels, or workmanship faults without new impact damage</li>
+              <li>Face-to-face re-inspection at our Mayfield workshop open 7 days a week</li>
+            </ul>
+            <p>Need a repair or warranty check? Visit 276 Maitland Rd, Mayfield NSW 2304, call <a href="tel:0240491735">${PHONE}</a>, or <a href="/quote">request a free quote</a>.</p>
+          </section>
+        </article>`,
+);
+
+buildPage(
+  'payment-options',
+  'Afterpay & Zip Phone Repair Newcastle | Payment Options',
+  'Split your phone, tablet, or laptop repair into 4 interest-free payments with Afterpay or Zip Pay at Mayfield Phone Repair in Newcastle.',
+  {
+    '@context': 'https://schema.org', '@type': 'WebPage', name: 'Phone Repair Payment Options Mayfield Newcastle',
+    url: `${BASE}/payment-options`, publisher: { '@id': `${BASE}/#organization` },
+  },
+  `<article>
+          <header>
+            <h1>Afterpay &amp; Zip — Split Your Phone Repair into 4 Payments</h1>
+            <p>Fix your iPhone, Samsung, Google Pixel, or laptop today at Mayfield Phone Repair (276 Maitland Rd, Mayfield) and pay in 4 fortnightly interest-free instalments with Afterpay or Zip Pay, alongside EFTPOS, Apple Pay, and card.</p>
+          </header>
+          <section>
+            <h2>Accepted Payment Methods in Store</h2>
+            <ul>
+              <li>Afterpay and Zip Pay (4 interest-free instalments)</li>
+              <li>Cash, EFTPOS, Visa, Mastercard, Apple Pay, and Google Pay</li>
+              <li>Itemised ABN tax invoices for business and <a href="/insurance-claim-repairs">insurance claims</a></li>
+            </ul>
+            <p>Walk into 276 Maitland Rd, Mayfield or <a href="/quote">get a free quote</a> first.</p>
+          </section>
+        </article>`,
+);
+
+buildPage(
+  'trade-in',
+  'Trade In Phone Newcastle Mayfield | Cash & Store Credit',
+  'Trade in your old, cracked, or unused iPhone, Samsung, or Pixel at Mayfield Phone Repair for instant cash or credit toward certified refurbished phones.',
+  {
+    '@context': 'https://schema.org', '@type': 'WebPage', name: 'Trade In Phone Newcastle Mayfield',
+    url: `${BASE}/trade-in`, publisher: { '@id': `${BASE}/#organization` },
+  },
+  `<article>
+          <header>
+            <h1>Trade In Your Old Phone — Cash or Credit in Mayfield, Newcastle</h1>
+            <p>Bring your old, broken, or unused iPhone, Samsung Galaxy, Google Pixel, or iPad to Mayfield Phone Repair at 276 Maitland Rd, Mayfield for an instant appraisal — cash payout or credit toward our <a href="/second-hand-phones">certified second-hand phones</a>.</p>
+          </header>
+          <section>
+            <h2>How Local Phone Trade-In Works</h2>
+            <ol>
+              <li>Walk in to 276 Maitland Rd, Mayfield NSW 2304 with your device and photo ID.</li>
+              <li>Our technicians run a quick 5-minute physical and IMEI check.</li>
+              <li>Accept an instant cash offer or apply credit directly toward a repair or replacement phone.</li>
+            </ol>
+            <p>Questions? Call <a href="tel:0240491735">${PHONE}</a> or <a href="/quote">request a free quote</a>.</p>
+          </section>
+        </article>`,
+);
+console.log('✅ Pre-rendered /phone-repair-warranty-australia-guide, /payment-options, and /trade-in.');
+
 // ---- 3. re-point or unlink dead internal links ----
 const have = new Set(walk(DIST).map(routeOf));
 const extraIds = new Set(extraSuburbs.map(s => s.id));
@@ -217,6 +294,7 @@ const REMAP: Record<string, string> = {
   '/service/laptop-macbook-repair': '/service/macbook-repair',
   '/service/iphone-screen-repair': '/service/screen-repair',
   '/newcastle': '/phone-repair/newcastle',
+  '/warranty-guide': '/phone-repair-warranty-australia-guide',
 };
 function resolve(href: string): string | null {
   const [pathname, rest = ''] = href.split(/(?=[?#])/);

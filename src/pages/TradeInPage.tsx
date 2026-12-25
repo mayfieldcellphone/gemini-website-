@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Helmet } from 'react-helmet-async';
 import { RefreshCw, DollarSign, CheckCircle2, ShieldCheck, Phone, ArrowRight, Smartphone, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -27,9 +28,12 @@ export default function TradeInPage() {
 
   return (
     <div className="bg-slate-50 min-h-screen py-12 md:py-20">
-      <script type="application/ld+json">
-        {JSON.stringify(schema)}
-      </script>
+      <Helmet>
+        <title>Trade In Phone Newcastle Mayfield | Cash & Store Credit</title>
+        <meta name="description" content="Trade in your old, cracked, or unused iPhone, Samsung, or Pixel at Mayfield Phone Repair for instant cash or credit toward certified refurbished phones." />
+        <link rel="canonical" href="https://mayfieldphonerepair.com.au/trade-in" />
+        <script type="application/ld+json">{JSON.stringify(schema)}</script>
+      </Helmet>
 
       <div className="max-w-5xl mx-auto px-6">
         {/* Header Hero */}

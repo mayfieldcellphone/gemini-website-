@@ -1,4 +1,5 @@
 import React from 'react';
+import { Helmet } from 'react-helmet-async';
 import { ShieldCheck, FileText, CheckCircle2, Clock, DollarSign, AlertCircle, Phone, ArrowRight, Award } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -26,9 +27,12 @@ export default function InsuranceClaimPage() {
 
   return (
     <div className="bg-slate-50 min-h-screen py-12 md:py-20">
-      <script type="application/ld+json">
-        {JSON.stringify(schema)}
-      </script>
+      <Helmet>
+        <title>Insurance Claim Phone Repairs Newcastle | Mayfield</title>
+        <meta name="description" content="Phone repair covered by insurance? We issue inspection reports and itemised quotes for Australian insurers. 276 Maitland Rd Mayfield. Reports within 1 hour." />
+        <link rel="canonical" href="https://mayfieldphonerepair.com.au/insurance-claim-repairs" />
+        <script type="application/ld+json">{JSON.stringify(schema)}</script>
+      </Helmet>
 
       <div className="max-w-5xl mx-auto px-6">
         {/* Header Hero */}

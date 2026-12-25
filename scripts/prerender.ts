@@ -11,70 +11,73 @@ const BASE_URL = 'https://mayfieldphonerepair.com.au';
 const TODAY = new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Sydney' }).format(new Date());
 const DIST_DIR = path.join(process.cwd(), 'dist');
 
-// Define general business config for schemas
+// Define clean LocalBusiness entity for reuse in provider/publisher fields (no nested @context or homepage FAQPage)
+const localBusinessEntity = {
+  "@type": ["LocalBusiness", "ElectronicsStore"],
+  "@id": `${BASE_URL}/#organization`,
+  "name": "Mayfield Phone Repair",
+  "alternateName": "Mayfield Cell Phone Repairs",
+  "image": `${BASE_URL}/logo.png`,
+  "url": `${BASE_URL}`,
+  "telephone": "+61 2 4049 1735",
+  "priceRange": "$$",
+  "currenciesAccepted": "AUD",
+  "paymentAccepted": "Cash, Credit Card, EFTPOS, Apple Pay, Afterpay",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "276 Maitland Rd",
+    "addressLocality": "Mayfield",
+    "addressRegion": "NSW",
+    "postalCode": "2304",
+    "addressCountry": "AU"
+  },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": -32.8988,
+    "longitude": 151.7345
+  },
+  "hasMap": "https://maps.google.com/?q=276+Maitland+Rd+Mayfield+NSW+2304",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "477",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "sameAs": [
+    "https://www.facebook.com/mayfieldcellphonerepairs",
+    "https://www.instagram.com/mayfieldcellphonerepairs/",
+    "https://twitter.com/Mayfiel32990272",
+    "https://www.linkedin.com/company/mayfield-cell-phone-repairs/",
+    "https://www.youtube.com/@mayfieldcellphonerepairs"
+  ],
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+      "opens": "09:00",
+      "closes": "17:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Saturday",
+      "opens": "10:00",
+      "closes": "16:00"
+    },
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": "Sunday",
+      "opens": "10:00",
+      "closes": "14:00"
+    }
+  ]
+};
+
+// Homepage combined graph (LocalBusiness + Homepage FAQPage)
 const businessLocalSchema = {
   "@context": "https://schema.org",
   "@graph": [
-    {
-      "@type": ["LocalBusiness", "MobilePhoneRepairStore"],
-      "@id": `${BASE_URL}/#organization`,
-      "name": "Mayfield Phone Repair",
-      "alternateName": "Mayfield Cell Phone Repairs",
-      "image": `${BASE_URL}/logo.png`,
-      "url": `${BASE_URL}`,
-      "telephone": "+61 2 4049 1735",
-      "priceRange": "$$",
-      "currenciesAccepted": "AUD",
-      "paymentAccepted": "Cash, Credit Card, EFTPOS, Apple Pay, Afterpay",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "276 Maitland Rd",
-        "addressLocality": "Mayfield",
-        "addressRegion": "NSW",
-        "postalCode": "2304",
-        "addressCountry": "AU"
-      },
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": -32.8988,
-        "longitude": 151.7345
-      },
-      "hasMap": "https://maps.google.com/?q=276+Maitland+Rd+Mayfield+NSW+2304",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.8",
-        "reviewCount": "477",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "sameAs": [
-        "https://www.facebook.com/mayfieldcellphonerepairs",
-        "https://www.instagram.com/mayfieldcellphonerepairs/",
-        "https://twitter.com/Mayfiel32990272",
-        "https://www.linkedin.com/company/mayfield-cell-phone-repairs/",
-        "https://www.youtube.com/@mayfieldcellphonerepairs"
-      ],
-      "openingHoursSpecification": [
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-          "opens": "09:00",
-          "closes": "17:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Saturday",
-          "opens": "10:00",
-          "closes": "16:00"
-        },
-        {
-          "@type": "OpeningHoursSpecification",
-          "dayOfWeek": "Sunday",
-          "opens": "10:00",
-          "closes": "14:00"
-        }
-      ]
-    },
+    localBusinessEntity,
     {
       "@type": "FAQPage",
       "@id": `${BASE_URL}/#faq`,
@@ -245,27 +248,27 @@ async function runPrerender() {
     const safeTitle = escAttr(title);
     const safeDesc = escAttr(description);
 
-    // Generate head overrides tag block
+    // Generate head overrides tag block (with data-rh="true" so react-helmet-async replaces instead of duplicating tags on hydration)
     const headBlock = `
-    <link rel="canonical" href="${canonicalUrl}" />
-    <meta property="og:type" content="website" />
-    <meta property="og:locale" content="en_AU" />
-    <meta property="og:site_name" content="Mayfield Phone Repair" />
-    <meta property="og:title" content="${safeTitle}" />
-    <meta property="og:description" content="${safeDesc}" />
-    <meta property="og:url" content="${canonicalUrl}" />
-    <meta property="og:image" content="${BASE_URL}/logo.png" />
-    <meta property="og:image:alt" content="Mayfield Phone Repair Logo" />
-    <meta property="og:image:width" content="1200" />
-    <meta property="og:image:height" content="630" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:domain" content="mayfieldphonerepair.com.au" />
-    <meta name="twitter:url" content="${canonicalUrl}" />
-    <meta name="twitter:title" content="${safeTitle}" />
-    <meta name="twitter:description" content="${safeDesc}" />
-    <meta name="twitter:image" content="${BASE_URL}/logo.png" />
-    <meta name="twitter:image:alt" content="Mayfield Phone Repair Logo" />
-    <script type="application/ld+json">
+    <link data-rh="true" rel="canonical" href="${canonicalUrl}" />
+    <meta data-rh="true" property="og:type" content="website" />
+    <meta data-rh="true" property="og:locale" content="en_AU" />
+    <meta data-rh="true" property="og:site_name" content="Mayfield Phone Repair" />
+    <meta data-rh="true" property="og:title" content="${safeTitle}" />
+    <meta data-rh="true" property="og:description" content="${safeDesc}" />
+    <meta data-rh="true" property="og:url" content="${canonicalUrl}" />
+    <meta data-rh="true" property="og:image" content="${BASE_URL}/logo.png" />
+    <meta data-rh="true" property="og:image:alt" content="Mayfield Phone Repair Logo" />
+    <meta data-rh="true" property="og:image:width" content="1200" />
+    <meta data-rh="true" property="og:image:height" content="630" />
+    <meta data-rh="true" name="twitter:card" content="summary_large_image" />
+    <meta data-rh="true" name="twitter:domain" content="mayfieldphonerepair.com.au" />
+    <meta data-rh="true" name="twitter:url" content="${canonicalUrl}" />
+    <meta data-rh="true" name="twitter:title" content="${safeTitle}" />
+    <meta data-rh="true" name="twitter:description" content="${safeDesc}" />
+    <meta data-rh="true" name="twitter:image" content="${BASE_URL}/logo.png" />
+    <meta data-rh="true" name="twitter:image:alt" content="Mayfield Phone Repair Logo" />
+    <script data-rh="true" type="application/ld+json">
       ${JSON.stringify(schemaMarkup, null, 2)}
     </script>
     `;
@@ -1853,7 +1856,7 @@ async function runPrerender() {
       "@type": "Service",
       "name": `${b.name} Phone Repair Newcastle`,
       "description": b.longDescription,
-      "provider": businessLocalSchema,
+      "provider": localBusinessEntity,
       "offers": {
         "@type": "AggregateOffer",
         "priceCurrency": "AUD",
@@ -1972,7 +1975,7 @@ async function runPrerender() {
       "@type": "Service",
       "name": s.title,
       "description": s.shortDesc,
-      "provider": businessLocalSchema
+      "provider": localBusinessEntity
     };
 
     // Body content formatting
@@ -2060,7 +2063,7 @@ async function runPrerender() {
         "@type": "Organization",
         "name": post.author || "Mayfield Phone Repair Team"
       },
-      "publisher": businessLocalSchema,
+      "publisher": localBusinessEntity,
       "description": post.excerpt
     };
 
@@ -2126,7 +2129,7 @@ async function runPrerender() {
         "@context": "https://schema.org",
         "@graph": [
           {
-            "@type": ["LocalBusiness", "MobilePhoneRepairStore"],
+            "@type": ["LocalBusiness", "ElectronicsStore"],
             "@id": `${canonicalUrl}#business`,
             "name": `Mayfield Phone Repair - ${srv.name} for ${suburb.name}`,
             "image": `${BASE_URL}/logo.png`,

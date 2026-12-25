@@ -1,4 +1,5 @@
 import React from 'react';
+import { Helmet } from 'react-helmet-async';
 import { CreditCard, CheckCircle2, ShieldCheck, Phone, ArrowRight, DollarSign } from 'lucide-react';
 import { Link } from 'react-router-dom';
 
@@ -17,9 +18,12 @@ export default function PaymentOptionsPage() {
 
   return (
     <div className="bg-slate-50 min-h-screen py-12 md:py-20">
-      <script type="application/ld+json">
-        {JSON.stringify(schema)}
-      </script>
+      <Helmet>
+        <title>Afterpay & Zip Phone Repair Newcastle | Payment Options</title>
+        <meta name="description" content="Split your phone, tablet, or laptop repair into 4 interest-free payments with Afterpay or Zip Pay at Mayfield Phone Repair in Newcastle." />
+        <link rel="canonical" href="https://mayfieldphonerepair.com.au/payment-options" />
+        <script type="application/ld+json">{JSON.stringify(schema)}</script>
+      </Helmet>
 
       <div className="max-w-5xl mx-auto px-6">
         {/* Header Hero */}

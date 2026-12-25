@@ -61,7 +61,21 @@ for (const f of files) {
   const expected = BASE + (CANONICAL_OVERRIDES[route] ?? (route === '/' ? '' : route));
   const got = canon ? canon[1].replace(/\/$/, '') : '';
   if (!canon) tag('missing canonical');
-  else if (got !== expected.replace(/\/$/, '')) tag(`canonical ${canon[1]} != expected ${expected}`);
+  else {
+    if (got !== expected.replace(/\/$/, '')) tag(`canonical ${canon[1]} != expected ${expected}`);
+    if (!canon[0].includes('data-rh="true"')) tag('canonical missing data-rh="true" (causes duplicate canonical on React hydration)');
+  }
+
+  for (const m of html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)) {
+    try {
+      const obj = JSON.parse(m[1]);
+      if (/"(provider|publisher)":\s*\{\s*"@context"/.test(JSON.stringify(obj))) {
+        tag('invalid nested @context inside JSON-LD provider/publisher');
+      }
+    } catch {
+      tag('invalid JSON-LD syntax');
+    }
+  }
 }
 
 // Link integrity: every internal <a href> in the prerendered HTML must resolve to a prerendered page.
@@ -84,6 +98,17 @@ for (const f of files) {
   }
   for (const [target, sources] of dead) {
     errors.push(`dead internal link ${target} (linked from ${sources.length} page${sources.length > 1 ? 's' : ''}, e.g. ${sources[0]})`);
+  }
+
+  // Sitemap integrity: every sitemap URL must be clean (no .html duplicates) and have a prerendered page in dist/
+  const sitemapPath = path.join(process.cwd(), 'public', 'sitemap.xml');
+  if (fs.existsSync(sitemapPath)) {
+    const sm = fs.readFileSync(sitemapPath, 'utf-8');
+    for (const m of sm.matchAll(/<loc>https:\/\/mayfieldphonerepair\.com\.au([^<]*)<\/loc>/g)) {
+      const smRoute = (m[1] || '/').replace(/(.)\/$/, '$1');
+      if (smRoute.endsWith('.html')) errors.push(`sitemap contains non-canonical .html URL: ${smRoute}`);
+      else if (!have.has(smRoute)) errors.push(`sitemap URL has no prerendered page in dist/: ${smRoute}`);
+    }
   }
 }
 
