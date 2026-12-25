@@ -68,6 +68,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">Get accurate pricing for iPhone screen repair across Australia including Sydney and nearby areas. Understand repair options, price ranges, and what you should expect to pay. This guide saves you time and money while helping you choose the best service.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">Market Rates in 2026</h2>
         <p class="text-lg text-slate-600 leading-relaxed">Whether you are in Mayfield or Newcastle, knowing the standard market rate helps you avoid overpriced services. Click to compare prices and book your repair today.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Screen Quality, Turnaround & Bench Standards in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/screen-repair" class="text-blue-600 font-bold hover:underline">screen replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Compare Part Tiers Transparently:</strong> Depending on your model and budget, we explain OEM-spec, Soft OLED, and budget display options clearly before work begins — see our <a href="/blog/genuine-oem-vs-aftermarket-phone-screens-newcastle" class="text-blue-600 font-bold hover:underline">screen grade guide</a>.</li>
+          <li><strong>True Tone &amp; Biometric Care:</strong> We preserve Face ID / optical fingerprint sensors and transfer display calibration data where supported.</li>
+          <li><strong>Frame Squaring &amp; Perimeter Reseal:</strong> Every cracked display swap includes clearing tiny glass splinters from the bezel lip and laying a fresh perimeter gasket.</li>
+          <li><strong>Zero Data Wipe:</strong> Hardware display and battery repairs keep all your photos, messages, and banking authenticators intact.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Pricing depends on your exact model and chosen part quality — message your model and a photo on WhatsApp for a fast quote, with <a href="/payment-options" class="text-blue-600 font-bold hover:underline">Afterpay &amp; Zip</a> available in store.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -83,6 +97,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Looking for affordable iPhone screen repair without sacrificing quality? Explore trusted local repair shops, compare prices, and find the best deals near you. This guide helps you avoid hidden costs and get fast service.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Screen Quality, Turnaround & Bench Standards in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/screen-repair" class="text-blue-600 font-bold hover:underline">screen replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Compare Part Tiers Transparently:</strong> Depending on your model and budget, we explain OEM-spec, Soft OLED, and budget display options clearly before work begins — see our <a href="/blog/genuine-oem-vs-aftermarket-phone-screens-newcastle" class="text-blue-600 font-bold hover:underline">screen grade guide</a>.</li>
+          <li><strong>True Tone &amp; Biometric Care:</strong> We preserve Face ID / optical fingerprint sensors and transfer display calibration data where supported.</li>
+          <li><strong>Frame Squaring &amp; Perimeter Reseal:</strong> Every cracked display swap includes clearing tiny glass splinters from the bezel lip and laying a fresh perimeter gasket.</li>
+          <li><strong>Zero Data Wipe:</strong> Hardware display and battery repairs keep all your photos, messages, and banking authenticators intact.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Pricing depends on your exact model and chosen part quality — message your model and a photo on WhatsApp for a fast quote, with <a href="/payment-options" class="text-blue-600 font-bold hover:underline">Afterpay &amp; Zip</a> available in store.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -1948,6 +1976,20 @@ export const blogPosts: BlogPost[] = [
              <a href="tel:0240491735" class="bg-blue-600 text-white px-10 py-5 rounded-2xl font-black uppercase tracking-widest text-[10px] font-display text-center">Call 02 4049 1735</a>
           </div>
         </div>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -1965,6 +2007,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">Repairing an iPhone doesn't have to cost a fortune. If you're in Newcastle and searching for <strong>cheap iPhone screen repair</strong>, our Mayfield shop offers the best value in the region. By using high-quality aftermarket parts that match OEM performance, we can save you over $100 compared to factory prices.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">The Secret to Affordable Repairs</h2>
         <p class="text-lg text-slate-600 leading-relaxed">It's all about sourcing. We work directly with top-tier component manufacturers to bring <a href="/service/screen-repair" class="text-blue-600 hover:underline">premium screen replacements</a> to Mayfield at a fraction of the cost. No middleman, no massive markups—just honest pricing for Newcastle residents.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Screen Quality, Turnaround & Bench Standards in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/screen-repair" class="text-blue-600 font-bold hover:underline">screen replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Compare Part Tiers Transparently:</strong> Depending on your model and budget, we explain OEM-spec, Soft OLED, and budget display options clearly before work begins — see our <a href="/blog/genuine-oem-vs-aftermarket-phone-screens-newcastle" class="text-blue-600 font-bold hover:underline">screen grade guide</a>.</li>
+          <li><strong>True Tone &amp; Biometric Care:</strong> We preserve Face ID / optical fingerprint sensors and transfer display calibration data where supported.</li>
+          <li><strong>Frame Squaring &amp; Perimeter Reseal:</strong> Every cracked display swap includes clearing tiny glass splinters from the bezel lip and laying a fresh perimeter gasket.</li>
+          <li><strong>Zero Data Wipe:</strong> Hardware display and battery repairs keep all your photos, messages, and banking authenticators intact.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Pricing depends on your exact model and chosen part quality — message your model and a photo on WhatsApp for a fast quote, with <a href="/payment-options" class="text-blue-600 font-bold hover:underline">Afterpay &amp; Zip</a> available in store.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -1982,6 +2038,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">Samsung phones use advanced AMOLED technology that requires precision handling. If you're in Newcastle and need a fast fix, Mayfield Phone Repair is your go-to destination for all Galaxy models.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">Expert Samsung Care</h2>
         <p class="text-lg text-slate-600 leading-relaxed">From the S24 Ultra to the popular A-series, we handle <a href="/service/samsung-repair" class="text-blue-600 hover:underline">Samsung screen repairs</a> with original-spec parts. Our technicians are trained in the specific thermal and adhesive requirements of Samsung devices.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Screen Quality, Turnaround & Bench Standards in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/screen-repair" class="text-blue-600 font-bold hover:underline">screen replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Compare Part Tiers Transparently:</strong> Depending on your model and budget, we explain OEM-spec, Soft OLED, and budget display options clearly before work begins — see our <a href="/blog/genuine-oem-vs-aftermarket-phone-screens-newcastle" class="text-blue-600 font-bold hover:underline">screen grade guide</a>.</li>
+          <li><strong>True Tone &amp; Biometric Care:</strong> We preserve Face ID / optical fingerprint sensors and transfer display calibration data where supported.</li>
+          <li><strong>Frame Squaring &amp; Perimeter Reseal:</strong> Every cracked display swap includes clearing tiny glass splinters from the bezel lip and laying a fresh perimeter gasket.</li>
+          <li><strong>Zero Data Wipe:</strong> Hardware display and battery repairs keep all your photos, messages, and banking authenticators intact.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Pricing depends on your exact model and chosen part quality — message your model and a photo on WhatsApp for a fast quote, with <a href="/payment-options" class="text-blue-600 font-bold hover:underline">Afterpay &amp; Zip</a> available in store.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -1997,6 +2067,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Tech emergencies don't wait for business hours. That's why Mayfield Phone Repair offers <a href="/after-hours" class="text-blue-600 hover:underline">emergency support and after-hours SMS</a> to help you when you need it most in Newcastle.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2012,6 +2096,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">A dying battery is one of the most frustrating phone issues. In Mayfield, you can have your <a href="/service/battery-replacement" class="text-blue-600 hover:underline">battery swapped</a> in under 30 minutes, giving your phone a second life.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">How We Test & Replace Phone Batteries Safely in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/battery-replacement" class="text-blue-600 font-bold hover:underline">battery replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Inline Charge &amp; Load Testing:</strong> We check real charging current and power draw on the bench first to rule out a faulty cable or lint-packed port before fitting a new cell.</li>
+          <li><strong>OEM-Spec Cells With Thermal Protection:</strong> Every replacement lithium battery includes smart protection circuits and is tested for steady voltage before reassembly.</li>
+          <li><strong>Zero Data Loss:</strong> Swapping a worn or swollen battery is a pure hardware job — your photos, banking apps, and messages stay untouched without any factory reset.</li>
+          <li><strong>Safe Lithium Recycling:</strong> Degraded or swollen cells are safely removed and sent through accredited battery recycling rather than household waste.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Most iPhone, Samsung Galaxy, and Google Pixel battery swaps are completed in 30 to 45 minutes while you wait, backed by our written <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">90-day warranty</a>.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2029,6 +2127,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">How do you know which shop to trust with your expensive tech? In Mayfield and the wider Newcastle area, the choice can be overwhelming. We've compiled a 10-point checklist to help you find the <strong>best phone repair shop</strong> for your needs.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">The 10-Point Reliability Check</h2>
         <p class="text-lg text-slate-600 leading-relaxed">Key factors include parts quality, technician experience, transparent pricing, and a solid <a href="/service/hardware-repair" class="text-blue-600 hover:underline">hardware guarantee</a>. At Mayfield Phone Repair, we check all the boxes for the Newcastle community.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2044,6 +2156,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">If your iPhone isn't charging, it could be a dirty port or a hardware failure. Our <a href="/service/charging-port-repair" class="text-blue-600 hover:underline">charging port repair guide</a> for Mayfield residents helps you identify the issue fast — or compare symptoms in our <a href="/blog/charging-port-clean-vs-replacement-newcastle" class="text-blue-600 font-bold hover:underline">charging port clean vs replacement Newcastle guide</a>.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Microscopic Port Check-Up: Clean First, Replace Only If Needed</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/charging-port-repair" class="text-blue-600 font-bold hover:underline">charging port repair &amp; cleaning service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Magnified Inspection:</strong> Before quoting a replacement part, we inspect the USB-C or Lightning socket under magnification for compacted pocket lint, salt residue, or bent gold pins.</li>
+          <li><strong>Precision Debris Removal:</strong> Lifting out compacted lint without scratching pins often restores the crisp cable click while you wait — avoiding an unnecessary hardware swap.</li>
+          <li><strong>Live Counter Cable Test:</strong> After cleaning or replacing the dock connector, we test fast-charging current draw in front of you with a known-good cable.</li>
+          <li><strong>Board-Level Diagnostics:</strong> If the phone still refuses to charge after a port test, our technicians can inspect the charging IC on our micro-soldering bench.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">See our full <a href="/blog/charging-port-clean-vs-replacement-newcastle" class="text-blue-600 font-bold hover:underline">charging port clean vs replacement guide</a> for safe checks to try at home before driving over.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2059,6 +2185,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">When we say <strong>same-day mobile repair</strong>, we mean it. In Mayfield, our protocol is designed to address common Newcastle phone issues like cracked screens and battery failures within a few hours. We keep a massive inventory of parts on-site at 276 Maitland Rd to ensure your <a href="/service/hardware-repair" class="text-blue-600 hover:underline">fast turnaround</a> is actually fast.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2074,6 +2214,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Not all screen replacements are created equal. In our Mayfield shop, we help Newcastle residents understand the difference between basic LCDs and <a href="/service/screen-repair" class="text-blue-600 hover:underline">Premium OLED displays</a>. Getting an <strong>affordable screen replacement</strong> doesn't have to mean a drop in quality if you choose the right part for your device.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Screen Quality, Turnaround & Bench Standards in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/screen-repair" class="text-blue-600 font-bold hover:underline">screen replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Compare Part Tiers Transparently:</strong> Depending on your model and budget, we explain OEM-spec, Soft OLED, and budget display options clearly before work begins — see our <a href="/blog/genuine-oem-vs-aftermarket-phone-screens-newcastle" class="text-blue-600 font-bold hover:underline">screen grade guide</a>.</li>
+          <li><strong>True Tone &amp; Biometric Care:</strong> We preserve Face ID / optical fingerprint sensors and transfer display calibration data where supported.</li>
+          <li><strong>Frame Squaring &amp; Perimeter Reseal:</strong> Every cracked display swap includes clearing tiny glass splinters from the bezel lip and laying a fresh perimeter gasket.</li>
+          <li><strong>Zero Data Wipe:</strong> Hardware display and battery repairs keep all your photos, messages, and banking authenticators intact.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Pricing depends on your exact model and chosen part quality — message your model and a photo on WhatsApp for a fast quote, with <a href="/payment-options" class="text-blue-600 font-bold hover:underline">Afterpay &amp; Zip</a> available in store.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2089,6 +2243,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Transparency is our core value. Newcastle residents deserve to know <strong>phone repair prices</strong> before they walk into a shop. Our Mayfield price list for 2026 is public, covering everything from <a href="/service/battery-replacement" class="text-blue-600 hover:underline">iPhone battery swaps</a> to complex data recovery.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2104,6 +2272,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Sometimes you can't wait for a booking. That's why Mayfield Phone Repair offers <strong>walk-in service</strong> for all Newcastle residents. Just head to Maitland Rd, and we'll start your <a href="/service/hardware-repair" class="text-blue-600 hover:underline">diagnostic on the spot</a> while you wait.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2119,6 +2301,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Broken back glass isn't just cosmetic; it can compromise your phone's water resistance. At Mayfield Phone Repair, we offer specialized <a href="/service/hardware-repair" class="text-blue-600 hover:underline">back glass replacement</a> for modern iPhones using precision laser technology.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">How Professional Back Glass Replacement Protects Your Phone</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/back-glass-repair" class="text-blue-600 font-bold hover:underline">back glass repair service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Protects Wireless Charging &amp; Cameras:</strong> Shattered rear glass lets dust and coastal humidity enter around the MagSafe coil and rear camera lenses.</li>
+          <li><strong>Clean Adhesive Removal &amp; Frame Check:</strong> We remove fractured shards carefully, inspect the aluminium or titanium frame lip for dents, and bond a fresh precision-fit rear glass.</li>
+          <li><strong>Data Stays Intact:</strong> Back glass repairs never require wiping your phone or resetting apps.</li>
+          <li><strong>90-Day Local Warranty:</strong> Every hardware repair completed on our Mayfield bench is backed by our written 90-day guarantee.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Pricing varies by model and frame condition — send your phone model and a quick photo on WhatsApp for an exact quote before heading in.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2136,6 +2332,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">Android ecosystems are diverse. If you're in Newcastle choosing between a Google Pixel and a Samsung Galaxy, the "repairability factor" is something to consider. In Mayfield, our technicians specialize in <strong>fast Android repair</strong> for both ecosystems, ensuring you're never without a device for long.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">The Repair Duel</h2>
         <p class="text-lg text-slate-600 leading-relaxed">While <a href="/service/samsung-repair" class="text-blue-600 hover:underline">Samsung Galaxy repairs</a> are often about screen assemblies, Google Pixel fixes focus on modular components. Both are handled expertly at Mayfield Phone Repair with same-day turnaround for common Newcastle hardware issues.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Screen Quality, Turnaround & Bench Standards in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/screen-repair" class="text-blue-600 font-bold hover:underline">screen replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Compare Part Tiers Transparently:</strong> Depending on your model and budget, we explain OEM-spec, Soft OLED, and budget display options clearly before work begins — see our <a href="/blog/genuine-oem-vs-aftermarket-phone-screens-newcastle" class="text-blue-600 font-bold hover:underline">screen grade guide</a>.</li>
+          <li><strong>True Tone &amp; Biometric Care:</strong> We preserve Face ID / optical fingerprint sensors and transfer display calibration data where supported.</li>
+          <li><strong>Frame Squaring &amp; Perimeter Reseal:</strong> Every cracked display swap includes clearing tiny glass splinters from the bezel lip and laying a fresh perimeter gasket.</li>
+          <li><strong>Zero Data Wipe:</strong> Hardware display and battery repairs keep all your photos, messages, and banking authenticators intact.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Pricing depends on your exact model and chosen part quality — message your model and a photo on WhatsApp for a fast quote, with <a href="/payment-options" class="text-blue-600 font-bold hover:underline">Afterpay &amp; Zip</a> available in store.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2153,6 +2363,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">Everyone loves a bargain, especially when it comes to essential tech. This week, <strong>Mayfield Phone Repair</strong> is offering exclusive deals to Newcastle residents. From discounted <a href="/service/screen-repair" class="text-blue-600 hover:underline">iPhone screen fixes</a> to bundled battery swaps, now is the time to save.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">Weekly Special: The "Fresh Phone" Bundle</h2>
         <p class="text-lg text-slate-600 leading-relaxed">Combine a screen repair and a <a href="/service/battery-replacement" class="text-blue-600 hover:underline">battery replacement</a> this week and save $50 off the total. It's the ultimate way to make your old phone feel brand new again without the high cost of a new device.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2170,6 +2394,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">Google Pixel devices are known for their incredible cameras, but their screens are just as fragile as any other flagship. In Mayfield, we offer dedicated <a href="/service/hardware-repair" class="text-blue-600 hover:underline">Google Pixel repair services</a> to keep your device running perfectly.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">Pixel Specialists in Newcastle</h2>
         <p class="text-lg text-slate-600 leading-relaxed">Unlike some shops that only focus on iPhones, we have the specialized tools required to open and service Pixel 7, 8, and 9 models safely. From screen replacements to battery swaps, we've got you covered.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Screen Quality, Turnaround & Bench Standards in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/screen-repair" class="text-blue-600 font-bold hover:underline">screen replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Compare Part Tiers Transparently:</strong> Depending on your model and budget, we explain OEM-spec, Soft OLED, and budget display options clearly before work begins — see our <a href="/blog/genuine-oem-vs-aftermarket-phone-screens-newcastle" class="text-blue-600 font-bold hover:underline">screen grade guide</a>.</li>
+          <li><strong>True Tone &amp; Biometric Care:</strong> We preserve Face ID / optical fingerprint sensors and transfer display calibration data where supported.</li>
+          <li><strong>Frame Squaring &amp; Perimeter Reseal:</strong> Every cracked display swap includes clearing tiny glass splinters from the bezel lip and laying a fresh perimeter gasket.</li>
+          <li><strong>Zero Data Wipe:</strong> Hardware display and battery repairs keep all your photos, messages, and banking authenticators intact.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Pricing depends on your exact model and chosen part quality — message your model and a photo on WhatsApp for a fast quote, with <a href="/payment-options" class="text-blue-600 font-bold hover:underline">Afterpay &amp; Zip</a> available in store.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2185,6 +2423,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">When you search for "phone screen repair near me" in Newcastle, you want results you can trust. Reputation matters when someone is opening your $1,500 smartphone. Mayfield Phone Repair is proud to be one of the <a href="/blog/best-phone-repair-shop-mayfield-newcastle" class="text-blue-600 hover:underline">highest-rated shops</a> in the suburb.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Screen Quality, Turnaround & Bench Standards in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/screen-repair" class="text-blue-600 font-bold hover:underline">screen replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Compare Part Tiers Transparently:</strong> Depending on your model and budget, we explain OEM-spec, Soft OLED, and budget display options clearly before work begins — see our <a href="/blog/genuine-oem-vs-aftermarket-phone-screens-newcastle" class="text-blue-600 font-bold hover:underline">screen grade guide</a>.</li>
+          <li><strong>True Tone &amp; Biometric Care:</strong> We preserve Face ID / optical fingerprint sensors and transfer display calibration data where supported.</li>
+          <li><strong>Frame Squaring &amp; Perimeter Reseal:</strong> Every cracked display swap includes clearing tiny glass splinters from the bezel lip and laying a fresh perimeter gasket.</li>
+          <li><strong>Zero Data Wipe:</strong> Hardware display and battery repairs keep all your photos, messages, and banking authenticators intact.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Pricing depends on your exact model and chosen part quality — message your model and a photo on WhatsApp for a fast quote, with <a href="/payment-options" class="text-blue-600 font-bold hover:underline">Afterpay &amp; Zip</a> available in store.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2200,6 +2452,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Is your cable falling out or only charging at a certain angle? You likely need a <a href="/service/charging-port-repair" class="text-blue-600 hover:underline">charging port clean or replacement</a>. In Mayfield, we can often clear debris and fix the port in minutes, saving you from a full replacement — see our <a href="/blog/charging-port-clean-vs-replacement-newcastle" class="text-blue-600 font-bold hover:underline">charging port clean vs replacement guide for Newcastle</a> for what to check first.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Microscopic Port Check-Up: Clean First, Replace Only If Needed</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/charging-port-repair" class="text-blue-600 font-bold hover:underline">charging port repair &amp; cleaning service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Magnified Inspection:</strong> Before quoting a replacement part, we inspect the USB-C or Lightning socket under magnification for compacted pocket lint, salt residue, or bent gold pins.</li>
+          <li><strong>Precision Debris Removal:</strong> Lifting out compacted lint without scratching pins often restores the crisp cable click while you wait — avoiding an unnecessary hardware swap.</li>
+          <li><strong>Live Counter Cable Test:</strong> After cleaning or replacing the dock connector, we test fast-charging current draw in front of you with a known-good cable.</li>
+          <li><strong>Board-Level Diagnostics:</strong> If the phone still refuses to charge after a port test, our technicians can inspect the charging IC on our micro-soldering bench.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">See our full <a href="/blog/charging-port-clean-vs-replacement-newcastle" class="text-blue-600 font-bold hover:underline">charging port clean vs replacement guide</a> for safe checks to try at home before driving over.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2215,6 +2481,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">The photos and messages on your phone are priceless. If your device is dead, broken, or <a href="/service/water-damage-repair" class="text-blue-600 hover:underline">water damaged</a>, don't panic. Our <strong>data recovery experts in Mayfield</strong> use specialized board-level repair techniques to retrieve your data.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">In-House Dead-Phone Data Recovery (No Data, No Fee)</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/data-recovery" class="text-blue-600 font-bold hover:underline">phone data recovery lab</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>100% Local Privacy:</strong> Your handset stays inside our secure Mayfield workshop — never posted away to an interstate courier depot.</li>
+          <li><strong>Temporary Test Displays &amp; Board Stabilisation:</strong> For shattered black screens or shorted motherboards, we connect shop test assemblies or repair shorted power rails so your files can be extracted cleanly.</li>
+          <li><strong>Verify Before You Pay:</strong> We confirm your recovered photos, videos, contacts, and documents with you at the counter under our No Data, No Fee policy.</li>
+          <li><strong>All Major Brands Covered:</strong> Supports Apple iPhone, Samsung Galaxy, Google Pixel, OPPO, and iPad devices.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Walk in to <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">276 Maitland Rd, Mayfield</a> for a free initial assessment before committing to any work.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2230,6 +2510,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Budget is always a concern when tech breaks. If you're looking for the <strong>cheapest phone repair in Newcastle</strong> without sacrificing quality, Mayfield is the place to be. We offer competitive rates, free quotes, and a "No Fix No Fee" policy: if we replace a part such as a screen and it does not fix the fault, you do not pay. Water damage is the one exception, with a $50 cleaning and assessment charge, because tracing liquid damage takes careful bench work.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2245,6 +2539,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Newcastle is full of repair options, but not all are equal. To help our community, we've compiled a guide to the <strong>most trusted experts in Mayfield</strong>. We value transparency and quality above all else, ensuring your <a href="/service/hardware-repair" class="text-blue-600 hover:underline">complex hardware fixes</a> are handled by professionals.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2262,6 +2570,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">When your phone breaks, every minute feels like an hour. In Newcastle, we've optimized our workflow to offer <strong>express service</strong> for most common issues. Whether it's a cracked screen or a dead battery, we aim to have you back online in under 60 minutes.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">The 60-Minute Protocol</h2>
         <p class="text-lg text-slate-600 leading-relaxed">Our process starts as soon as you walk into our Mayfield shop at 276 Maitland Rd. We verify parts, provide a quote, and get straight to work. No shipping your phone away for weeks.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2277,6 +2599,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Price transparency is rare in the repair industry. Before committing to a fix in Newcastle or Mayfield, it pays to understand what goes into the cost. From part quality to labor warranty, we break down what you should expect to pay for <a href="/service/screen-repair" class="text-blue-600 hover:underline">premium screen restoration</a>.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2292,6 +2628,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Finding a trustworthy technician is the most important part of any repair. Our 2026 guide highlights the key things to look for: verified reviews, hardware warranties, and a transparent "No Fix No Fee" policy. At Mayfield, that means free quotes, and if we replace a part such as a screen and it does not fix the fault, you do not pay. Water damage is the one exception, with a $50 cleaning and assessment charge. Visit us in Mayfield to see why we leading the way.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2307,6 +2657,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Samsung screens are sophisticated pieces of technology. In Mayfield, we provide <a href="/service/samsung-repair" class="text-blue-600 hover:underline">Samsung Galaxy screen repairs</a> using high-quality AMOLED parts. Most repairs are completed same-day, costs starting from $149 depending on the model.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Screen Quality, Turnaround & Bench Standards in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/screen-repair" class="text-blue-600 font-bold hover:underline">screen replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Compare Part Tiers Transparently:</strong> Depending on your model and budget, we explain OEM-spec, Soft OLED, and budget display options clearly before work begins — see our <a href="/blog/genuine-oem-vs-aftermarket-phone-screens-newcastle" class="text-blue-600 font-bold hover:underline">screen grade guide</a>.</li>
+          <li><strong>True Tone &amp; Biometric Care:</strong> We preserve Face ID / optical fingerprint sensors and transfer display calibration data where supported.</li>
+          <li><strong>Frame Squaring &amp; Perimeter Reseal:</strong> Every cracked display swap includes clearing tiny glass splinters from the bezel lip and laying a fresh perimeter gasket.</li>
+          <li><strong>Zero Data Wipe:</strong> Hardware display and battery repairs keep all your photos, messages, and banking authenticators intact.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Pricing depends on your exact model and chosen part quality — message your model and a photo on WhatsApp for a fast quote, with <a href="/payment-options" class="text-blue-600 font-bold hover:underline">Afterpay &amp; Zip</a> available in store.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2322,6 +2686,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Technology doesn't break on a schedule. If you need urgent help after 5 PM, our <a href="/after-hours" class="text-blue-600 hover:underline">after-hours SMS service</a> is here to assist Newcastle residents. We are also open Saturdays and Sundays to accommodate busy schedules.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2337,6 +2715,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Many people think a slow iPhone means it's time for a new one. Often, all you need is a fresh battery. In Mayfield, an <a href="/service/battery-replacement" class="text-blue-600 hover:underline">iPhone battery swap</a> is one of the most cost-effective ways to restore your phone's speed and longevity.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">How We Test & Replace Phone Batteries Safely in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/battery-replacement" class="text-blue-600 font-bold hover:underline">battery replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Inline Charge &amp; Load Testing:</strong> We check real charging current and power draw on the bench first to rule out a faulty cable or lint-packed port before fitting a new cell.</li>
+          <li><strong>OEM-Spec Cells With Thermal Protection:</strong> Every replacement lithium battery includes smart protection circuits and is tested for steady voltage before reassembly.</li>
+          <li><strong>Zero Data Loss:</strong> Swapping a worn or swollen battery is a pure hardware job — your photos, banking apps, and messages stay untouched without any factory reset.</li>
+          <li><strong>Safe Lithium Recycling:</strong> Degraded or swollen cells are safely removed and sent through accredited battery recycling rather than household waste.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Most iPhone, Samsung Galaxy, and Google Pixel battery swaps are completed in 30 to 45 minutes while you wait, backed by our written <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">90-day warranty</a>.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2354,6 +2746,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">Water damage is a race against time. Whether it's a spill or a full submersion, the minerals in water begin to corrode the delicate circuitry of your phone immediately. At Mayfield Phone Repair, we provide <strong>emergency water damage rescue</strong> for Newcastle residents, utilizing industrial-grade ultrasonic cleaners to remove corrosion before it's too late.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">The 3 Rules of Water Damage</h2>
         <p class="text-lg text-slate-600 leading-relaxed">If your phone gets wet: 1. Turn it OFF immediately. 2. Do NOT use a hair dryer or rice. 3. Bring it to our <a href="/service/water-damage-repair" class="text-blue-600 hover:underline">Mayfield shop</a> as soon as possible. The faster we get it, the higher the survival rate.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Urgent Newcastle Water Damage Bench Protocol</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/water-damage" class="text-blue-600 font-bold hover:underline">water damage ultrasonic recovery lab</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Cut Power Immediately:</strong> Turn the phone off and do not plug it into a charger — external power accelerates electrolytic copper corrosion across wet motherboard pads.</li>
+          <li><strong>Skip Uncooked Rice:</strong> Rice does not remove dissolved ocean salt or chlorine inside a sealed phone and introduces starch dust into ports and speakers.</li>
+          <li><strong>Ultrasonic Chemical Bath &amp; Dehydration:</strong> We strip EMI shields, run the bare board through our industrial ultrasonic bath, and dry it under controlled heat.</li>
+          <li><strong>Micro-Soldering &amp; Data Rescue:</strong> Even when a liquid-damaged phone cannot be economically restored for daily use, we can often stabilise core rails to rescue your photos.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need documentation for home, contents, or travel insurance? We also provide <a href="/insurance-claim-repairs" class="text-blue-600 font-bold hover:underline">1-hour insurance inspection reports</a> in store.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2371,6 +2777,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">Choosing between the Apple Store and a local Newcastle repair shop like Mayfield Phone Repair often comes down to three factors: <strong>Price, Speed, and Convenience</strong>.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">The Pros and Cons</h2>
         <p class="text-lg text-slate-600 leading-relaxed">While Apple offers guaranteed original parts, the wait times for appointments in Sydney or even charlestown can be days. At Mayfield, we offer <a href="/service/screen-repair" class="text-blue-600 hover:underline">same-day iPhone fixes</a> and transparent pricing that is often 40-50% cheaper than out-of-warranty Apple rates.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Screen Quality, Turnaround & Bench Standards in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/screen-repair" class="text-blue-600 font-bold hover:underline">screen replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Compare Part Tiers Transparently:</strong> Depending on your model and budget, we explain OEM-spec, Soft OLED, and budget display options clearly before work begins — see our <a href="/blog/genuine-oem-vs-aftermarket-phone-screens-newcastle" class="text-blue-600 font-bold hover:underline">screen grade guide</a>.</li>
+          <li><strong>True Tone &amp; Biometric Care:</strong> We preserve Face ID / optical fingerprint sensors and transfer display calibration data where supported.</li>
+          <li><strong>Frame Squaring &amp; Perimeter Reseal:</strong> Every cracked display swap includes clearing tiny glass splinters from the bezel lip and laying a fresh perimeter gasket.</li>
+          <li><strong>Zero Data Wipe:</strong> Hardware display and battery repairs keep all your photos, messages, and banking authenticators intact.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Pricing depends on your exact model and chosen part quality — message your model and a photo on WhatsApp for a fast quote, with <a href="/payment-options" class="text-blue-600 font-bold hover:underline">Afterpay &amp; Zip</a> available in store.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2392,6 +2812,20 @@ export const blogPosts: BlogPost[] = [
             <a href="/service/screen-repair" class="bg-blue-600 text-white px-10 py-5 rounded-2xl font-black uppercase tracking-widest text-[10px] font-display text-center shadow-lg shadow-blue-600/30">See screen repair</a>
             <a href="/quote" class="bg-white text-slate-900 px-10 py-5 rounded-2xl font-black uppercase tracking-widest text-[10px] font-display text-center">Get a free quote</a>
           </div>
+        </div>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Screen Quality, Turnaround & Bench Standards in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/screen-repair" class="text-blue-600 font-bold hover:underline">screen replacement service</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Compare Part Tiers Transparently:</strong> Depending on your model and budget, we explain OEM-spec, Soft OLED, and budget display options clearly before work begins — see our <a href="/blog/genuine-oem-vs-aftermarket-phone-screens-newcastle" class="text-blue-600 font-bold hover:underline">screen grade guide</a>.</li>
+          <li><strong>True Tone &amp; Biometric Care:</strong> We preserve Face ID / optical fingerprint sensors and transfer display calibration data where supported.</li>
+          <li><strong>Frame Squaring &amp; Perimeter Reseal:</strong> Every cracked display swap includes clearing tiny glass splinters from the bezel lip and laying a fresh perimeter gasket.</li>
+          <li><strong>Zero Data Wipe:</strong> Hardware display and battery repairs keep all your photos, messages, and banking authenticators intact.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Pricing depends on your exact model and chosen part quality — message your model and a photo on WhatsApp for a fast quote, with <a href="/payment-options" class="text-blue-600 font-bold hover:underline">Afterpay &amp; Zip</a> available in store.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
         </div>
       </section>
     `
@@ -2587,6 +3021,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">In 2026, social proof is everything. If you're looking for <strong>Newcastle phone repair reviews</strong>, you'll see a consistent theme: Mayfield Phone Repair is the trusted choice for quality hardware restoration.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">Our 5-Star Commitment</h2>
         <p class="text-lg text-slate-600 leading-relaxed">We maintain a 5.0 rating because we don't cut corners. From <a href="/service/screen-repair" class="text-blue-600 hover:underline">premium iPhone screen repairs</a> to expert data recovery, our customers value our honesty and technical depth.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2604,6 +3052,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">While our name says "Phone," we've been the premier destination for <strong>laptop and MacBook repair in Mayfield</strong> for years. Whether you have a MacBook with a cracked screen or a PC laptop that's running slow, our Newcastle team can help.</p>
         <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">Speed Up Your Workflow</h2>
         <p class="text-lg text-slate-600 leading-relaxed">An <a href="/service/laptop-macbook-repair" class="text-blue-600 hover:underline">SSD upgrade</a> can make a 5-year-old laptop feel faster than a brand new one. We specialize in hardware migrations, keyboard replacements, and logic board repairs for all Newcastle residents.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">Component-Level Laptop & MacBook Servicing in Mayfield</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/macbook-repair" class="text-blue-600 font-bold hover:underline">MacBook &amp; laptop repair bench</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Board-Level Micro-Soldering:</strong> Instead of automatically quoting a costly whole-board swap after a spill or power fault, we diagnose and replace individual failed power ICs and capacitors.</li>
+          <li><strong>Displays, Batteries &amp; Thermal Cleaning:</strong> We fit Retina and Windows LCD screens, replace swollen batteries, and clean clogged cooling fans with fresh thermal compound.</li>
+          <li><strong>Files Preserved:</strong> Your documents, study work, and accounting software stay untouched whenever the storage drive is healthy.</li>
+          <li><strong>Apple Silicon &amp; Windows Support:</strong> Servicing MacBook Air/Pro (M1–M4 and Intel), Dell, HP, Lenovo, and Asus laptops.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Bring your laptop or send the model number from the bottom case on WhatsApp for a fast diagnostic quote.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -2619,6 +3081,20 @@ export const blogPosts: BlogPost[] = [
     content: `
       <section class="space-y-8">
         <p class="text-xl leading-relaxed text-slate-600">Welcome to the ultimate guide for 2026. Whether you have a cracked Apple screen or an Android charging issue, this guide covers everything Newcastle residents need to know about <a href="/#contact" class="text-blue-600 hover:underline">booking a repair</a> and getting back online fast.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -3778,37 +4254,6 @@ export const blogPosts: BlogPost[] = [
     `
   },
   {
-    id: "49",
-    title: "VPS Deployment Sync Verification Test 2026",
-    slug: "vps-deployment-sync-test-2026",
-    date: "2026-08-02",
-    author: "Mayfield Phone Repair Team",
-    excerpt: "Official live server deployment verification post to confirm automated GitHub sync and VPS build updates for Mayfield Phone Repair.",
-    imageUrl: "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&q=80&w=1200",
-    tags: ["News & Updates", "VPS Verification", "Mayfield"],
-    content: `
-      <section class="space-y-6">
-        <div class="bg-emerald-50 border border-emerald-200 p-6 rounded-3xl">
-          <h2 class="text-2xl font-bold text-emerald-900 mb-2">✅ VPS Deployment Verification Active</h2>
-          <p class="text-emerald-800 text-sm">
-            This verification post was created on <strong>August 2, 2026</strong> to confirm that code updates from GitHub are properly compiled, pre-rendered, and deployed to the live VPS server at <strong>mayfieldphonerepair.com.au</strong>.
-          </p>
-        </div>
-
-        <h2 class="text-3xl font-bold font-display text-slate-900 tracking-tight">Deployment Check Details</h2>
-        <p class="text-slate-600 leading-relaxed">
-          If you are seeing this page live at <code class="bg-slate-100 text-blue-600 px-2 py-1 rounded">/blog/vps-deployment-sync-test-2026</code>, your VPS server build pipeline and static pre-rendering are working as expected.
-        </p>
-
-        <div class="mt-8 bg-blue-600 text-white p-8 rounded-3xl text-center">
-          <h3 class="text-2xl font-bold mb-2 font-display text-white">Need Phone Repairs in Mayfield?</h3>
-          <p class="mb-6 font-medium text-blue-100 text-sm">Walk-in service at 276 Maitland Rd, Mayfield NSW 2304.</p>
-          <a href="tel:0240491735" class="inline-block bg-slate-900 text-white px-8 py-4 rounded-xl font-bold text-xs font-display uppercase tracking-wider">Call 02 4049 1735</a>
-        </div>
-      </section>
-    `
-  },
-  {
     id: "50",
     title: "Phone Won't Turn On? 7 Fixes Before You Visit a Repair Shop",
     slug: "phone-wont-turn-on-fixes-guide-2026",
@@ -3863,6 +4308,20 @@ export const blogPosts: BlogPost[] = [
         <p class="text-xl leading-relaxed text-slate-600">When your phone breaks, should you mail it to a national repair hub or walk into a local Mayfield workshop? Here is an objective comparison of speed, privacy, and cost.</p>
         <h2 class="text-2xl font-bold text-slate-900 font-display">Turnaround Time: 30 Mins vs 10 Days</h2>
         <p class="text-slate-600">Mail-in services require 2-3 days transit each way plus queue time. Local repair at Mayfield Phone Repair takes 30 to 60 minutes while you wait.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Expect When Visiting Mayfield Phone Repair</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair workshop</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Free Bench Check-Up First:</strong> We inspect your device in front of you before quoting — whether it is a loose charging port, cracked screen, worn battery, or water damage.</li>
+          <li><strong>Direct Technician Advice:</strong> Speak directly with the local technician working on your phone instead of a remote call centre.</li>
+          <li><strong>Data Preserved &amp; Written 90-Day Warranty:</strong> Hardware repairs do not erase your data and include our 90-day warranty on parts and workmanship (see our <a href="/phone-repair-warranty-australia-guide" class="text-blue-600 font-bold hover:underline">warranty &amp; ACL guide</a>).</li>
+          <li><strong>Easy Parking &amp; 7-Day Hours:</strong> Walk in to 276 Maitland Rd, Mayfield (street parking out front, rear access off Havelock St) Mon–Fri 9am–5pm, Sat 10am–4pm, and Sun 10am–2pm.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Need help outside normal opening hours? <a href="/after-hours" class="text-blue-600 font-bold hover:underline">After-hours repairs</a> are available strictly by confirmed appointment — leave a message via chat or WhatsApp and we will call back to confirm.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -3886,6 +4345,20 @@ export const blogPosts: BlogPost[] = [
           <li><strong>Verify IMEI Status:</strong> Ensure the device isn't reported lost/stolen or network locked.</li>
         </ul>
         <p class="text-slate-600">Explore our certified second-hand iPhones with 90-day warranties on our <a href="/second-hand-phones" class="text-blue-600 font-bold underline">Refurbished Phones Page</a>.</p>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">What to Check Before Buying a Second-Hand Phone in Newcastle</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/second-hand-phones" class="text-blue-600 font-bold hover:underline">certified second-hand phones in Mayfield</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>Verified Australian IMEI &amp; Network Unlock:</strong> Always confirm the handset is clean, factory unlocked, and free of carrier or finance locks.</li>
+          <li><strong>Battery Health &amp; Charging Test:</strong> Check real battery condition and confirm both wired and wireless charging draw steady current.</li>
+          <li><strong>True Display &amp; Biometric Check:</strong> Test Face ID or fingerprint unlock, front/rear cameras, microphones, speakers, and full edge-to-edge touch response.</li>
+          <li><strong>Local Shop Warranty:</strong> Buying from an established local workshop gives you face-to-face support instead of chasing a private marketplace seller.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">You can also sell us a new or working phone (newer models) toward a tested device: <a href="/trade-in" class="text-blue-600 font-bold hover:underline">ask Mayfield Phone Repair for an offer</a>.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
+        </div>
       </section>
     `
   },
@@ -4371,6 +4844,20 @@ export const blogPosts: BlogPost[] = [
           <h3 class="text-3xl font-bold mb-4 font-display">Back to Gaming Same-Day</h3>
           <p class="mb-8 text-slate-400">Bring your Nintendo Switch to 276 Maitland Rd, Mayfield.</p>
           <a href="tel:0240491735" class="inline-block bg-indigo-600 text-white px-10 py-5 rounded-2xl font-black uppercase tracking-widest text-[10px] font-display">Call 02 4049 1735</a>
+        </div>
+      
+        <h2 class="text-2xl font-bold font-display text-slate-900 tracking-tight">In-House Console Micro-Soldering & Controller Repairs</h2>
+        <p class="text-slate-600 leading-relaxed">At our <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">Mayfield Phone Repair</a> workshop (276 Maitland Rd, Mayfield NSW 2304), every device is checked on the bench before you commit to a repair. Here is what local Newcastle customers can expect from our <a href="/service/gaming-console-repair" class="text-blue-600 font-bold hover:underline">gaming console repair bench</a>:</p>
+        <ul class="list-disc pl-6 space-y-2 text-slate-600">
+          <li><strong>USB-C &amp; HDMI Micro-Soldering:</strong> We replace damaged Nintendo Switch USB-C ports and PS5/Xbox HDMI sockets under 40x stereo magnification.</li>
+          <li><strong>Saved Games Preserved:</strong> Hardware port, screen, and fan repairs do not wipe your internal storage or saved game profiles.</li>
+          <li><strong>Joy-Con Drift &amp; Cooling Service:</strong> Upgrade drifting analog sticks to durable hall-effect sensors and resolve loud overheating fans.</li>
+          <li><strong>Free Initial Inspection:</strong> Drop your console into our Mayfield workshop 7 days a week for an honest diagnosis before quoting.</li>
+        </ul>
+        <p class="text-slate-600 leading-relaxed">Backed by our local 90-day parts and labour warranty at <a href="/phone-repair/mayfield" class="text-blue-600 font-bold hover:underline">276 Maitland Rd, Mayfield</a>.</p>
+        <div class="p-6 bg-slate-900 text-white rounded-3xl space-y-3">
+          <h3 class="text-xl font-bold font-display text-white">Fast Quote &amp; Walk-In Hours (Open 7 Days)</h3>
+          <p class="text-slate-300 text-sm leading-relaxed">Visit <strong>276 Maitland Rd, Mayfield NSW 2304</strong> (Mon&ndash;Fri 9am&ndash;5pm, Sat 10am&ndash;4pm, Sun 10am&ndash;2pm). For a fast quote before driving over, send your phone model and a photo on <a href="https://wa.me/61431618100" target="_blank" rel="noopener noreferrer" class="text-emerald-400 font-bold underline">WhatsApp 0431 618 100</a> or call <a href="tel:0240491735" class="text-blue-300 font-bold underline">(02) 4049 1735</a>.</p>
         </div>
       </section>
     `

@@ -491,6 +491,7 @@ async function startServer() {
     '/free-quote': '/quote',
     '/promo': '/quote',
     '/blog.html': '/blog',
+    '/blog/vps-deployment-sync-test-2026': '/blog',
     '/products': '/accessories',
     '/tag/cost-of-screen-repairs': '/blog',
     '/contact': '/quote',

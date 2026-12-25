@@ -121,9 +121,11 @@ export default function ServicePage() {
             {introParagraphs && introParagraphs.length > 0 && (
               <div className="space-y-5">
                 {introParagraphs.map((paragraph, pIdx) => (
-                  <p key={pIdx} className="text-slate-700 leading-relaxed text-lg md:text-xl font-medium">
-                    {paragraph}
-                  </p>
+                  <p
+                    key={pIdx}
+                    className="text-slate-700 leading-relaxed text-lg md:text-xl font-medium [&_a]:text-blue-600 [&_a]:font-bold [&_a]:underline"
+                    dangerouslySetInnerHTML={{ __html: paragraph }}
+                  />
                 ))}
               </div>
             )}
@@ -289,13 +291,24 @@ export default function ServicePage() {
                <MapPin className="w-8 h-8 text-blue-400 group-hover:text-white" />
              </div>
              <h3 className="font-bold text-2xl mb-4 font-display">Mayfield Phone Repair</h3>
-             <p className="text-slate-400 mb-8 text-lg font-medium leading-relaxed">
-               Get a free diagnostic test today. No appointment necessary—just walk in for a fast fix.
+             <p className="text-slate-400 mb-6 text-lg font-medium leading-relaxed">
+               Free diagnostic check-up. Walk-ins welcome 7 days a week, including Sunday 10am–2pm.
              </p>
              <p className="font-bold text-xl text-white font-display">276 Maitland Rd<br/>Mayfield, NSW, 2304</p>
+             <p className="text-xs font-semibold text-slate-400 mt-3">Mon–Fri 9–5 &middot; Sat 10–4 &middot; Sun 10–2</p>
              
-             <div className="mt-12 pt-10 border-t border-white/10 space-y-4">
-                <a href="tel:0240491735" className="flex items-center gap-5 group">
+             <div className="mt-8 pt-8 border-t border-white/10 space-y-4">
+                <a
+                  href="https://wa.me/61431618100"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center justify-center gap-3 w-full bg-emerald-600 hover:bg-emerald-500 text-white py-4 px-5 rounded-2xl font-black uppercase tracking-[0.15em] text-xs transition-all shadow-lg font-display"
+                >
+                  <MessageCircle className="w-4 h-4" />
+                  WhatsApp 0431 618 100
+                </a>
+                <p className="text-[11px] text-slate-400 text-center">Send model + photo for a fast quote</p>
+                <a href="tel:0240491735" className="flex items-center gap-5 group pt-2">
                   <div className="w-14 h-14 rounded-2xl bg-white/5 flex items-center justify-center border border-white/10 group-hover:bg-blue-600 group-hover:border-blue-600 transition-all duration-500">
                     <Phone className="w-6 h-6 text-blue-400 group-hover:text-white" />
                   </div>
@@ -308,6 +321,23 @@ export default function ServicePage() {
                   Text / SMS: 0485 002 786
                 </a>
              </div>
+          </div>
+
+          <div className="bg-white rounded-[2.5rem] border border-slate-200 p-8 shadow-sm space-y-4">
+            <h3 className="text-sm font-black text-slate-900 uppercase tracking-[0.15em] font-display">
+              Insurance &amp; Flexible Pay
+            </h3>
+            <p className="text-sm text-slate-600 leading-relaxed">
+              Need an insurer inspection report (NRMA, Allianz, AAMI) within 1 hour, or want to split your repair into 4 interest-free payments?
+            </p>
+            <div className="flex flex-wrap gap-2 pt-1">
+              <Link to="/insurance-claim-repairs" className="text-xs font-bold text-blue-700 bg-blue-50 hover:bg-blue-100 px-3.5 py-2 rounded-xl transition-colors">
+                Insurance Reports &rarr;
+              </Link>
+              <Link to="/payment-options" className="text-xs font-bold text-emerald-700 bg-emerald-50 hover:bg-emerald-100 px-3.5 py-2 rounded-xl transition-colors">
+                Afterpay &amp; Zip &rarr;
+              </Link>
+            </div>
           </div>
         </div>
       </div>
