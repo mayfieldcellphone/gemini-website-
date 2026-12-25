@@ -27,7 +27,7 @@ export default function ModelRepairPage() {
     'serviceType': 'Phone Screen and Battery Repair',
     'name': modelInfo.title,
     'description': modelInfo.metaDescription,
-    'provider': { '@id': 'https://mayfieldphonerepair.com.au/#business' },
+    'provider': { '@id': 'https://mayfieldphonerepair.com.au/#organization' },
     'brand': {
       '@type': 'Brand',
       'name': modelInfo.brand.toUpperCase()

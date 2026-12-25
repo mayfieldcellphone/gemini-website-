@@ -109,7 +109,7 @@ export default function Home() {
             "@context": "https://schema.org",
             "@graph": [
               {
-                "@type": ["LocalBusiness", "MobilePhoneRepairShop"],
+                "@type": ["LocalBusiness", "ElectronicsStore"],
                 "name": "Mayfield Phone Repair",
                 "image": "https://mayfieldphonerepair.com.au/logo.png",
                 "@id": "https://mayfieldphonerepair.com.au/#organization",

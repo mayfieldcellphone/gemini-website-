@@ -488,6 +488,8 @@ async function startServer() {
   // Legacy SEO Redirects (301 Permanent)
   const legacyRedirects: Record<string, string> = {
     '/book-repair': '/quote',
+    '/free-quote': '/quote',
+    '/promo': '/quote',
     '/blog.html': '/blog',
     '/products': '/accessories',
     '/tag/cost-of-screen-repairs': '/blog',

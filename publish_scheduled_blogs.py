@@ -92,7 +92,7 @@ def update_blog_index_file(index_path: Path, post, pub_date):
 
 def update_blog_index(post, pub_date):
     ok_root = update_blog_index_file(BLOG_INDEX, post, pub_date)
-    update_blog_index_file(PUBLIC_BLOG_INDEX, post, pub_date)
+    # Do not write public/blog.html so Vite never ships a duplicate /blog.html in dist/
     return ok_root
 
 
@@ -405,12 +405,10 @@ def main():
             published_now.append(post)
             continue
 
-        # 1. Copy to blog/ and public/blog/
+        # 1. Archive static HTML copy in blog/ only (do not copy to public/blog/ so dist/ has no .html canonical duplicates)
         BLOG_DIR.mkdir(parents=True, exist_ok=True)
-        PUBLIC_BLOG_DIR.mkdir(parents=True, exist_ok=True)
         shutil.copy2(src_file, dest_file)
-        shutil.copy2(src_file, public_dest_file)
-        print(f"  Copied {src_file.name} -> blog/{dest_file.name} and public/blog/{public_dest_file.name}")
+        print(f"  Archived {src_file.name} -> blog/{dest_file.name}")
 
         # 2. Update blog.html and public/blog.html
         effective_date = today if (args.force or args.all) else p_date

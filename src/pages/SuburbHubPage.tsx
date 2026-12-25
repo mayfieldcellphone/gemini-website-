@@ -50,7 +50,7 @@ export default function SuburbHubPage() {
     'serviceType': 'Mobile Phone Repair',
     'name': `Phone Repair — ${hub.name} Service Area`,
     'provider': {
-      '@id': 'https://mayfieldphonerepair.com.au/#business'
+      '@id': 'https://mayfieldphonerepair.com.au/#organization'
     },
     'areaServed': {
       '@type': 'Place',

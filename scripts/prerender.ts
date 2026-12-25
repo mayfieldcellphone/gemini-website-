@@ -37,13 +37,6 @@ const localBusinessEntity = {
     "longitude": 151.7345
   },
   "hasMap": "https://maps.google.com/?q=276+Maitland+Rd+Mayfield+NSW+2304",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "4.8",
-    "reviewCount": "477",
-    "bestRating": "5",
-    "worstRating": "1"
-  },
   "sameAs": [
     "https://www.facebook.com/mayfieldcellphonerepairs",
     "https://www.instagram.com/mayfieldcellphonerepairs/",
@@ -2148,13 +2141,6 @@ async function runPrerender() {
               "@type": "AdministrativeArea",
               "name": `${suburb.name} NSW ${suburb.postcode || '2304'}`,
               "containedIn": "Newcastle, NSW, Australia"
-            },
-            "aggregateRating": {
-              "@type": "AggregateRating",
-              "ratingValue": "4.8",
-              "reviewCount": "477",
-              "bestRating": "5",
-              "worstRating": "1"
             }
           },
           {
@@ -2305,7 +2291,7 @@ async function runPrerender() {
       "@context": "https://schema.org",
       "@graph": [
         {
-          "@type": ["LocalBusiness", "MobilePhoneRepairStore"],
+          "@type": ["LocalBusiness", "ElectronicsStore"],
           "@id": `${BASE_URL}/#organization`,
           "name": "Mayfield Phone Repair",
           "url": BASE_URL,
@@ -2319,11 +2305,6 @@ async function runPrerender() {
             "addressRegion": "NSW",
             "postalCode": "2304",
             "addressCountry": "AU"
-          },
-          "aggregateRating": {
-            "@type": "AggregateRating",
-            "ratingValue": "4.8",
-            "reviewCount": "477"
           }
         },
         {
