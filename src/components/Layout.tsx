@@ -104,7 +104,7 @@ export default function Layout({ children }: { children?: React.ReactNode }) {
           <script type="application/ld+json">
             {JSON.stringify({
               "@context": "https://schema.org",
-              "@type": ["LocalBusiness", "MobilePhoneRepairShop"],
+              "@type": ["LocalBusiness", "ElectronicsStore"],
               "name": "Mayfield Phone Repair",
               "image": "https://mayfieldphonerepair.com.au/logo.png",
               "@id": "https://mayfieldphonerepair.com.au/#organization",

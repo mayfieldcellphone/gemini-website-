@@ -46,75 +46,22 @@ export default function SuburbPage() {
   const currentYear = new Date().getFullYear();
   const canonicalUrl = `https://mayfieldphonerepair.com.au/${serviceKey}/${suburbId}`;
 
-  // Multi-entity JSON-LD Schema
+  // Multi-entity JSON-LD Schema (references sitewide #organization from Layout to avoid duplicate LocalBusiness/AggregateRating)
   const schemaMarkup = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": ["LocalBusiness", "MobilePhoneRepairStore"],
-        "@id": `${canonicalUrl}#store`,
-        "name": `Mayfield Phone Repair - ${formattedServiceName} for ${currentSuburb.name}`,
-        "url": canonicalUrl,
-        "telephone": "+61 2 4049 1735",
-        "priceRange": "$$",
-        "image": "https://mayfieldphonerepair.com.au/logo.png",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "276 Maitland Rd",
-          "addressLocality": "Mayfield",
-          "addressRegion": "NSW",
-          "postalCode": "2304",
-          "addressCountry": "AU"
-        },
-        "geo": {
-          "@type": "GeoCoordinates",
-          "latitude": -32.898,
-          "longitude": 151.738
-        },
-        "areaServed": {
-          "@type": "AdministrativeArea",
-          "name": `${currentSuburb.name} NSW ${currentSuburb.postcode}`,
-          "containedIn": "Newcastle, NSW, Australia"
-        },
-        "aggregateRating": {
-          "@type": "AggregateRating",
-          "ratingValue": "4.8",
-          "reviewCount": "477",
-          "bestRating": "5",
-          "worstRating": "1"
-        },
-        "openingHoursSpecification": [
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-            "opens": "09:00",
-            "closes": "17:00"
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "Saturday",
-            "opens": "10:00",
-            "closes": "16:00"
-          },
-          {
-            "@type": "OpeningHoursSpecification",
-            "dayOfWeek": "Sunday",
-            "opens": "10:00",
-            "closes": "14:00"
-          }
-        ]
-      },
       {
         "@type": "Service",
         "@id": `${canonicalUrl}#service`,
         "name": `${formattedServiceName} Service in ${currentSuburb.name}`,
         "serviceType": formattedServiceName,
         "provider": {
-          "@id": `${canonicalUrl}#store`
+          "@id": "https://mayfieldphonerepair.com.au/#organization"
         },
         "areaServed": {
-          "@type": "Place",
-          "name": currentSuburb.name
+          "@type": "AdministrativeArea",
+          "name": `${currentSuburb.name} NSW ${currentSuburb.postcode}`,
+          "containedIn": "Newcastle, NSW, Australia"
         },
         "description": `Fast, same-day ${formattedServiceName.toLowerCase()} for customers from ${currentSuburb.name} NSW. 30-minute turnarounds, 90-day warranty, and OEM-grade parts.`
       },

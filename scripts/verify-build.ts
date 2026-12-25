@@ -66,15 +66,22 @@ for (const f of files) {
     if (!canon[0].includes('data-rh="true"')) tag('canonical missing data-rh="true" (causes duplicate canonical on React hydration)');
   }
 
+  let aggregateRatingCount = 0;
   for (const m of html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)) {
     try {
       const obj = JSON.parse(m[1]);
-      if (/"(provider|publisher)":\s*\{\s*"@context"/.test(JSON.stringify(obj))) {
+      const raw = JSON.stringify(obj);
+      if (/"(provider|publisher)":\s*\{\s*"@context"/.test(raw)) {
         tag('invalid nested @context inside JSON-LD provider/publisher');
       }
+      const ratings = raw.match(/"@type"\s*:\s*"AggregateRating"/g) || [];
+      aggregateRatingCount += ratings.length;
     } catch {
       tag('invalid JSON-LD syntax');
     }
+  }
+  if (aggregateRatingCount > 0) {
+    tag(`contains ${aggregateRatingCount} AggregateRating block(s) on LocalBusiness (triggers GSC Review Snippets errors)`);
   }
 }
 
@@ -108,6 +115,18 @@ for (const f of files) {
       const smRoute = (m[1] || '/').replace(/(.)\/$/, '$1');
       if (smRoute.endsWith('.html')) errors.push(`sitemap contains non-canonical .html URL: ${smRoute}`);
       else if (!have.has(smRoute)) errors.push(`sitemap URL has no prerendered page in dist/: ${smRoute}`);
+    }
+  }
+  // Duplicate static .html guard: ensure no public/blog.html or public/blog/*.html copies exist in dist/
+  if (fs.existsSync(path.join(DIST, 'blog.html'))) {
+    errors.push('dist/blog.html duplicate exists (triggers GSC "Alternate page with proper canonical tag")');
+  }
+  const distBlogDir = path.join(DIST, 'blog');
+  if (fs.existsSync(distBlogDir)) {
+    for (const entry of fs.readdirSync(distBlogDir)) {
+      if (entry !== 'index.html' && entry.endsWith('.html')) {
+        errors.push(`dist/blog/${entry} duplicate exists (triggers GSC "Alternate page with proper canonical tag")`);
+      }
     }
   }
 }
