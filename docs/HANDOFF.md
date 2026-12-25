@@ -30,27 +30,34 @@ Add a fact only when Khalil confirms it, with the date.
 | "No Data, No Fee" (no charge if the data can't be saved) | yes (25 Dec 2026) |
 | "30-minute fixes", "most recommended in Newcastle", "99.8% success" | Khalil confirmed they stay (25 Dec 2026) |
 | Repairs laptops, MacBook, Surface, smartwatches, foldables, cameras; Oppo, Motorola, Huawei, Nokia, Xiaomi | yes, all (25 Dec 2026) |
-| Trade-ins / buying phones: **only new, working phones**. Not broken, cracked or "lightly used" | yes (25 Dec 2026) |
+| Buying / trade-ins: **new or working phones, newer models only** (not very old, not broken or cracked). Customers send details through the "Sell your phone" form and Khalil replies with an offer | yes (25 Dec 2026) |
 
 ## Waiting for Khalil's answer (don't add or spread these until confirmed)
 
 - Remaining typed "4.8 / 477 reviews" on suburb pages and blog posts: replace with the live rating
   (not a question, just not done yet).
-- **Conflicts with the trade-in fact above:** the live `/trade-in` page says "We Buy Broken Devices"
-  and offers a "Cracked Screen" condition; PR #2 and PR #3 say "new or lightly used". All need
-  changing to "only new, working phones" before merging. Ask Khalil before rewriting them.
+- Live `/trade-in` page still says "We Buy Broken Devices" until PR #3 is merged (it replaces the
+  page with "Sell your phone" and redirects /trade-in there).
 
 ## Open branches and pull requests
 
 | Branch | PR | Tool | What | State |
 |---|---|---|---|---|
 | `seo-fixes-content-prerender` | #1 | ? | Prerendering, meta fixes, service and suburb pages (28 Nov) | 13 commits behind main, likely replaced by later work: check before merging or close |
-| `fix/blog-policy-claims` | #2 | ? | Blog claims on trade-ins, water damage, glass-only screens, warranty (25 Dec) | Open, not reviewed; trade-in wording needs Khalil |
-| `feature/sell-your-phone-page` | #3 | ? | "Sell your phone" page with offer form (25 Dec) | Open, not reviewed |
+| `fix/blog-policy-claims` | #2 | ? | Blog claims on trade-ins, water damage, glass-only screens, warranty (25 Dec) | Claude merged main in (kept both sides) and fixed trade-in wording; build passes; ready to merge |
+| `feature/sell-your-phone-page` | #3 | Claude ("Claude duet") | "Sell your phone" page with offer form; replaces /trade-in (25 Dec) | Claude merged main in and changed "lightly used" to "new or working"; build passes; ready to merge. Offers go to the site's booking database + notification |
 | `claude/confirmed-facts` | #4 | Claude Code | Khalil's answers recorded as confirmed facts | Open, build passes |
 | `claude/brand-device-blogs` | #5 | Claude Code | 7 scheduled posts: Surface, smartwatch, Xiaomi, Oppo, Motorola, Huawei, Nokia (26 Jan – 9 Mar) | Open, build passes |
 
 ## Entries
+
+### 2026-12-25 · Claude Code · PRs #2 and #3
+- Did: Khalil confirmed buying new or working phones, newer models only, with offers via the form.
+  PR #3 already matched (except "lightly used"); PR #2's blog line said "lightly used". Merged main
+  into both (PR #2 had 3 conflicts in blogs.ts: kept its corrected opening lines plus Antigravity's
+  new sections, and changed one new "old or cracked handset" trade-in line), fixed the wording.
+- State: both ready to merge; merge #3 to replace the live "We Buy Broken Devices" page.
+- Tested: full build on each branch (590 pages, 0 SEO warnings).
 
 ### 2026-12-25 · Claude Code · branch `claude/brand-device-blogs` (PR #5)
 - Did: 7 scheduled posts for the confirmed devices/brands that had pages but no blog post:
