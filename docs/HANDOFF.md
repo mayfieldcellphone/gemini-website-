@@ -25,12 +25,12 @@ Add a fact only when Khalil confirms it, with the date.
 | WhatsApp quotes on 0431 618 100 (send model + photo) | yes (8 Dec 2026) |
 | After-hours repairs strictly by appointment, confirmed by callback | yes (8 Dec 2026) |
 | 90-day warranty | already on the site; not yet confirmed in writing |
+| Micro-soldering / board-level repairs, including console HDMI ports | yes (25 Dec 2026) |
+| Hardware repairs keep the customer's data ("data preserved") | yes (25 Dec 2026) |
 
 ## Waiting for Khalil's answer (don't add or spread these until confirmed)
 
-- Micro-soldering / board-level and console HDMI port repairs (now on many pages, and the
-  12 Jan 2027 post `ps5-xbox-switch-hdmi-port-repair-newcastle`)
-- "Hardware repairs do not erase your data" / "No Data, No Fee"
+- "No Data, No Fee" (a fee promise, separate from keeping data, which is confirmed)
 - "30-minute fixes", "most recommended in Newcastle", "99.8% success"
 - Laptops, MacBook, Surface, smartwatches, foldables, cameras; Oppo, Motorola, Huawei, Nokia, Xiaomi
 - Trade-ins: earlier notes say new, working phones only; PR #2 says "new and lightly used"
@@ -47,14 +47,21 @@ Add a fact only when Khalil confirms it, with the date.
 
 ## Entries
 
+### 2026-12-25 · Claude Code · branch `claude/confirmed-facts`
+- Did: Khalil confirmed micro-soldering (incl. console HDMI ports) and that repairs keep the
+  customer's data. Moved both to "Confirmed facts"; Antigravity's wording on those is fine and the
+  12 Jan console post can publish as is.
+- State: pull request open for Khalil to merge.
+- Next: still waiting on trade-in rule (PR #2 says "new and lightly used"), "No Data, No Fee",
+  30-minute / most recommended / 99.8%, laptops and extra brands, remaining typed ratings.
+
 ### 2026-12-25 · Claude Code · branch `claude/agent-rules`
 - Did: added AGENTS.md, GEMINI.md, CLAUDE.md and this file. Earlier today: merged
   `claude/seo-safe-fixes` (local H1 in prerender, WhatsApp button, live Google rating and real
   reviews from ChatBird replacing written testimonials).
 - State: rules going to main at Khalil's request.
 - Tested: docs only.
-- Next: Khalil to answer the "Waiting" list; then fix micro-soldering / data wording before the
-  12 Jan post publishes. Review PRs #1–#3.
+- Next: Khalil to answer the "Waiting" list. Review PRs #1–#3.
 - Careful: Antigravity's `e8d70ed` and `bed7288` went straight to main (before these rules); they
   add micro-soldering (44 mentions) and "data preserved" (16) wording, unconfirmed.
 
