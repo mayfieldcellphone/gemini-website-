@@ -513,7 +513,8 @@ async function startServer() {
     '/laptop-macbook-repair': '/service/macbook-repair',
     '/new-lambton-phone-repair': '/phone-repair/new-lambton',
     '/services/water-damage-repair-mayfield': '/service/water-damage',
-    '/the-complete-guide-to-iphone-back-glass': '/blog'
+    '/the-complete-guide-to-iphone-back-glass': '/blog',
+    '/trade-in': '/sell-your-phone'
   };
 
   Object.entries(legacyRedirects).forEach(([oldPath, newPath]) => {

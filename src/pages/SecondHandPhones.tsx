@@ -239,6 +239,9 @@ export default function SecondHandPhones() {
               <p className="text-slate-400 text-xl leading-relaxed">
                 Turn your working, unlocked device into instant store credit. We offer competitive rates for trade-ins when purchasing any refurbished phone.
               </p>
+              <Link to="/sell-your-phone" className="inline-flex items-center gap-2 text-blue-400 font-bold hover:text-blue-300">
+                Get an offer for your phone <ArrowRight className="w-4 h-4" />
+              </Link>
             </div>
             <div className="grid sm:grid-cols-2 gap-8">
               <div className="p-8 bg-white/5 rounded-3xl border border-white/10 hover:bg-white/10 transition-colors">

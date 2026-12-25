@@ -50,6 +50,7 @@ const HTMLSitemap = () => {
                 <li><Link to="/blog" className="text-slate-600 hover:text-blue-600 font-medium transition-colors">Blog & News</Link></li>
                 <li><Link to="/after-hours" className="text-slate-600 hover:text-blue-600 font-medium transition-colors">After Hours Repair</Link></li>
                 <li><Link to="/second-hand-phones" className="text-slate-600 hover:text-blue-600 font-medium transition-colors">Second Hand Phones</Link></li>
+                <li><Link to="/sell-your-phone" className="text-slate-600 hover:text-blue-600 font-medium transition-colors">Sell Your Phone</Link></li>
                 <li><Link to="/accessories" className="text-slate-600 hover:text-blue-600 font-medium transition-colors">Accessories</Link></li>
                 <li><Link to="/corporate-repairs" className="text-slate-600 hover:text-blue-600 font-medium transition-colors">Corporate Repairs</Link></li>
               </ul>

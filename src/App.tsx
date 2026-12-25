@@ -28,7 +28,7 @@ const SuburbHubPage = lazy(() => import('./pages/SuburbHubPage'));
 const WarrantyGuidePage = lazy(() => import('./pages/WarrantyGuidePage'));
 const InsuranceClaimPage = lazy(() => import('./pages/InsuranceClaimPage'));
 const PaymentOptionsPage = lazy(() => import('./pages/PaymentOptionsPage'));
-const TradeInPage = lazy(() => import('./pages/TradeInPage'));
+const SellYourPhonePage = lazy(() => import('./pages/SellYourPhonePage'));
 const NotFound = lazy(() => import('./pages/NotFound'));
 
 export default function App() {
@@ -64,7 +64,8 @@ export default function App() {
           <Route path="phone-repair-warranty-australia-guide" element={<WarrantyGuidePage />} />
           <Route path="insurance-claim-repairs" element={<InsuranceClaimPage />} />
           <Route path="payment-options" element={<PaymentOptionsPage />} />
-          <Route path="trade-in" element={<TradeInPage />} />
+          <Route path="sell-your-phone" element={<SellYourPhonePage />} />
+          <Route path="trade-in" element={<Navigate to="/sell-your-phone" replace />} />
 
           <Route path="blog" element={<BlogPage />} />
           <Route path="blog/:slug" element={<BlogPostPage />} />

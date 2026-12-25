@@ -24,7 +24,7 @@ const staticPages = [
   { route: '/phone-repair-warranty-australia-guide', priority: '0.7', changefreq: 'monthly' },
   { route: '/insurance-claim-repairs', priority: '0.7', changefreq: 'monthly' },
   { route: '/payment-options', priority: '0.7', changefreq: 'monthly' },
-  { route: '/trade-in', priority: '0.7', changefreq: 'monthly' },
+  { route: '/sell-your-phone', priority: '0.7', changefreq: 'monthly' },
   { route: '/about-us', priority: '0.7', changefreq: 'monthly' },
   { route: '/after-hours', priority: '0.7', changefreq: 'monthly' },
   { route: '/second-hand-phones', priority: '0.8', changefreq: 'weekly' },
